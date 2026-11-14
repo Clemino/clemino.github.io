@@ -201,11 +201,11 @@ export default function HomePage() {
           <span>{COURSE.id}.app</span>
           <span className="mx-2 text-[var(--fg-3)]">·</span>
           <span>
-            Press{" "}
+            Touche{" "}
             <kbd className="rounded border border-[var(--border)] bg-[var(--bg-2)] px-1.5 py-0.5">
               d
             </kbd>{" "}
-            to toggle theme
+            : changer de thème
           </span>
         </div>
       </footer>

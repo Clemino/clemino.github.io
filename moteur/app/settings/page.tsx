@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { ThemeToggle } from "@/components/chrome/ThemeToggle"
 import { ModuleSidebar } from "@/components/study/ModuleSidebar"
 import { ResetProgressButton } from "@/components/study/ResetProgressButton"
 import { COURSE } from "@/content/course"
@@ -16,12 +17,15 @@ export default async function SettingsPage() {
         <section className="card-elevated mt-10 p-5">
           <div className="font-mono text-sm">Apparence</div>
           <p className="mt-1 text-xs text-[var(--fg-2)]">
-            Appuie sur{" "}
+            Thème clair ou sombre, aussi avec la touche{" "}
             <kbd className="rounded border border-[var(--border)] bg-[var(--bg-2)] px-1.5 py-0.5 font-mono text-[10px]">
               d
-            </kbd>{" "}
-            pour basculer entre thème clair et sombre.
+            </kbd>
+            .
           </p>
+          <div className="mt-3">
+            <ThemeToggle withLabel />
+          </div>
         </section>
 
         <section className="card-elevated mt-4 p-5">
