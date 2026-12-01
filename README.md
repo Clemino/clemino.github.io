@@ -49,6 +49,7 @@ pnpm publish:course <id>          # écrit la matière dans site/<id>/
 - Chaque push sur `main` publie `site/` avec `.github/workflows/deploy.yml` ; le reste du dépôt n'est pas mis en ligne. Si une publication expire (« Timeout reached »), la relancer avec `gh workflow run deploy.yml --ref main`.
 - Une matière se rédige dans `moteur/courses/<id>/`, se publie avec `pnpm publish:course <id>`, puis s'ajoute à `LIBRARY` dans `site/cours/index.html`, avec sa catégorie, la couleur de sa carte et son icône. Le skill `creer-une-matiere` mène tout le parcours, sur le PC comme dans claude.ai/code.
 - Ne jamais changer l'`id` d'une matière : les matières suivies, les accès et la progression pointent dessus.
+- À chaque modification des fichiers de Main basse (`site/jeu/main-basse/`), changer le numéro `?v=` de ses scripts et de sa feuille de style dans son `index.html` : GitHub Pages laisse les fichiers 10 minutes en cache, et une page récente avec un ancien script ne démarrerait pas.
 
 ## Cours
 
