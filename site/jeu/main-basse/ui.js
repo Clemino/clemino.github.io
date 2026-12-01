@@ -766,6 +766,25 @@ ${rewards}
 /* App                                                                 */
 /* ------------------------------------------------------------------ */
 
+// Everything the page needs besides #app is made here, so a page and scripts of different versions
+// (one of them still in the browser cache) never disagree. Leftovers of older pages go first.
+for (const id of ["live", "toasts", "fx", "chat-pop", "social", "rules-dlg"]) document.getElementById(id)?.remove()
+document.body.insertAdjacentHTML("beforeend", `<div class="sr" id="live" aria-live="polite"></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="fx" aria-hidden="true"></div>
+<div id="chat-pop" class="pop" hidden role="dialog" aria-labelledby="chat-t">
+	<div class="pop-h"><h2 id="chat-t">Messages</h2><button class="icon-btn" type="button" data-close-chat aria-label="Fermer">${icon("x")}</button></div>
+	<div class="phr" id="chat-phr"></div>
+	<ol id="chat-log"></ol>
+	<form id="chat-form" autocomplete="off">
+		<input type="text" id="chat-in" maxlength="80" placeholder="Message à la table…" aria-label="Message">
+		<button class="btn primary" type="submit">Envoyer</button>
+	</form>
+</div>
+<dialog id="rules-dlg" aria-labelledby="rules-dlg-t">
+	<div class="row"><h2 id="rules-dlg-t">Règles</h2><button class="btn" type="button" data-close>Fermer</button></div>
+	<div id="rules-dlg-body"></div>
+</dialog>`)
 const app = document.getElementById("app")
 const live = document.getElementById("live")
 let room = null

@@ -6,30 +6,26 @@
 <title>Main basse</title>
 <meta name="description" content="Main basse : vise une bourse, chipe un coffre ou protège le tien. Gratuit, de 2 à 6 joueurs, en ligne ou contre des bots.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23e3b02e' stroke='%23a37a10' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%23f8da7a' stroke-width='2.5'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261201-3">
 </head>
 <body>
 <main class="wrap" id="app"></main>
-<div class="sr" id="live" aria-live="polite"></div>
-<div id="toasts" aria-live="polite"></div>
-<div id="fx" aria-hidden="true"></div>
-<div id="chat-pop" class="pop" hidden role="dialog" aria-labelledby="chat-t">
-	<div class="pop-h"><h2 id="chat-t">Messages</h2><button class="icon-btn" type="button" data-close-chat aria-label="Fermer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
-	<div class="phr" id="chat-phr"></div>
-	<ol id="chat-log"></ol>
-	<form id="chat-form" autocomplete="off">
-		<input type="text" id="chat-in" maxlength="80" placeholder="Message à la table…" aria-label="Message">
-		<button class="btn primary" type="submit">Envoyer</button>
-	</form>
-</div>
-<dialog id="rules-dlg" aria-labelledby="rules-dlg-t">
-	<div class="row"><h2 id="rules-dlg-t">Règles</h2><button class="btn" type="button" data-close>Fermer</button></div>
-	<div id="rules-dlg-body"></div>
-</dialog>
-<script src="core.js"></script>
-<script src="looks.js"></script>
-<script src="profile.js"></script>
-<script src="net.js"></script>
-<script src="ui.js"></script>
+<script>
+// If the game cannot start, say so and offer a reload instead of leaving an empty page.
+window.addEventListener("error", function (e) {
+	var app = document.getElementById("app")
+	if (!app || app.childElementCount) return
+	app.innerHTML = '<section class="card boot-err"><h2>Le jeu n\'a pas pu démarrer</h2>'
+		+ '<p>Ton navigateur a peut-être gardé une ancienne version d\'un fichier du jeu : recharge la page.</p>'
+		+ '<button class="btn primary big" type="button" onclick="location.reload()">Recharger</button>'
+		+ '<p class="muted"><small>' + String(e.message || "").replace(/[<>&"]/g, "") + '</small></p></section>'
+})
+</script>
+<!-- Change ?v= at every update of the game files, so that a new page never runs old scripts. -->
+<script src="core.js?v=20261201-3"></script>
+<script src="looks.js?v=20261201-3"></script>
+<script src="profile.js?v=20261201-3"></script>
+<script src="net.js?v=20261201-3"></script>
+<script src="ui.js?v=20261201-3"></script>
 </body>
 </html>
