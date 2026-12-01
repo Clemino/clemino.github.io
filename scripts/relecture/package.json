@@ -1,0 +1,13 @@
+{
+	"name": "relecture",
+	"private": true,
+	"type": "module",
+	"description": "Outils de l'agent relecteur-site : voir .claude/agents/relecteur-site.md",
+	"scripts": {
+		"scan": "node scan.mjs",
+		"serveur": "node server.mjs"
+	},
+	"dependencies": {
+		"axe-core": "4.11.4"
+	}
+}
