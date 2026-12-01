@@ -11,6 +11,18 @@
 - [ ] **Compléter Trading :** 18 sections de théorie rédigées sur 83 prévues ; les modules 4 à 15 sont presque vides. Le contenu se trouve dans `moteur/courses/trd/`, puis se publie avec `cd moteur && pnpm publish:course trd`.
 - [ ] **Ajouter les ateliers d'IA responsable** (diapositives 18, 27 et 34), si leurs documents sont disponibles : le PDF ne contient que leurs titres.
 
+## Jeux (`site/jeu/`)
+
+Main basse a reçu le 1er décembre 2026 la table ronde, la boutique, les quêtes, le bonus du jour, les parties rapides et classées, le chat et les émotes.
+
+- [ ] **Vérifier le jeu en ligne entre deux appareils.** Il n'a été testé qu'entre onglets d'un même navigateur (`?reseau=local`) : la connexion à Supabase Realtime n'a pas pu être essayée depuis claude.ai/code.
+- [ ] **Un profil qui suit sur tous les appareils.** Pièces, achats, niveau et Elo sont gardés dans le navigateur (`localStorage`) : ils ne suivent pas d'un appareil à l'autre, et un joueur habile peut les modifier. Il faudrait une table Supabase par joueur, écrite par une fonction qui vérifie les gains.
+- [ ] **Un classement de tous les joueurs** (meilleur Elo, plus de victoires), qui demande la même table.
+- [ ] **Saisons classées** : remise à niveau de l'Elo chaque mois, avec une récompense selon le rang atteint.
+- [ ] **Partager un résultat** (« j'ai volé 12 pièces à Léa ») avec le lien du jeu, pour faire venir de nouveaux joueurs.
+- [ ] **Gagner de l'argent avec le jeu gratuit**, si Clément le décide : pubs récompensées (« regarde une pub pour doubler tes gains »), publication sur un portail de jeux web qui gère les pubs, objets de boutique payants ou passe de saison. Tout achat réel demande d'abord le profil côté serveur. À éviter : les coffres au contenu aléatoire payés en argent réel (risque de régulation comme jeu d'argent) et tout avantage payant en partie classée.
+- [ ] **Les bots des parties en ligne ne sont pas signalés**, comme demandé par Clément le 1er décembre 2026 : à revoir si des joueurs s'en plaignent (une phrase dans les règles suffirait).
+
 ## Bibliothèque (`site/cours/index.html`)
 
 Relevé le 10 novembre 2026 en parcourant le site comme un étudiant.

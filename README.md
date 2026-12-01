@@ -13,7 +13,8 @@ site/                   Publié tel quel sur https://clemino.github.io
 ├── palworld/           Palworld : parcours des objets de collection et liste des donjons. Page autonome venue
 │                       de clemino/palworld, dont les coches sont communes à tous les visiteurs, sans compte
 ├── jeu/                Bibliothèque de jeux : une tuile par jeu, chaque jeu dans son dossier
-│   └── main-basse/     Main basse : jeu de pièces de 2 à 10 joueurs, en ligne entre collègues ou contre des bots
+│   └── main-basse/     Main basse : jeu de pièces de 2 à 6 joueurs, contre des bots, en ligne (rapide ou classée)
+│                       ou en salle privée, avec boutique, quêtes et chat
 ├── admin/              Droit administratif   ┐
 ├── contrats/           Droit des contrats    │
 ├── culture/            Culture générale      │ générés par moteur/ :
@@ -81,7 +82,7 @@ Projet `cours`, connexion par Google uniquement.
 | `palworld_items` | Coches de la page Palworld, communes à tous les visiteurs |
 
 - La page Palworld n'a pas de compte : tout visiteur lit les coches et en change avec la fonction `palworld_set`, qui n'accepte que des objets du parcours et des entrées de donjon. Table et fonction sont créées par `supabase/palworld.sql`.
-- Les jeux n'utilisent ni compte ni table. Dans Main basse, les joueurs d'une salle s'échangent l'état de la partie par un canal Supabase Realtime (diffusion et présence), `main-basse:<code>`. Les anciens liens `/jeu/?salle=<code>` mènent toujours au jeu. Le créateur de la salle fait tourner la partie et ses bots ; s'il part, le joueur suivant reprend avec le dernier état reçu. Pour essayer le jeu en ligne sans Supabase, entre onglets d'un même navigateur : `/jeu/main-basse/?reseau=local`.
+- Les jeux n'utilisent ni compte ni table. Dans Main basse, les joueurs d'une salle s'échangent l'état de la partie par un canal Supabase Realtime (diffusion et présence), `main-basse:<code>` ; le premier joueur de la salle fait tourner la partie et ses bots, et s'il part, le suivant reprend avec le dernier état reçu. Les parties rapides et classées passent par une file d'attente, `main-basse:file:normal` ou `main-basse:file:ranked` : le joueur qui attend depuis le plus longtemps forme la table avec les joueurs de son niveau, puis la complète par des bots de ce niveau, présentés comme des joueurs. Pièces, achats, niveau, Elo et quêtes sont gardés dans le navigateur (`localStorage`). Les anciens liens `/jeu/?salle=<code>` mènent toujours au jeu. Pour essayer le jeu en ligne sans Supabase, entre onglets d'un même navigateur : `/jeu/main-basse/?reseau=local`.
 - Les règles de Supabase empêchent de suivre une matière sans y avoir accès, et cachent celles dont l'accès a été retiré ; la progression reste enregistrée. Elles sont dans `supabase/acces-par-personne.sql`.
 - La clé secrète, qui sert à `scripts/proposals.mjs`, est dans `.env.local` sur le PC (ignoré par git), et dans un secret réseau de l'environnement claude.ai/code. Elle ne doit apparaître nulle part ailleurs.
 - `.github/workflows/supabase-keepalive.yml` réveille le projet deux fois par semaine : sans activité, l'offre gratuite le met en pause.
