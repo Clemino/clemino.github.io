@@ -13,8 +13,10 @@ site/                   Publié tel quel sur https://clemino.github.io
 ├── palworld/           Palworld : parcours des objets de collection et liste des donjons. Page autonome venue
 │                       de clemino/palworld, dont les coches sont communes à tous les visiteurs, sans compte
 ├── jeu/                Bibliothèque de jeux : une tuile par jeu, chaque jeu dans son dossier
-│   └── main-basse/     Main basse : jeu de pièces de 2 à 6 joueurs, contre des bots, en ligne (rapide ou classée)
-│                       ou en salle privée, avec boutique, quêtes et chat
+│   ├── main-basse/     Main basse : jeu de pièces de 2 à 6 joueurs, contre des bots, en ligne (rapide ou classée)
+│   │                   ou en salle privée, avec boutique, quêtes et chat
+│   └── degaine/        Dégaine ! : duel de cow-boys à rôles secrets, de 4 à 7 joueurs, avec 12 héros à Super,
+│                       route des niveaux, boutique, quêtes et chat ; mêmes modes que Main basse
 ├── admin/              Droit administratif   ┐
 ├── contrats/           Droit des contrats    │
 ├── culture/            Culture générale      │ générés par moteur/ :
@@ -49,7 +51,7 @@ pnpm publish:course <id>          # écrit la matière dans site/<id>/
 - Chaque push sur `main` publie `site/` avec `.github/workflows/deploy.yml` ; le reste du dépôt n'est pas mis en ligne. Si une publication expire (« Timeout reached »), la relancer avec `gh workflow run deploy.yml --ref main`.
 - Une matière se rédige dans `moteur/courses/<id>/`, se publie avec `pnpm publish:course <id>`, puis s'ajoute à `LIBRARY` dans `site/cours/index.html`, avec sa catégorie, la couleur de sa carte et son icône. Le skill `creer-une-matiere` mène tout le parcours, sur le PC comme dans claude.ai/code.
 - Ne jamais changer l'`id` d'une matière : les matières suivies, les accès et la progression pointent dessus.
-- À chaque modification des fichiers de Main basse (`site/jeu/main-basse/`), changer le numéro `?v=` de ses scripts et de sa feuille de style dans son `index.html` : GitHub Pages laisse les fichiers 10 minutes en cache, et une page récente avec un ancien script ne démarrerait pas.
+- À chaque modification des fichiers d'un jeu (`site/jeu/main-basse/`, `site/jeu/degaine/`), changer le numéro `?v=` de ses scripts et de sa feuille de style dans son `index.html` : GitHub Pages laisse les fichiers 10 minutes en cache, et une page récente avec un ancien script ne démarrerait pas.
 
 ## Cours
 
@@ -84,6 +86,7 @@ Projet `cours`, connexion par Google uniquement.
 
 - La page Palworld n'a pas de compte : tout visiteur lit les coches et en change avec la fonction `palworld_set`, qui n'accepte que des objets du parcours et des entrées de donjon. Table et fonction sont créées par `supabase/palworld.sql`.
 - Les jeux n'utilisent ni compte ni table. Dans Main basse, les joueurs d'une salle s'échangent l'état de la partie par un canal Supabase Realtime (diffusion et présence), `main-basse:<code>` ; le premier joueur de la salle fait tourner la partie et ses bots, et s'il part, le suivant reprend avec le dernier état reçu. Les parties rapides et classées passent par une file d'attente, `main-basse:file:normal` ou `main-basse:file:ranked` : le joueur qui attend depuis le plus longtemps forme la table avec les joueurs de son niveau, puis la complète par des bots de ce niveau, présentés comme des joueurs. Pièces, achats, niveau, Elo et quêtes sont gardés dans le navigateur (`localStorage`). Les anciens liens `/jeu/?salle=<code>` mènent toujours au jeu. Pour essayer le jeu en ligne sans Supabase, entre onglets d'un même navigateur : `/jeu/main-basse/?reseau=local`.
+- Dégaine ! fonctionne de la même façon, avec ses propres canaux (`degaine:<code>`, `degaine:file:normal`, `degaine:file:ranked`) et son propre profil dans le navigateur (clés `dg-…`). L'hôte fait tourner les règles et les bots, et envoie à tous l'état complet de la partie, mains et rôles compris : l'écran ne montre à chacun que ce qu'il a le droit de voir, mais un joueur qui fouille la console peut les lire. Ses polices western (Rye, Lilita One, licence OFL) sont dans `site/jeu/degaine/fonts/`. Sans Supabase : `/jeu/degaine/?reseau=local`.
 - Les règles de Supabase empêchent de suivre une matière sans y avoir accès, et cachent celles dont l'accès a été retiré ; la progression reste enregistrée. Elles sont dans `supabase/acces-par-personne.sql`.
 - La clé secrète, qui sert à `scripts/proposals.mjs`, est dans `.env.local` sur le PC (ignoré par git), et dans un secret réseau de l'environnement claude.ai/code. Elle ne doit apparaître nulle part ailleurs.
 - `.github/workflows/supabase-keepalive.yml` réveille le projet deux fois par semaine : sans activité, l'offre gratuite le met en pause.

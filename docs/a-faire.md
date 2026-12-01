@@ -13,7 +13,11 @@
 
 ## Jeux (`site/jeu/`)
 
-Main basse a reçu le 1er décembre 2026 la table ronde, la boutique, les quêtes, le bonus du jour, les parties rapides et classées, le chat et les émotes.
+Main basse a reçu le 1er décembre 2026 la table ronde, la boutique, les quêtes, le bonus du jour, les parties rapides et classées, le chat et les émotes. Dégaine !, un duel de cow-boys à rôles secrets inspiré du genre de Bang!, mais avec ses propres nom, héros, cartes et dessins, est arrivé le même jour.
+
+- [ ] **Vérifier Dégaine ! en ligne entre deux appareils**, comme pour Main basse : testé entre onglets (`?reseau=local`) et contre des bots seulement.
+- [ ] **Cacher les cartes des autres dans les messages de Dégaine !** L'hôte envoie à tous l'état complet de la partie : un joueur qui ouvre la console voit les mains et les rôles secrets. Il faudrait chiffrer la part privée de chaque joueur (une clé par joueur, échangée par la présence), sachant que l'hôte, lui, verra toujours tout tant qu'il n'y a pas de serveur.
+- [ ] **Faire relire l'équilibre de Dégaine ! par de vrais joueurs.** Il a été réglé sur 8 000 parties de bots : la loi et les Bandits gagnent chacun entre 30 et 60 % des parties selon le nombre de joueurs, l'Étranger, seul contre tous, de 4 à 28 %, et chaque héros entre 34 et 43 %. Les vraies parties diront si un héros ou un rôle domine.
 
 - [ ] **Vérifier le jeu en ligne entre deux appareils.** Il n'a été testé qu'entre onglets d'un même navigateur (`?reseau=local`) : la connexion à Supabase Realtime n'a pas pu être essayée depuis claude.ai/code.
 - [ ] **Un profil qui suit sur tous les appareils.** Pièces, achats, niveau et Elo sont gardés dans le navigateur (`localStorage`) : ils ne suivent pas d'un appareil à l'autre, et un joueur habile peut les modifier. Il faudrait une table Supabase par joueur, écrite par une fonction qui vérifie les gains.
