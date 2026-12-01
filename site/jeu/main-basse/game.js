@@ -5,7 +5,7 @@
 "use strict"
 
 const MAX_PLAYERS = 10
-const REVEAL_MS = 20000
+const REVEAL_MS = 30000
 const LETTERS = "ABCDEFGHI"
 const BOT_NAMES = ["Ada", "Basile", "Cerise", "Dédé", "Elsa", "Firmin", "Gaïa", "Hector", "Iris", "Jules"]
 const HUES = [25, 145, 255, 60, 300, 195, 340, 100, 225, 165]
@@ -242,7 +242,7 @@ function loadSupabase() {
 	return (supabasePromise ||= new Promise((resolve, reject) => {
 		if (window.supabase) return resolve(window.supabase)
 		const s = document.createElement("script")
-		s.src = "../cours/vendor/supabase.js"
+		s.src = "../../cours/vendor/supabase.js"
 		s.onload = () => (window.supabase ? resolve(window.supabase) : reject(new Error("supabase")))
 		s.onerror = () => {
 			supabasePromise = null
@@ -761,6 +761,8 @@ const ICONS = {
 	book: '<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
 	crown: '<path d="M11.56 3.27a.5.5 0 0 1 .88 0l2.95 5.6a1 1 0 0 0 1.52.3l4.27-3.67a.5.5 0 0 1 .8.52l-2.83 10.25a1 1 0 0 1-.96.73H5.81a1 1 0 0 1-.96-.73L2.02 6.02a.5.5 0 0 1 .8-.52l4.27 3.67a1 1 0 0 0 1.52-.3z"/><path d="M5 21h14"/>',
 	minus: '<path d="M5 12h14"/>',
+	bag: '<path d="M9 3c1 .8 5 .8 6 0l-1.5 4c3.5 1.6 5.5 4.3 5.5 7.5 0 4-3.3 6.5-7 6.5s-7-2.5-7-6.5c0-3.2 2-5.9 5.5-7.5z"/><path d="M10.5 7h3"/>',
+	back: '<path d="m12 19-7-7 7-7"/><path d="M19 12H5"/>',
 }
 const icon = (n) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`
 const COIN = '<svg class="coin" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.6"/><circle cx="10" cy="10" r="5.2"/></svg>'
@@ -790,19 +792,9 @@ const colorOf = (i) => `oklch(0.58 0.14 ${HUES[i % HUES.length]})`
 const de = (name) => (/^[aeiouyhàâäéèêëîïôöùûüœ]/i.test(String(name).trim()) ? "d'" : "de ")
 const joinNames = (list) => (list.length < 2 ? list.join("") : list.slice(0, -1).join(", ") + " et " + list[list.length - 1])
 
-function playerIndex(id) {
-	return room.s.players.findIndex((p) => p.id === id)
-}
 function nameOf(id) {
 	const s = room.s
 	return s.players.find((p) => p.id === id)?.name || s.names?.[id] || "?"
-}
-function who(id) {
-	return `<b class="${id === ME.id ? "you" : ""}">${esc(nameOf(id))}</b>`
-}
-function mini(id) {
-	const i = playerIndex(id)
-	return `<span class="mini" style="--pc:${colorOf(i)}" title="${esc(nameOf(id))}">${initial(nameOf(id))}</span>`
 }
 function stepper(act, key, val, min, max, enabled = true) {
 	return `<span class="stepper">
@@ -822,6 +814,7 @@ const TIMERS = [[0, "Libre"], [15, "15 s"], [30, "30 s"], [60, "60 s"]]
 function homeView() {
 	const invited = ui.code.length === 4
 	return `
+<a class="back" href="../">${icon("back")} Tous les jeux</a>
 <header class="hero">
 	<div class="logo">${LOGO}</div>
 	<h1>Main basse</h1>
@@ -924,38 +917,10 @@ function lobbyView() {
 </div>`
 }
 
-function actLabel(a) {
-	if (a === "r") return `${icon("moon")} Au repos`
-	if (a == null) return `${icon("minus")} Rien choisi`
-	if (a === "g") return `${icon("hand")} Main posée`
-	if (a[0] === "s") return `→ Bourse ${LETTERS[+a.slice(1)]}`
-	return `${icon("grab")} Butin ${de(nameOf(a.slice(2)))}${esc(nameOf(a.slice(2)))}`
-}
 function targetText(a) {
 	if (a === "g") return "ton propre butin, pour le mettre à l'abri"
 	if (a[0] === "s") return `la bourse ${LETTERS[+a.slice(1)]}`
 	return `le butin ${de(nameOf(a.slice(2)))}${esc(nameOf(a.slice(2)))}`
-}
-
-function evText(e) {
-	const L = (i) => LETTERS[i]
-	switch (e.t) {
-		case "take":
-			return [icon("check"), `${who(e.id)} prend la bourse ${L(e.sac)} : +${coins(e.n)}.`]
-		case "steal":
-			return [icon("grab"), `${who(e.id)} vole ${coins(e.n)} à ${who(e.victim)}.`]
-		case "blocked":
-			return [icon("hand"), `${who(e.id)} vise le butin ${de(nameOf(e.victim))}${who(e.victim)}, qui avait posé la main dessus.`]
-		case "guard":
-			return [icon("lock"), `${who(e.id)} met ${coins(e.n)} à l'abri.`]
-		case "idle":
-			return [icon("clock"), `${who(e.id)} n'a rien choisi à temps.`]
-		case "clash":
-			return e.sac != null
-				? [icon("zap"), `Collision sur la bourse ${L(e.sac)} entre ${joinNames(e.ids.map(who))} : personne ne la prend.`]
-				: [icon("zap"), `${joinNames(e.ids.map(who))} visent le butin ${de(nameOf(e.victim))}${who(e.victim)} : collision, rien ne bouge.`]
-	}
-	return ["", ""]
 }
 
 // What happened to me this round, in one or two sentences.
@@ -993,7 +958,7 @@ function banner() {
 	if (s.phase === "reveal") {
 		if (!me) return `<div class="banner"><p>Résultats de la manche ${s.round}.</p>${clock}</div>`
 		const o = myOutcome(s)
-		return `<div class="banner ${o.mood}"><p>${o.text}</p></div>`
+		return `<div class="banner big ${o.mood}"><p>${o.text}</p></div>`
 	}
 	const waiting = s.players.filter((p) => !p.rest && !s.locked[p.id] && p.id !== ME.id)
 	const waitText = waiting.length ? `En attente ${de(waiting[0].name)}${esc(joinNames(waiting.map((p) => p.name)))}.` : "Tout le monde a choisi."
@@ -1016,9 +981,11 @@ function bagView(n, i) {
 	if (rev) {
 		const ids = Object.keys(s.last.act).filter((id) => s.last.act[id] === a)
 		cls = ids.length > 1 ? "clash" : ids.length === 1 ? "win" : ""
-		foot = ids.length
-			? `<span class="minis">${ids.map(mini).join("")}</span><span class="out">${ids.length > 1 ? "Collision" : "+" + n}</span>`
-			: `<span class="out mute">Personne</span>`
+		foot = ids.length > 1
+			? `<span class="out">${icon("zap")} Collision</span><span class="names">${esc(joinNames(ids.map(nameOf)))}</span>`
+			: ids.length
+				? `<span class="out">${icon("check")} +${n}</span><span class="names">pour ${esc(nameOf(ids[0]))}</span>`
+				: `<span class="out mute">Personne</span><span class="names">+1 au prochain tour</span>`
 	}
 	return `<button class="bag ${cls} ${sel ? "sel" : ""}" type="button" data-do="pick" data-a="${a}" data-k="${a}" ${can ? "" : "disabled"} aria-pressed="${sel}" aria-label="Bourse ${LETTERS[i]} : ${coins(n)}">
 	<span class="pouch-w">${POUCH}<b class="n">${n}</b></span>
@@ -1027,58 +994,95 @@ function bagView(n, i) {
 </button>`
 }
 
-function cardView(p, i) {
+const avatar = (p) => (p.bot ? icon("bot") : initial(p.name))
+// Seat order, with my own seat first.
+function seats(s) {
+	return s.players.map((p, i) => ({ p, i })).sort((a, b) => (b.p.id === ME.id) - (a.p.id === ME.id))
+}
+
+function cardView({ p, i }) {
 	const s = room.s
-	const rev = s.phase === "reveal"
 	const mine = p.id === ME.id
 	const a = mine ? "g" : "v:" + p.id
-	const can = !rev && room.legal.includes(a)
-	const sel = !rev && room.selected === a
-	const [status, stCls] = rev
-		? [actLabel(s.last.act[p.id]), ""]
-		: p.rest
-			? [`${icon("moon")} Main posée : au repos`, "rest"]
-			: p.away
-				? ["Hors ligne : un bot joue à sa place", ""]
-				: s.locked[p.id]
-					? [`${icon("check")} A choisi`, "done"]
-					: ['Réfléchit<span class="dots"><i>.</i><i>.</i><i>.</i></span>', "think"]
-	let delta = ""
-	let aimed = ""
-	if (rev) {
-		const gain = s.last.gain[p.id]
-		const stolen = s.last.ev.find((e) => e.t === "steal" && e.victim === p.id)
-		if (s.last.act[p.id] === "g") delta = `<span class="delta safe-d">+${s.last.butin[p.id]} à l'abri</span>`
-		else if (stolen && gain) delta = `<span class="delta ${gain >= stolen.n ? "up" : "down"}">${gain - stolen.n >= 0 ? "+" : "−"}${Math.abs(gain - stolen.n)}</span>`
-		else if (stolen) delta = `<span class="delta down">−${stolen.n}</span>`
-		else if (gain) delta = `<span class="delta up">+${gain}</span>`
-		const by = Object.keys(s.last.act).filter((id) => s.last.act[id] === "v:" + p.id)
-		if (by.length) aimed = `<div class="aimed">Visé par ${by.map(mini).join("")}</div>`
-	}
-	const tgtLabel = mine ? "Ton butin" : "Butin"
+	const can = room.legal.includes(a)
+	const sel = room.selected === a
+	const [status, stCls] = p.rest
+		? [`${icon("moon")} Main posée : passe son tour`, "rest"]
+		: p.away
+			? ["Hors ligne : un bot joue à sa place", ""]
+			: s.locked[p.id]
+				? [`${icon("check")} A choisi`, "done"]
+				: ['Réfléchit<span class="dots"><i>.</i><i>.</i><i>.</i></span>', "think"]
 	const cta = can ? `<span class="cta">${mine ? "Poser la main" : "Voler"}</span>` : ""
 	const aria = mine ? `Poser la main sur ton butin : ${coins(p.butin)}` : `Voler le butin ${de(p.name)}${esc(p.name)} : ${coins(p.butin)}`
 	return `<article class="pl ${mine ? "me" : ""} ${p.away ? "away" : ""}" style="--pc:${colorOf(i)}">
-	<header><span class="av">${p.bot ? icon("bot") : initial(p.name)}</span><span class="nm">${esc(p.name)}${mine ? " <small>(toi)</small>" : ""}</span></header>
+	<header><span class="av">${avatar(p)}</span><span class="nm">${esc(p.name)}${mine ? " <small>(toi)</small>" : ""}</span></header>
 	<div class="st ${stCls}">${status}</div>
 	<button class="tgt ${mine ? "mine" : ""} ${sel ? "sel" : ""}" type="button" data-do="pick" data-a="${esc(a)}" data-k="${esc(a)}" ${can ? "" : "disabled"} aria-pressed="${sel}" aria-label="${aria}">
-		<span class="lbl">${tgtLabel}</span>${cta}
+		<span class="lbl">${mine ? "Ton butin" : "Butin"}</span>${cta}
 		<span class="val">${COIN}${p.butin}</span>
 	</button>
 	<div class="safe"><span class="lbl">${icon("lock")} À l'abri</span><span class="val">${p.abri}</span></div>
-	${aimed}
-	<div class="tot"><span>Total <b>${p.butin + p.abri}</b></span>${delta}</div>
+	<div class="tot"><span>Total</span><b>${p.butin + p.abri}</b></div>
 </article>`
 }
 
-function resultsView() {
+const pill = (cls, ic, text) => `<span class="pill ${cls}">${icon(ic)}<span>${text}</span></span>`
+
+// What a player aimed at, with what was in it.
+function actionText(id, a) {
+	const L = room.s.last
+	if (a === "r") return `${icon("moon")}<span>Au repos</span>`
+	if (a == null) return `${icon("clock")}<span>Rien choisi</span>`
+	if (a === "g") return `${icon("hand")}<span>Main posée sur ${id === ME.id ? "ton" : "son"} butin</span>`
+	if (a[0] === "s") {
+		const i = +a.slice(1)
+		return `${icon("bag")}<span>Bourse ${LETTERS[i]} <small>${coins(L.sacs[i] ?? 0)}</small></span>`
+	}
+	const v = a.slice(2)
+	return `${icon("grab")}<span>Butin ${de(nameOf(v))}${esc(nameOf(v))} <small>${coins(L.butin[v] ?? 0)}</small></span>`
+}
+
+// What came of it, then what the others did to this player.
+function resultPills(id) {
+	const L = room.s.last
+	const out = []
+	const with_ = (ids) => esc(joinNames(ids.filter((x) => x !== id).map(nameOf)))
+	for (const e of L.ev) {
+		if (e.t === "take" && e.id === id) out.push(pill("ok", "check", `Prend ${coins(e.n)}`))
+		else if (e.t === "steal" && e.id === id) out.push(pill("ok", "grab", `Vole ${coins(e.n)}`))
+		else if (e.t === "clash" && e.ids.includes(id)) out.push(pill("bad", "zap", `Collision avec ${with_(e.ids)}`))
+		else if (e.t === "blocked" && e.id === id) out.push(pill("bad", "hand", `Raté : ${esc(nameOf(e.victim))} avait posé la main`))
+		else if (e.t === "guard" && e.id === id) out.push(pill("safe", "lock", `Met ${coins(e.n)} à l'abri`))
+		else if (e.t === "idle" && e.id === id) out.push(pill("mute", "clock", "Trop tard"))
+	}
+	if (L.act[id] === "r") out.push(pill("mute", "moon", "Passe son tour"))
+	for (const e of L.ev) {
+		if (e.t === "steal" && e.victim === id) out.push(pill("bad", "grab", `Volé par ${esc(nameOf(e.id))} : −${e.n}`))
+		else if (e.t === "blocked" && e.victim === id) out.push(pill("safe", "hand", `A bloqué ${esc(nameOf(e.id))}`))
+		else if (e.t === "clash" && e.victim === id) out.push(pill("mute", "zap", `Visé par ${esc(joinNames(e.ids.map(nameOf)))} (collision)`))
+	}
+	return out.join("")
+}
+
+// One row per player: who, what they aimed at, what came of it, where they stand.
+function summaryList() {
+	const s = room.s
+	const rows = seats(s).map(({ p, i }, k) => `<li class="rr ${p.id === ME.id ? "me" : ""}" style="--pc:${colorOf(i)};--n:${k}">
+	<div class="rr-who"><span class="av">${avatar(p)}</span><span class="nm">${esc(p.name)}${p.id === ME.id ? " <small>(toi)</small>" : ""}</span></div>
+	<div class="rr-act">${actionText(p.id, s.last.act[p.id])}</div>
+	<div class="rr-res">${resultPills(p.id)}</div>
+	<div class="rr-tot"><b>${COIN}${p.butin + p.abri}</b><small>${p.butin} en butin · ${p.abri} à l'abri</small></div>
+</li>`)
+	return `<div class="sum-body">
+	<div class="sum-head" aria-hidden="true"><span>Joueur</span><span>A visé</span><span>Résultat</span><span>Total</span></div>
+	<ol class="rows">${rows.join("")}</ol>
+</div>`
+}
+
+function resultsView(fresh) {
 	const s = room.s
 	const me = room.me()
-	const items = s.last.ev.map((e) => {
-		const [ic, text] = evText(e)
-		return `<li class="${e.t}">${ic}<span>${text}</span></li>`
-	})
-	if (!items.length) items.push(`<li class="idle">${icon("minus")}<span>Personne n'a rien pris.</span></li>`)
 	const humans = s.players.filter((p) => !p.bot && !p.away)
 	const nReady = humans.filter((p) => s.ready[p.id]).length
 	const imReady = !!s.ready[ME.id] || room.my.ready === s.round
@@ -1087,10 +1091,10 @@ function resultsView() {
 	const info = room.solo
 		? ""
 		: `<span class="muted">${nReady} / ${humans.length} prêt${nReady > 1 ? "s" : ""}${room.localDeadline ? ` · suite dans <span data-left></span>` : ""}</span>`
-	return `<section class="card results" aria-labelledby="res-t">
-	<h2 id="res-t">Manche ${s.round} : ce qui s'est passé</h2>
-	<ul class="log">${items.join("")}</ul>
-	<div class="row">${me ? `<button class="btn primary" type="button" data-do="ready" data-k="ready" ${imReady ? "disabled" : ""}>${label}</button>` : ""}${info}</div>
+	return `<section class="card sum ${fresh ? "anim" : ""}" aria-labelledby="res-t">
+	<h2 id="res-t">Manche ${s.round} : qui a fait quoi</h2>
+	${summaryList()}
+	<div class="row">${me ? `<button class="btn primary big" type="button" data-do="ready" data-k="ready" ${imReady ? "disabled" : ""}>${label}</button>` : ""}${info}</div>
 </section>`
 }
 
@@ -1102,19 +1106,30 @@ function gameView() {
 	room.selected = room.my.pick?.r === s.round ? room.my.pick.a : null
 	const fresh = rev && room.animRound !== s.round
 	if (fresh) room.animRound = s.round
-	const bags = (rev ? s.last.sacs : s.sacs).map(bagView).join("")
 	const meta = `<span>Manche <b>${s.round}</b> / ${s.cfg.rounds}</span>${room.solo ? "" : `<span>Salle <b class="mono">${esc(s.code)}</b></span>`}`
+	const felt = (title, note, values) => `<section class="felt ${room.legal.length || rev ? "" : "off"} ${fresh ? "anim" : ""}" aria-label="Bourses au centre">
+	<div class="felt-h"><h2>${title}</h2><p>${note}</p></div>
+	<div class="bags">${values.map(bagView).join("")}</div>
+</section>`
+	if (rev) {
+		return `${topBar(meta)}
+${banner()}
+<div class="timer" data-timer hidden><i></i></div>
+${resultsView(fresh)}
+${felt("Au centre, cette manche", "Ce que contenait chaque bourse, et qui l'a visée.", s.last.sacs)}`
+	}
+	const prev = s.last && s.round > 1
+		? `<details class="card prev" ${ui.prevOpen ? "open" : ""}><summary><h2>Manche ${s.round - 1} : qui a fait quoi</h2></summary>${summaryList()}</details>`
+		: ""
 	return `${topBar(meta)}
 ${banner()}
 <div class="timer" data-timer hidden><i></i></div>
-<section class="felt ${room.legal.length || rev ? "" : "off"} ${fresh ? "anim" : ""}" aria-label="Bourses au centre">
-	<div class="felt-h"><h2>Au centre</h2><p>Une bourse que personne ne prend gagne une pièce.</p></div>
-	<div class="bags">${bags}</div>
+${felt("Au centre", "Une bourse que personne ne prend gagne une pièce.", s.sacs)}
+<section class="players-sec" aria-labelledby="pl-t">
+	<div class="sec-h"><h2 id="pl-t">Les joueurs</h2><p class="muted">Touche le butin d'un joueur pour le voler, ou le tien pour poser la main dessus.</p></div>
+	<div class="players">${seats(s).map(cardView).join("")}</div>
 </section>
-${rev ? resultsView() : ""}
-<section aria-label="Joueurs">
-	<div class="players ${fresh ? "anim" : ""}">${s.players.map(cardView).join("")}</div>
-</section>`
+${prev}`
 }
 
 function endView() {
@@ -1158,6 +1173,7 @@ const ui = {
 	code: (params.get("salle") || "").toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4),
 	error: "",
 	rulesOpen: !store.get("mb-seen"),
+	prevOpen: false,
 }
 store.set("mb-seen", "1")
 let lastAnnounce = ""
@@ -1316,6 +1332,7 @@ app.addEventListener("input", (e) => {
 })
 app.addEventListener("toggle", (e) => {
 	if (e.target.matches?.("details.rules")) ui.rulesOpen = e.target.open
+	if (e.target.matches?.("details.prev")) ui.prevOpen = e.target.open
 }, true)
 app.addEventListener("submit", (e) => {
 	e.preventDefault()
