@@ -13,21 +13,14 @@
 <div class="sr" id="live" aria-live="polite"></div>
 <div id="toasts" aria-live="polite"></div>
 <div id="fx" aria-hidden="true"></div>
-<div id="social" hidden>
-	<div class="dock">
-		<div id="emote-pop" class="pop" hidden></div>
-		<div id="chat-pop" class="pop" hidden>
-			<ol id="chat-log"></ol>
-			<form id="chat-form" autocomplete="off">
-				<input type="text" id="chat-in" maxlength="80" placeholder="Message à la table…" aria-label="Message">
-				<button class="btn primary" type="submit">Envoyer</button>
-			</form>
-		</div>
-		<div class="dock-row">
-			<button id="emote-btn" class="dock-btn" type="button" aria-label="Émotes" aria-expanded="false">😀</button>
-			<button id="chat-btn" class="dock-btn" type="button" aria-label="Chat" aria-expanded="false">💬<span id="unread" hidden></span></button>
-		</div>
-	</div>
+<div id="chat-pop" class="pop" hidden role="dialog" aria-labelledby="chat-t">
+	<div class="pop-h"><h2 id="chat-t">Messages</h2><button class="icon-btn" type="button" data-close-chat aria-label="Fermer"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div>
+	<div class="phr" id="chat-phr"></div>
+	<ol id="chat-log"></ol>
+	<form id="chat-form" autocomplete="off">
+		<input type="text" id="chat-in" maxlength="80" placeholder="Message à la table…" aria-label="Message">
+		<button class="btn primary" type="submit">Envoyer</button>
+	</form>
 </div>
 <dialog id="rules-dlg" aria-labelledby="rules-dlg-t">
 	<div class="row"><h2 id="rules-dlg-t">Règles</h2><button class="btn" type="button" data-close>Fermer</button></div>

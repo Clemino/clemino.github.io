@@ -26,6 +26,9 @@ const ICONS = {
 	flame: '<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
 	target: '<circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/>',
 	bolt: '<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>',
+	locker: '<path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 10h8"/><path d="M8 18h8"/><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>',
+	x: '<path d="M18 6 6 18"/><path d="m6 6 12 12"/>',
+	chat: '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
 }
 const icon = (n) => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICONS[n]}</svg>`
 const COIN = '<svg class="coin" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.6"/><circle cx="10" cy="10" r="5.2"/></svg>'
@@ -86,86 +89,136 @@ const TIMERS = [[0, "Libre"], [15, "15 s"], [30, "30 s"], [60, "60 s"]]
 const coinPill = () => `<span class="coin-pill" title="Tes pièces">${COIN}<b data-wallet>${fmt(Profile.d.coins)}</b></span>`
 const soundBtn = () => `<button class="icon-btn" type="button" data-do="sound" data-k="sound" aria-label="${Sound.on ? "Couper le son" : "Activer le son"}" aria-pressed="${Sound.on}">${icon(Sound.on ? "soundOn" : "soundOff")}</button>`
 
-/* ------------------------------------------------------------------ */
-/* Menu                                                                */
-/* ------------------------------------------------------------------ */
-
-function menuView() {
+// What the play button launches, with what it shows.
+const MODES_ORDER = ["ranked", "normal", "bots", "private"]
+function modeInfo(m) {
 	const d = Profile.d
-	const lv = Profile.level()
 	const rk = rankOf(d.elo)
-	const daily = Profile.daily()
-	const quests = Profile.quests()
-	const invited = ui.code.length === 4
-	const offers = Profile.offers()
-	return `
-<nav class="topnav"><a class="back" href="../">${icon("back")} Tous les jeux</a><div class="row">${coinPill()}${soundBtn()}</div></nav>
-<header class="hero2">
-	<div class="hero-char">${charSVG(d.equip.char, { mood: "happy" })}</div>
-	<div>
-		<h1>Main basse</h1>
-		<p class="lede">Vise une bourse, chipe un coffre ou protège le tien. Seul sur ta cible, tu ramasses ; à plusieurs, personne ne prend rien.</p>
-	</div>
-</header>
-<section class="card profile">
-	<div class="field"><label for="name">Ton pseudo</label><input type="text" id="name" data-k="name" maxlength="16" value="${esc(ME.name)}" autocomplete="nickname" spellcheck="false"></div>
-	<div class="pf-stats">
-		<div class="pf-box"><span class="eyebrow">Niveau ${lv.level}</span><div class="bar"><i style="width:${Math.round((100 * lv.cur) / lv.need)}%"></i></div><small>${lv.cur} / ${lv.need} XP</small></div>
-		<div class="pf-box"><span class="eyebrow">Classement</span><span class="rank-line">${rankBadge(d.elo)}<b>${rk.name}</b><small>${d.elo}</small></span></div>
-		<div class="pf-box"><span class="eyebrow">Série</span><span class="rank-line">${icon("flame")}<b>${daily.can ? Math.max(0, daily.streak - 1) : daily.streak} j</b><small>${d.wins} victoire${d.wins > 1 ? "s" : ""}</small></span></div>
-	</div>
-	${ui.error ? `<p class="err" role="alert">${esc(ui.error)}</p>` : ""}
-</section>
-${daily.can ? `<section class="card daily">
-	<div class="daily-h">${icon("gift")}<div><b>Bonus du jour</b><small>Jour ${daily.streak} de ta série : reviens chaque jour, le bonus grandit.</small></div></div>
-	<ol class="days">${daily.days.map((r, i) => `<li class="${i + 1 < ((daily.streak - 1) % 7) + 1 ? "past" : i + 1 === ((daily.streak - 1) % 7) + 1 ? "now" : ""}"><small>J${i + 1}</small>${r}</li>`).join("")}</ol>
-	<button class="btn gold big" type="button" data-do="daily" data-k="daily">${COIN} Récupérer ${daily.reward} pièces</button>
-</section>` : ""}
-<section class="modes">
-	<button class="mode-btn ranked" type="button" data-do="queue" data-v="ranked" data-k="q-ranked">
-		<span class="mb-ic">${rankBadge(d.elo, false)}</span>
-		<span><b>Classée</b><small>${rk.name} · ${d.elo} points · pièces ×1,5</small></span>
-	</button>
-	<button class="mode-btn normal" type="button" data-do="queue" data-v="normal" data-k="q-normal">
-		<span class="mb-ic">${icon("bolt")}</span>
-		<span><b>Partie rapide</b><small>Contre des joueurs en ligne, sans enjeu de classement</small></span>
-	</button>
-</section>
-<div class="modes">
-	<section class="card mode">
-		<h2>${icon("bot")} Entraînement</h2>
-		<p class="muted">Contre 1 à 5 bots, à ton rythme.</p>
-		<div class="opt"><span>Bots</span>${stepper("ui-step", "bots", ui.bots, 1, MAX_PLAYERS - 1)}</div>
-		<div class="opt"><span>Manches</span>${seg("ui-set", "rounds", ROUNDS, ui.rounds, "Nombre de manches")}</div>
-		<button class="btn primary big" type="button" data-do="solo" data-k="solo">Jouer</button>
-	</section>
-	<section class="card mode ${invited ? "hl" : ""}">
-		<h2>${icon("users")} Salle privée</h2>
-		${invited ? `<p>On t'attend dans la salle <b class="mono">${esc(ui.code)}</b> : rejoins-la.</p>` : `<p class="muted">Entre collègues : crée une salle et envoie le lien.</p>`}
-		<form class="join" data-form="join">
-			<input type="text" id="code" data-k="code" maxlength="4" placeholder="Code" value="${esc(ui.code)}" aria-label="Code de la salle" autocomplete="off" autocapitalize="characters" spellcheck="false">
-			<button class="btn ${invited ? "primary" : ""}" type="submit" data-k="join">Rejoindre</button>
-		</form>
-		<button class="btn ${invited ? "" : "primary"} big" type="button" data-do="create" data-k="create">Créer une salle</button>
-	</section>
-</div>
-<div class="modes">
-	<section class="card quests">
-		<h2>${icon("target")} Quêtes du jour</h2>
-		<ul class="qlist">${quests.map((q) => `<li class="${q.done ? "done" : ""}"><div><span>${esc(q.text)}</span><div class="bar"><i style="width:${Math.round((100 * q.p) / q.goal)}%"></i></div></div><span class="q-r">${q.done ? icon("check") : `${COIN}${q.reward}`}</span></li>`).join("")}</ul>
-	</section>
-	<section class="card shop-teaser">
-		<h2>${icon("shop")} Boutique</h2>
-		<p class="muted">Offres du jour : −30 %.</p>
-		<div class="teaser">${offers.map((o) => `<span class="tz r-${o.r}">${previewOf(o.type, o.id)}</span>`).join("")}</div>
-		<button class="btn big" type="button" data-do="shop" data-k="shop">Ouvrir la boutique</button>
-	</section>
-</div>
-<details class="card rules" ${ui.rulesOpen ? "open" : ""}><summary><h2>${icon("book")} Règles</h2></summary>${RULES}</details>`
+	return {
+		ranked: { name: "Classée", sub: `${rk.name} · ${d.elo} points`, ic: rankBadge(d.elo, false), text: "Gagne ou perds des points de classement. Pièces ×1,5." },
+		normal: { name: "Partie rapide", sub: "Contre des joueurs en ligne", ic: icon("bolt"), text: "Une table complète en quelques secondes, sans enjeu de classement." },
+		bots: { name: "Entraînement", sub: `${ui.bots} bot${ui.bots > 1 ? "s" : ""} · ${ui.rounds} manches`, ic: icon("bot"), text: "Contre des bots, à ton rythme." },
+		private: { name: "Salle privée", sub: "Entre collègues, avec un lien", ic: icon("users"), text: "Crée une salle et envoie le lien, ou rejoins celle d'un collègue." },
+	}[m]
 }
 
 /* ------------------------------------------------------------------ */
-/* Shop                                                                */
+/* Home: your character in the middle, the rest one tap away            */
+/* ------------------------------------------------------------------ */
+
+function homeView() {
+	const d = Profile.d
+	const lv = Profile.level()
+	const daily = Profile.daily()
+	const quests = Profile.quests()
+	const done = quests.filter((q) => q.done).length
+	const m = modeInfo(ui.mode)
+	const side = [
+		["shop", "shop", "Boutique", `<span class="tag">−30 %</span>`],
+		["locker", "locker", "Casier", ""],
+		["quests", "target", "Quêtes", `<span class="tag ${done === quests.length ? "ok" : ""}">${done}/${quests.length}</span>`],
+		["daily-open", "gift", "Bonus", daily.can ? `<span class="dot" aria-label="disponible"></span>` : ""],
+		["rules", "book", "Règles", ""],
+	]
+	return `
+<header class="home-top">
+	<a class="icon-btn" href="../" aria-label="Tous les jeux">${icon("back")}</a>
+	<button class="profile-chip" type="button" data-do="profile" data-k="profile" aria-label="Ton profil">
+		<span class="pc-c">${charSVG(d.equip.char)}</span>
+		<span class="pc-t"><b>${esc(ME.name)}</b><small>Niveau ${lv.level}</small></span>
+		<span class="pc-r">${rankBadge(d.elo)}</span>
+	</button>
+	<span class="spacer"></span>
+	${coinPill()}${soundBtn()}
+</header>
+<div class="home-main">
+	<nav class="side" aria-label="Menu">${side
+		.map(([act, ic, label, extra]) => `<button class="side-btn" type="button" data-do="${act}" data-k="side-${act}">${icon(ic)}<span>${label}</span>${extra}</button>`)
+		.join("")}</nav>
+	<div class="stage">
+		<p class="stage-t">Main basse</p>
+		<div class="pedestal"><span class="felt t-${d.equip.table}"></span><span class="big-char">${charSVG(d.equip.char, { mood: "happy" })}</span></div>
+		<div class="xp-mini"><span>Niveau ${lv.level}</span><div class="bar"><i style="width:${Math.round((100 * lv.cur) / lv.need)}%"></i></div></div>
+	</div>
+</div>
+<div class="play-bar">
+	<button class="mode-pick m-${ui.mode}" type="button" data-do="modes" data-k="modes" aria-label="Changer de mode : ${m.name}">
+		<span class="mp-ic">${m.ic}</span>
+		<span class="mp-t"><small>Mode</small><b>${m.name}</b><span>${m.sub}</span></span>
+		<span class="chev" aria-hidden="true">›</span>
+	</button>
+	<button class="play" type="button" data-do="play" data-k="play">Jouer</button>
+</div>
+${modalView()}`
+}
+
+/* ------------------------------------------------------------------ */
+/* Windows over the home screen                                        */
+/* ------------------------------------------------------------------ */
+
+function modalView() {
+	const m = ui.modal
+	if (!m) return ""
+	const d = Profile.d
+	let body = ""
+	if (m === "modes") {
+		body = `<h2 id="modal-t">Choisis ton mode</h2>
+<div class="mode-list">${MODES_ORDER.map((k) => {
+			const x = modeInfo(k)
+			const sel = ui.mode === k
+			const extra = k === "bots"
+				? `<div class="mc-opts"><div class="opt"><span>Bots</span>${stepper("ui-step", "bots", ui.bots, 1, MAX_PLAYERS - 1)}</div><div class="opt"><span>Manches</span>${seg("ui-set", "rounds", ROUNDS, ui.rounds, "Nombre de manches")}</div></div>`
+				: k === "private"
+					? `<form class="join mc-opts" data-form="join"><input type="text" id="code" data-k="code" maxlength="4" placeholder="Code" value="${esc(ui.code)}" aria-label="Code de la salle" autocomplete="off" autocapitalize="characters" spellcheck="false"><button class="btn" type="submit" data-k="join">Rejoindre</button></form>`
+					: ""
+			return `<div class="mode-card m-${k} ${sel ? "sel" : ""}">
+	<button class="mc-main" type="button" data-do="set-mode" data-v="${k}" data-k="mode-${k}" aria-pressed="${sel}">
+		<span class="mp-ic">${x.ic}</span><span class="mc-t"><b>${x.name}</b><small>${x.text}</small></span>${sel ? `<span class="mc-check">${icon("check")}</span>` : ""}
+	</button>${extra}
+</div>`
+		}).join("")}</div>
+${ui.error ? `<p class="err" role="alert">${esc(ui.error)}</p>` : ""}
+<button class="play wide" type="button" data-do="play" data-k="play-modal">Jouer en ${esc(modeInfo(ui.mode).name.toLowerCase())}</button>`
+	} else if (m === "quests") {
+		const quests = Profile.quests()
+		body = `<h2 id="modal-t">${icon("target")} Quêtes du jour</h2>
+<ul class="qlist">${quests.map((q) => `<li class="${q.done ? "done" : ""}"><div><span>${esc(q.text)}</span><div class="bar"><i style="width:${Math.round((100 * q.p) / q.goal)}%"></i></div><small>${q.p} / ${q.goal}</small></div><span class="q-r">${q.done ? icon("check") : `${COIN}${q.reward}`}</span></li>`).join("")}</ul>
+<p class="muted">Les pièces d'une quête arrivent à la fin de la partie qui la termine. Trois nouvelles quêtes chaque jour.</p>`
+	} else if (m === "daily") {
+		const st = Profile.daily()
+		const cur = ((st.streak - 1) % 7) + 1
+		body = `<h2 id="modal-t">${icon("gift")} Bonus du jour</h2>
+<p class="muted">${st.can ? `Jour ${st.streak} de ta série : reviens chaque jour, le bonus grandit.` : "Déjà récupéré aujourd'hui : reviens demain pour la suite de ta série."}</p>
+<ol class="days">${st.days.map((r, i) => `<li class="${i + 1 < cur || (!st.can && i + 1 === cur) ? "past" : st.can && i + 1 === cur ? "now" : ""}"><small>J${i + 1}</small>${r}</li>`).join("")}</ol>
+${st.can ? `<button class="play wide" type="button" data-do="daily" data-k="daily">${COIN} Récupérer ${st.reward}</button>` : `<button class="btn big" type="button" data-do="close-modal">Fermer</button>`}`
+	} else if (m === "profile") {
+		const lv = Profile.level()
+		const rk = rankOf(d.elo)
+		body = `<h2 id="modal-t">Ton profil</h2>
+<div class="pf-head"><span class="pf-c">${charSVG(d.equip.char, { mood: "happy" })}</span>
+	<div class="field"><label for="name">Pseudo</label><input type="text" id="name" data-k="name" maxlength="16" value="${esc(ME.name)}" autocomplete="nickname" spellcheck="false"></div></div>
+<div class="pf-stats">
+	<div class="pf-box"><span class="eyebrow">Niveau ${lv.level}</span><div class="bar"><i style="width:${Math.round((100 * lv.cur) / lv.need)}%"></i></div><small>${lv.cur} / ${lv.need} XP</small></div>
+	<div class="pf-box"><span class="eyebrow">Classement</span><span class="rank-line">${rankBadge(d.elo)}<b>${rk.name}</b><small>${d.elo}</small></span><small>Meilleur : ${d.bestElo}${rk.next ? ` · ${rk.next.name} à ${rk.next.min}` : ""}</small></div>
+	<div class="pf-box"><span class="eyebrow">Parties</span><b class="big-n">${d.games}</b><small>${d.wins} victoire${d.wins > 1 ? "s" : ""}${d.games ? ` · ${Math.round((100 * d.wins) / d.games)} %` : ""}</small></div>
+</div>
+<p class="muted">Ton profil est gardé dans ce navigateur.</p>`
+	} else if (m === "invite") {
+		body = `<h2 id="modal-t">${icon("users")} On t'attend !</h2>
+<p>Un collègue t'invite dans la salle <b class="mono">${esc(ui.code)}</b>.</p>
+<div class="field"><label for="name">Ton pseudo</label><input type="text" id="name" data-k="name" maxlength="16" value="${esc(ME.name)}" autocomplete="nickname" spellcheck="false"></div>
+${ui.error ? `<p class="err" role="alert">${esc(ui.error)}</p>` : ""}
+<button class="play wide" type="button" data-do="join-invite" data-k="join-invite">Rejoindre la salle</button>`
+	}
+	return `<div class="modal-back" data-do="close-modal" aria-hidden="true"></div>
+<div class="modal m-${m}" role="dialog" aria-modal="true" aria-labelledby="modal-t">
+	<button class="icon-btn modal-x" type="button" data-do="close-modal" data-k="close-modal" aria-label="Fermer">${icon("x")}</button>
+	${body}
+</div>`
+}
+
+/* ------------------------------------------------------------------ */
+/* Shop and locker                                                     */
 /* ------------------------------------------------------------------ */
 
 function previewOf(type, id) {
@@ -191,17 +244,36 @@ function itemCard(type, item, deal) {
 	${btn}
 </article>`
 }
+const tabsView = (counts) => `<div class="tabs" role="tablist" aria-label="Catégories">${SHOP_TABS.map(([t, label]) => `<button type="button" role="tab" aria-selected="${ui.shopTab === t}" data-do="tab" data-v="${t}" data-k="tab-${t}">${label}${counts ? ` <small>${counts[t]}</small>` : ""}</button>`).join("")}</div>`
+
 function shopView() {
 	const offers = Profile.offers()
 	return `
 <nav class="topnav"><button class="back" type="button" data-do="menu" data-k="menu">${icon("back")} Menu</button><div class="row">${coinPill()}${soundBtn()}</div></nav>
 <h1 class="h-page">Boutique</h1>
-<p class="muted">Chaque pièce gagnée en partie se garde : dépense-les ici pour changer de personnage, de table, de fond d'écran ou d'effet.</p>
+<p class="muted">Chaque pièce gagnée en partie se garde : dépense-les ici, puis équipe tes objets dans ton casier.</p>
 <section class="card offers"><h2>${icon("gift")} Offres du jour <small>−30 %, renouvelées à minuit</small></h2>
 	<div class="items">${offers.map((o) => itemCard(o.type, o, Profile.owns(o.type, o.id) ? null : o.deal)).join("")}</div>
 </section>
-<div class="tabs" role="tablist" aria-label="Catégories">${SHOP_TABS.map(([t, label]) => `<button type="button" role="tab" aria-selected="${ui.shopTab === t}" data-do="tab" data-v="${t}" data-k="tab-${t}">${label}</button>`).join("")}</div>
+${tabsView()}
 <div class="items">${SHOP[ui.shopTab].map((i) => itemCard(ui.shopTab, i)).join("")}</div>`
+}
+
+function lockerView() {
+	const d = Profile.d
+	const counts = Object.fromEntries(SHOP_TABS.map(([t]) => [t, `${SHOP[t].filter((i) => Profile.owns(t, i.id)).length}/${SHOP[t].length}`]))
+	const owned = SHOP[ui.shopTab].filter((i) => Profile.owns(ui.shopTab, i.id))
+	const missing = SHOP[ui.shopTab].length - owned.length
+	return `
+<nav class="topnav"><button class="back" type="button" data-do="menu" data-k="menu">${icon("back")} Menu</button><div class="row">${coinPill()}${soundBtn()}</div></nav>
+<h1 class="h-page">Casier</h1>
+<section class="locker-stage">
+	<div class="pedestal"><span class="felt t-${d.equip.table}"></span><span class="big-char">${charSVG(d.equip.char, { mood: "happy" })}</span></div>
+	<button class="btn" type="button" data-do="fxprev" data-id="${d.equip.fx}" data-k="fx-try">${previewOf("fx", d.equip.fx)} Tester ton effet</button>
+</section>
+${tabsView(counts)}
+<div class="items">${owned.map((i) => itemCard(ui.shopTab, i)).join("")}</div>
+${missing ? `<button class="btn big" type="button" data-do="shop" data-k="to-shop">${icon("shop")} ${missing} autre${missing > 1 ? "s" : ""} à la boutique</button>` : `<p class="muted">Tu as toute la collection !</p>`}`
 }
 
 /* ------------------------------------------------------------------ */
@@ -224,11 +296,13 @@ function queueView() {
 }
 
 function topBar(meta = "") {
-	const mode = room.s?.mode
+	const s = room.s
+	const mode = s?.mode
+	const chat = s && s.phase !== "choose" && s.phase !== "reveal" && mode !== "bots"
 	return `<header class="top">
-	<div class="brand">${COIN} Main basse ${mode ? `<span class="mode-tag m-${mode}">${MODE_LABEL[mode]}</span>` : ""}</div>
+	<div class="brand">${COIN}<span class="bt">Main basse</span>${mode ? `<span class="mode-tag m-${mode}">${MODE_LABEL[mode]}</span>` : ""}</div>
 	<div class="meta">${meta}</div>
-	<div class="row">${soundBtn()}
+	<div class="row">${chat ? `<button class="icon-btn" type="button" data-do="chat" data-k="chat-top" aria-label="Messages" aria-expanded="${ui.chatOpen}">${icon("chat")}${ui.unread ? `<span class="unread">${ui.unread}</span>` : ""}</button>` : ""}${soundBtn()}
 		<button class="icon-btn" type="button" data-do="rules" data-k="rules" aria-label="Règles">${icon("book")}</button>
 		<button class="icon-btn" type="button" data-do="leave" data-k="leave" aria-label="Quitter">${icon("out")}</button>
 	</div>
@@ -323,12 +397,30 @@ function purseLayout(m) {
 }
 const fix = (n) => Math.round(n * 100) / 100
 
+// A seat seen from its anchor (the chest's centre), in table units: the character above, the name below.
+const SEAT_BOX = { half: 8.5, top: 16, bottom: 9.8 }
+// How far an arrow leaving (or reaching) a seat in direction (ox, oy) travels before it is clear of it.
+function seatEdge(ox, oy) {
+	const across = Math.abs(ox) > 1e-3 ? SEAT_BOX.half / Math.abs(ox) : Infinity
+	const along = oy < -1e-3 ? SEAT_BOX.top / -oy : oy > 1e-3 ? SEAT_BOX.bottom / oy : Infinity
+	return Math.min(across, along) + 1
+}
+
 // A slightly bent arrow from a seat to its target, with its head drawn by hand.
-function arrow(x1, y1, x2, y2, startPad, endPad) {
+function arrow(x1, y1, x2, y2, toSeat) {
 	const dx = x2 - x1
 	const dy = y2 - y1
 	const L = Math.hypot(dx, dy) || 1
 	const [ux, uy] = [dx / L, dy / L]
+	let startPad = seatEdge(ux, uy)
+	let endPad = toSeat ? seatEdge(-ux, -uy) : 7
+	// Short trips (a seat next to a purse) keep at least a visible stub.
+	const room_ = L - 6
+	if (startPad + endPad > room_) {
+		const k = Math.max(0.2, room_ / (startPad + endPad))
+		startPad *= k
+		endPad *= k
+	}
 	const [sx, sy] = [x1 + ux * startPad, y1 + uy * startPad]
 	const [ex, ey] = [x2 - ux * endPad, y2 - uy * endPad]
 	const bend = Math.min(5, L / 8)
@@ -356,6 +448,32 @@ function seatMood(s, id) {
 	return p?.rest ? "sleep" : ""
 }
 
+// The end-of-round window, in the middle of the table once the arrows have landed.
+function roundPop(s) {
+	const humans = s.players.filter((p) => !p.bot && !p.away)
+	const nReady = humans.filter((p) => s.ready[p.id]).length
+	const imReady = !!s.ready[ME.id] || room.my.ready === s.round
+	const waitingFor = humans.filter((p) => !s.ready[p.id] && p.id !== ME.id)
+	const lastRound = s.round >= s.cfg.rounds
+	const label = imReady
+		? waitingFor.length ? `On attend ${esc(joinNames(waitingFor.map((p) => p.name)))}…` : "C'est parti…"
+		: lastRound ? "Voir le classement" : "Manche suivante"
+	const foot = [humans.length > 1 ? `${nReady}/${humans.length} prêts` : "", room.localDeadline ? `suite dans <span data-left></span>` : ""].filter(Boolean).join(" · ")
+	if (ui.peek === s.gid + ":" + s.round) {
+		return `<div class="rp-mini">
+	<button class="btn primary" type="button" data-do="ready" data-k="ready" ${imReady ? "disabled" : ""}>${label}</button>
+	<button class="btn" type="button" data-do="unpeek" data-k="unpeek">Résultat</button>
+</div>`
+	}
+	const o = myOutcome(s)
+	return `<div class="round-pop ${o.mood}" role="dialog" aria-labelledby="rp-t">
+	<p class="rp-t" id="rp-t">Manche ${s.round} / ${s.cfg.rounds}</p>
+	<p class="rp-main">${o.text}</p>
+	<button class="btn primary big" type="button" data-do="ready" data-k="ready" ${imReady ? "disabled" : ""}>${label}</button>
+	<div class="rp-foot">${foot ? `<span>${foot}</span>` : ""}<button class="link" type="button" data-do="peek" data-k="peek">Voir la table</button></div>
+</div>`
+}
+
 function tableView(anim, el) {
 	const s = room.s
 	const rev = s.phase === "reveal"
@@ -366,16 +484,17 @@ function tableView(anim, el) {
 	const legal = room.legal
 	const sel = room.selected
 	const pos = Object.fromEntries(seats.map((x) => [x.p.id, x]))
+	const idx = Object.fromEntries(s.players.map((p, i) => [p.id, i]))
 	const now = performance.now()
 
 	// Arrows: everyone's choices once revealed, only mine while choosing.
 	const arrows = []
 	const draw = (from, a, k, cls) => {
-		let tx, ty, pad
-		if (a[0] === "s") ({ x: tx, y: ty } = purses[+a.slice(1)] || {}), (pad = 6.5)
-		else if (a.startsWith("v:") && pos[a.slice(2)]) ({ x: tx, y: ty } = pos[a.slice(2)]), (pad = 7)
-		else return
-		const { shaft, head } = arrow(from.x, from.y, tx, ty, 7.5, pad)
+		let to
+		if (a[0] === "s") to = purses[+a.slice(1)]
+		else if (a.startsWith("v:")) to = pos[a.slice(2)]
+		if (!to) return
+		const { shaft, head } = arrow(from.x, from.y, to.x, to.y, a[0] !== "s")
 		arrows.push(`<g class="arrow ${cls}" style="--pc:${colorOf(from.i)};--d:${(k * 0.16).toFixed(2)}s"><path class="shaft" d="${shaft}" pathLength="1"/><path class="head" d="${head}"/></g>`)
 	}
 	if (rev) seats.forEach((x, k) => L.act[x.p.id] && draw(x, L.act[x.p.id], k, ""))
@@ -390,9 +509,9 @@ function tableView(anim, el) {
 			let out = ""
 			if (rev) {
 				const ids = Object.keys(L.act).filter((id) => L.act[id] === a)
-				if (ids.length > 1) (cls = "clash"), (out = `<span class="out bad">${icon("zap")} Collision</span>`)
-				else if (ids.length) (cls = "win"), (out = `<span class="out ok">+${n} ${esc(nameOf(ids[0]))}</span>`)
-				else (cls = "none"), (out = `<span class="out dim">+1</span>`)
+				if (ids.length > 1) (cls = "clash"), (out = `<span class="out bad" title="Collision">${icon("zap")}</span>`)
+				else if (ids.length) (cls = "win"), (out = `<span class="out ok" style="--wc:${colorOf(idx[ids[0]])}" title="${esc(nameOf(ids[0]))}">+${n}</span>`)
+				else (cls = "none"), (out = `<span class="out dim" title="Personne : elle grossit">+1</span>`)
 			}
 			const can = !rev && legal.includes(a)
 			return `<button class="purse ${cls} ${sel === a ? "sel" : ""}" type="button" style="left:${fix(x)}%;top:${fix(y)}%" data-do="pick" data-a="${a}" data-k="${a}" data-target="${a}" ${can ? "" : "disabled"} aria-pressed="${sel === a}" aria-label="Bourse ${LETTERS[i]} : ${coins(n)}">
@@ -410,7 +529,7 @@ function tableView(anim, el) {
 			const len = Math.hypot(50 - x, 50 - y) || 1
 			const gaze = [(50 - x) / len, (50 - y) / len]
 			const bubble = room.bubbles[p.id]
-			const showBubble = bubble && now - bubble.at < 3200
+			const showBubble = bubble && now - bubble.at < BUBBLE_MS
 			// While choosing, a badge on the chest: ready, thinking, resting or offline.
 			let status = ""
 			if (!rev) {
@@ -419,17 +538,20 @@ function tableView(anim, el) {
 				else if (s.locked[p.id]) status = `<span class="stb done" title="A choisi">${icon("check")}</span>`
 				else status = `<span class="stb think" title="Réfléchit"><i></i><i></i><i></i></span>`
 			}
+			// Results: what this seat won or lost floats up once, then the chest shows the new count.
 			let delta = ""
 			let guard = ""
 			if (rev) {
 				const gain = L.gain[p.id]
 				const stolen = L.ev.find((e) => e.t === "steal" && e.victim === p.id)
 				const net = gain - (stolen?.n || 0)
-				if (L.act[p.id] === "g") (delta = `<span class="delta safe">${icon("lock")} +${L.butin[p.id]}</span>`), (guard = `<span class="shield">${icon("hand")}</span>`)
-				else if (stolen || gain) delta = `<span class="delta ${net >= 0 ? "up" : "down"}">${net >= 0 ? "+" : "−"}${Math.abs(net)}</span>`
-				if (L.ev.some((e) => e.t === "blocked" && e.victim === p.id) && !guard) guard = `<span class="shield">${icon("hand")}</span>`
+				if (L.act[p.id] === "g") guard = `<span class="shield">${icon("hand")}</span>`
+				if (L.ev.some((e) => e.t === "blocked" && e.victim === p.id)) guard = `<span class="shield">${icon("hand")}</span>`
+				if (anim) {
+					if (L.act[p.id] === "g") delta = `<span class="delta safe">${icon("lock")} +${L.butin[p.id]}</span>`
+					else if (stolen || gain) delta = `<span class="delta ${net >= 0 ? "up" : "down"}">${net >= 0 ? "+" : "−"}${Math.abs(net)}</span>`
+				}
 			}
-			// Practice bots already look like robots: no extra tag, so names keep their room.
 			const tag = s.mode === "ranked" ? rankBadge(p.elo) : ""
 			const aria = mine ? `Ton coffre : ${coins(p.butin)}. Poser la main dessus pour le mettre à l'abri` : `Coffre ${de(p.name)}${esc(p.name)} : ${coins(p.butin)}. Le voler`
 			return `<div class="seat ${mine ? "me" : ""} ${p.away ? "away" : ""} ${mood}" style="left:${fix(x)}%;top:${fix(y)}%;--pc:${colorOf(i)};--k:${k}">
@@ -451,8 +573,17 @@ function tableView(anim, el) {
 		<svg class="arrows" viewBox="0 0 100 100" aria-hidden="true">${arrows.join("")}</svg>
 		${purseHtml}
 		${seatHtml}
+		${rev && room.me() ? roundPop(s) : ""}
 	</div>
 </section>`
+}
+
+// Quick emotes on the right of the table: one tap, nothing to open.
+function railView() {
+	return `<aside class="rail" aria-label="Émotes">
+	${EMOTES.slice(0, 6).map((e) => `<button class="rail-btn" type="button" data-do="emo" data-v="${e}" aria-label="Envoyer ${e}">${e}</button>`).join("")}
+	<button class="rail-btn chat" type="button" data-do="chat" data-k="chat" aria-label="Messages" aria-expanded="${ui.chatOpen}">${icon("chat")}${ui.unread ? `<span class="unread">${ui.unread}</span>` : ""}</button>
+</aside>`
 }
 
 /* ------------------------------------------------------------------ */
@@ -559,27 +690,17 @@ function gameView() {
 	room.selected = !rev && room.my.pick?.r === s.round ? room.my.pick.a : null
 	// Results animate for a few seconds; a refresh in the middle resumes them where they were.
 	const el = rev && room.revealAt ? (performance.now() - room.revealAt) / 1000 : 99
-	const anim = rev && el < 4
-	const meta = `<span>Manche <b>${s.round}</b> / ${s.cfg.rounds}</span>${s.code && s.mode === "private" ? `<span>Salle <b class="mono">${esc(s.code)}</b></span>` : ""}`
-	let next = ""
-	if (rev && me) {
-		const humans = s.players.filter((p) => !p.bot && !p.away)
-		const nReady = humans.filter((p) => s.ready[p.id]).length
-		const imReady = !!s.ready[ME.id] || room.my.ready === s.round
-		const lastRound = s.round >= s.cfg.rounds
-		const info = humans.length > 1 ? `<span class="muted">${nReady} / ${humans.length} prêt${nReady > 1 ? "s" : ""}${room.localDeadline ? ` · suite dans <span data-left></span>` : ""}</span>` : room.localDeadline ? `<span class="muted">Suite dans <span data-left></span></span>` : ""
-		next = `<div class="next-row"><button class="btn primary big" type="button" data-do="ready" data-k="ready" ${imReady ? "disabled" : ""}>${imReady ? "Prêt" : lastRound ? "Voir le classement" : "Manche suivante"}</button>${info}</div>`
-	}
+	const anim = rev && el < 5
+	const meta = `<span>Manche <b>${s.round}</b> / ${s.cfg.rounds}</span>${s.code && s.mode === "private" ? `<span class="code-meta">Salle <b class="mono">${esc(s.code)}</b></span>` : ""}`
 	const sum = rev
 		? `<details class="card sum" open data-sum="cur"><summary><h2>Manche ${s.round} : qui a fait quoi</h2></summary>${summaryList()}</details>`
 		: s.last && s.round > 1
 			? `<details class="card sum" ${ui.prevOpen ? "open" : ""} data-sum="prev"><summary><h2>Manche ${s.round - 1} : qui a fait quoi</h2></summary>${summaryList()}</details>`
 			: ""
 	return `${topBar(meta)}
-${banner()}
+${rev && me ? "" : banner()}
 <div class="timer" data-timer hidden><i></i></div>
-${tableView(anim, -el.toFixed(2))}
-${next}
+<div class="arena">${tableView(anim, -el.toFixed(2))}${railView()}</div>
 ${sum}`
 }
 
@@ -659,8 +780,10 @@ const ui = {
 	prevOpen: false,
 	shopTab: "char",
 	tip: Math.floor(Math.random() * 100),
+	mode: MODES_ORDER.includes(store.get("mb-mode")) ? store.get("mb-mode") : "normal",
+	modal: null,
+	peek: "",
 	chatOpen: false,
-	emoteOpen: false,
 	unread: 0,
 	rewardFx: "",
 	counted: "",
@@ -679,10 +802,14 @@ function render() {
 	applyTheme()
 	const k = document.activeElement?.dataset?.k
 	let html
+	const inGame = room?.s && (room.s.phase === "choose" || room.s.phase === "reveal")
 	if (room) html = !room.s ? connectingView() : room.s.phase === "lobby" ? lobbyView() : room.s.phase === "end" ? endView() : gameView()
 	else if (queue) html = queueView()
 	else if (screen === "shop") html = shopView()
-	else html = menuView()
+	else if (screen === "locker") html = lockerView()
+	else html = homeView()
+	app.className = "wrap" + (inGame ? " in-game" : !room && !queue && screen === "menu" ? " is-home" : "")
+	document.body.classList.toggle("modal-open", !room && !queue && !!ui.modal)
 	app.style.setProperty("--phase", `-${((performance.now() % 4000) / 1000).toFixed(2)}s`)
 	app.innerHTML = html
 	if (k) {
@@ -771,42 +898,38 @@ function onRevealSeen() {
 }
 
 /* ------------------------------------------------------------------ */
-/* Chat and emotes: a dock outside the page, never re-rendered          */
+/* Chat: a panel outside the page, never re-rendered                   */
 /* ------------------------------------------------------------------ */
 
+const BUBBLE_MS = 2800
 const dock = {
-	root: document.getElementById("social"),
-	emoteBtn: document.getElementById("emote-btn"),
-	chatBtn: document.getElementById("chat-btn"),
-	emotePop: document.getElementById("emote-pop"),
 	chatPop: document.getElementById("chat-pop"),
 	log: document.getElementById("chat-log"),
 	form: document.getElementById("chat-form"),
 	input: document.getElementById("chat-in"),
-	unread: document.getElementById("unread"),
+	phr: document.getElementById("chat-phr"),
 	toasts: document.getElementById("toasts"),
 }
-dock.emotePop.innerHTML = `<div class="emos">${EMOTES.map((e) => `<button type="button" data-emo="${e}" aria-label="Émote ${e}">${e}</button>`).join("")}</div>
-<div class="phr">${PHRASES.map((p) => `<button type="button" data-emo="${esc(p)}">${esc(p)}</button>`).join("")}</div>`
+dock.phr.innerHTML = [...PHRASES, ...EMOTES.slice(6)].map((p) => `<button type="button" data-emo="${esc(p)}">${esc(p)}</button>`).join("")
 
 function renderDock() {
-	const on = !!room?.s
-	dock.root.hidden = !on
-	if (!on) return
-	dock.chatBtn.hidden = room.s.mode === "bots"
-	dock.emotePop.hidden = !ui.emoteOpen
-	dock.chatPop.hidden = !ui.chatOpen || dock.chatBtn.hidden
-	dock.emoteBtn.setAttribute("aria-expanded", ui.emoteOpen)
-	dock.chatBtn.setAttribute("aria-expanded", ui.chatOpen)
-	dock.unread.hidden = !ui.unread
-	dock.unread.textContent = ui.unread
+	dock.chatPop.hidden = !(room?.s && ui.chatOpen)
 }
 function renderChatLog() {
 	if (!room) return
 	dock.log.innerHTML = room.chat.length
 		? room.chat.map((m) => `<li class="${m.who === ME.id ? "me" : ""}"><b>${esc(m.name)}</b> ${esc(m.text)}</li>`).join("")
-		: `<li class="muted">Pas encore de message. Sois poli, c'est entre collègues 😉</li>`
+		: `<li class="muted">Pas encore de message. Sois sympa, c'est entre collègues 😉</li>`
 	dock.log.scrollTop = dock.log.scrollHeight
+}
+function toggleChat(open = !ui.chatOpen) {
+	ui.chatOpen = open
+	if (open) {
+		ui.unread = 0
+		renderChatLog()
+		if (matchMedia("(pointer: fine)").matches) setTimeout(() => dock.input.focus(), 0)
+	}
+	render()
 }
 function toast(html) {
 	const el = document.createElement("div")
@@ -825,31 +948,16 @@ function onSocialAdded(who, kind, text) {
 			ui.unread += 1
 			toast(`<b>${esc(room.nameOf(who))}</b> ${esc(text)}`)
 		}
-	}
+	} else if (ui.chatOpen) renderChatLog()
 	render()
-	setTimeout(() => room && render(), 3300)
+	setTimeout(() => room && render(), BUBBLE_MS + 100)
 }
-dock.emoteBtn.addEventListener("click", () => {
-	ui.emoteOpen = !ui.emoteOpen
-	ui.chatOpen = false
-	renderDock()
-})
-dock.chatBtn.addEventListener("click", () => {
-	ui.chatOpen = !ui.chatOpen
-	ui.emoteOpen = false
-	if (ui.chatOpen) {
-		ui.unread = 0
-		renderChatLog()
-		setTimeout(() => dock.input.focus(), 0)
-	}
-	renderDock()
-})
-dock.emotePop.addEventListener("click", (e) => {
+dock.chatPop.addEventListener("click", (e) => {
+	if (e.target.closest("[data-close-chat]")) return toggleChat(false)
 	const b = e.target.closest("[data-emo]")
 	if (!b || !room) return
 	room.say("emo", b.dataset.emo)
-	ui.emoteOpen = false
-	renderDock()
+	renderChatLog()
 })
 dock.form.addEventListener("submit", (e) => {
 	e.preventDefault()
@@ -877,9 +985,21 @@ function setUrl(code) {
 	history.replaceState(null, "", u)
 }
 function resetSocial() {
-	ui.chatOpen = ui.emoteOpen = false
+	ui.chatOpen = false
 	ui.unread = 0
+	ui.modal = null
 	dock.toasts.innerHTML = ""
+}
+// The play button: the mode chosen last time, straight away.
+function play() {
+	Sound.play("tap")
+	if (ui.mode === "ranked" || ui.mode === "normal") return startQueue(ui.mode)
+	if (ui.mode === "bots") return startSolo()
+	return startOnline(newCode(), true)
+}
+function setMode(m) {
+	ui.mode = m
+	store.set("mb-mode", m)
 }
 function startSolo() {
 	ui.error = ""
@@ -972,10 +1092,49 @@ app.addEventListener("click", (e) => {
 		case "ui-step":
 			ui.bots = clamp(ui.bots + +v, 1, MAX_PLAYERS - 1)
 			store.set("mb-bots", ui.bots)
+			setMode("bots")
 			return render()
 		case "ui-set":
 			ui.rounds = +v
 			store.set("mb-rounds", v)
+			setMode("bots")
+			return render()
+		case "play": return play()
+		case "set-mode":
+			Sound.play("tap")
+			setMode(v)
+			ui.modal = null
+			ui.error = ""
+			return render()
+		case "modes":
+		case "quests":
+		case "profile":
+			Sound.play("tap")
+			ui.modal = d.do
+			return render()
+		case "daily-open":
+			Sound.play("tap")
+			ui.modal = "daily"
+			return render()
+		case "close-modal":
+			ui.modal = null
+			ui.error = ""
+			return render()
+		case "join-invite":
+			ui.modal = null
+			return startOnline(ui.code, false)
+		case "locker":
+			screen = "locker"
+			ui.modal = null
+			scrollTo(0, 0)
+			return render()
+		case "emo": return room?.say("emo", v)
+		case "chat": return toggleChat()
+		case "peek":
+			ui.peek = room.s.gid + ":" + room.s.round
+			return render()
+		case "unpeek":
+			ui.peek = ""
 			return render()
 		case "cfg-step": return room.hostConfig({ [d.key]: room.s.cfg[d.key] + +v })
 		case "cfg-set": return room.hostConfig({ [d.key]: +v })
@@ -1006,10 +1165,12 @@ app.addEventListener("click", (e) => {
 			return render()
 		case "shop":
 			screen = "shop"
+			ui.modal = null
 			scrollTo(0, 0)
 			return render()
 		case "menu":
 			screen = "menu"
+			ui.modal = null
 			scrollTo(0, 0)
 			return render()
 		case "tab":
@@ -1022,6 +1183,7 @@ app.addEventListener("click", (e) => {
 			Sound.play("buy")
 			burst(Profile.d.equip.fx === "simple" ? "pluie" : Profile.d.equip.fx, x, y)
 			toast(`${COIN} <b>+${n} pièces</b> : à demain pour la suite de ta série !`)
+			ui.modal = null
 			return render()
 		}
 		case "fxprev": return burst(d.id, ...centerOf(b))
@@ -1042,6 +1204,14 @@ app.addEventListener("click", (e) => {
 			if (!owned) burst(type === "fx" ? id : Profile.d.equip.fx, x, y)
 			return render()
 		}
+	}
+})
+document.addEventListener("keydown", (e) => {
+	if (e.key !== "Escape") return
+	if (ui.chatOpen) return toggleChat(false)
+	if (ui.modal && !room && !queue) {
+		ui.modal = null
+		render()
 	}
 })
 app.addEventListener("keydown", (e) => {
@@ -1078,6 +1248,14 @@ function openRules() {
 	else dlg.setAttribute("open", "")
 }
 
-// A reload inside a room you had joined takes you straight back to it.
+// A reload inside a room you had joined takes you straight back to it. An invitation link asks to join;
+// otherwise the daily bonus, if any, greets you once per visit.
 if (ui.code && store.get("mb-room", true) === ui.code) startOnline(ui.code, false)
-else render()
+else {
+	if (ui.code) ui.modal = "invite"
+	else if (Profile.daily().can && !store.get("mb-daily-shown", true)) {
+		ui.modal = "daily"
+		store.set("mb-daily-shown", "1", true)
+	}
+	render()
+}
