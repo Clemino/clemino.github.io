@@ -12,6 +12,7 @@ site/                   Publié tel quel sur https://clemino.github.io
 ├── cours/              Bibliothèque : connexion, matières, propositions, accès
 ├── palworld/           Palworld : parcours des objets de collection et liste des donjons. Page autonome venue
 │                       de clemino/palworld, dont les coches sont communes à tous les visiteurs, sans compte
+├── jeu/                Main basse : jeu de pièces de 2 à 10 joueurs, en ligne entre collègues ou contre des bots
 ├── admin/              Droit administratif   ┐
 ├── contrats/           Droit des contrats    │
 ├── culture/            Culture générale      │ générés par moteur/ :
@@ -79,6 +80,7 @@ Projet `cours`, connexion par Google uniquement.
 | `palworld_items` | Coches de la page Palworld, communes à tous les visiteurs |
 
 - La page Palworld n'a pas de compte : tout visiteur lit les coches et en change avec la fonction `palworld_set`, qui n'accepte que des objets du parcours et des entrées de donjon. Table et fonction sont créées par `supabase/palworld.sql`.
+- La page Jeu n'utilise ni compte ni table : les joueurs d'une salle s'échangent l'état de la partie par un canal Supabase Realtime (diffusion et présence), `main-basse:<code>`. Le créateur de la salle fait tourner la partie et ses bots ; s'il part, le joueur suivant reprend avec le dernier état reçu. Pour essayer le jeu en ligne sans Supabase, entre onglets d'un même navigateur : `/jeu/?reseau=local`.
 - Les règles de Supabase empêchent de suivre une matière sans y avoir accès, et cachent celles dont l'accès a été retiré ; la progression reste enregistrée. Elles sont dans `supabase/acces-par-personne.sql`.
 - La clé secrète, qui sert à `scripts/proposals.mjs`, est dans `.env.local` sur le PC (ignoré par git), et dans un secret réseau de l'environnement claude.ai/code. Elle ne doit apparaître nulle part ailleurs.
 - `.github/workflows/supabase-keepalive.yml` réveille le projet deux fois par semaine : sans activité, l'offre gratuite le met en pause.
