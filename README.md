@@ -31,6 +31,7 @@ scripts/relecture/      Outils du relecteur : serveur local, Supabase simulé, n
 docs/                   Consignes pour Claude, liste des choses à faire, et rapports du relecteur (relectures/)
 .claude/skills/         Skill creer-une-matiere, pour Claude Code
 .claude/agents/         Agent relecteur-site, pour Claude Code
+.claude/settings.json   Réglages de Claude Code : commits au nom de Clément, sans mention de Claude
 .github/workflows/      Publication du site et réveil de Supabase
 ```
 

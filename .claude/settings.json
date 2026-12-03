@@ -1,0 +1,18 @@
+{
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && git config user.name 'Clement OTERO' && git config user.email '153305674+Clemino@users.noreply.github.com'"
+          }
+        ]
+      }
+    ]
+  }
+}
