@@ -27,8 +27,10 @@ moteur/                 Moteur des cours et contenu de chaque matière (courses/
 sources/<id>/           Documents d'origine de chaque matière, avec leur version texte
 supabase/               Scripts SQL à lancer dans Supabase
 scripts/proposals.mjs   Traitement des matières proposées depuis la bibliothèque
-docs/                   Consignes pour Claude et liste des choses à faire
+scripts/relecture/      Outils du relecteur : serveur local, Supabase simulé, navigateur, balayage automatique
+docs/                   Consignes pour Claude, liste des choses à faire, et rapports du relecteur (relectures/)
 .claude/skills/         Skill creer-une-matiere, pour Claude Code
+.claude/agents/         Agent relecteur-site, pour Claude Code
 .github/workflows/      Publication du site et réveil de Supabase
 ```
 
@@ -95,3 +97,5 @@ Projet `cours`, connexion par Google uniquement.
 
 - `CLAUDE.md` renvoie Claude vers `docs/questions-de-cours.md` pour répondre à une question de cours, vers `docs/a-faire.md` pour ce qui reste à faire, et vers le skill `creer-une-matiere` pour créer une matière proposée.
 - `sources/<id>/` garde les documents d'origine de chaque matière et une version texte de chacun, avec des repères `[page N]` pour citer la page.
+- L'agent `relecteur-site` parcourt tout le site comme un visiteur, un élève et l'administrateur, sur téléphone, tablette et ordinateur. Il teste chaque fonction et compte les clics des tâches fréquentes, puis écrit son rapport dans `docs/relectures/` et met à jour `docs/a-faire.md`. Il travaille sur le dossier `site/` servi en local, avec un Supabase simulé : il ne touche jamais aux vraies données. Pour le lancer : « passe le relecteur sur le site », ou sur une partie seulement.
+- Le balayage automatique se lance aussi seul : `cd scripts/relecture && npm install && cd ../.. && node scripts/relecture/scan.mjs`. Son résumé est dans `.relecture/<date>/scan/resume.md`, qui n'est pas versionné.
