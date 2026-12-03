@@ -3,6 +3,7 @@
 import Link from "next/link"
 import { COURSE } from "@/content/course"
 import { ModuleList } from "@/components/study/ModuleList"
+import { ThemeToggle } from "@/components/chrome/ThemeToggle"
 
 export function ModuleSidebar({ activeSlug }: { activeSlug?: string }) {
   return (
@@ -65,11 +66,14 @@ export function ModuleSidebar({ activeSlug }: { activeSlug?: string }) {
         </ul>
       </nav>
 
-      <div className="border-t border-[var(--border)] px-4 py-2 font-mono text-[10px] text-[var(--fg-3)]">
-        <kbd className="rounded border border-[var(--border)] bg-[var(--bg-2)] px-1">
-          d
-        </kbd>{" "}
-        toggle theme
+      <div className="flex items-center justify-between border-t border-[var(--border)] px-2 py-1.5">
+        <ThemeToggle withLabel />
+        <span className="pr-2 font-mono text-[10px] text-[var(--fg-3)]">
+          touche{" "}
+          <kbd className="rounded border border-[var(--border)] bg-[var(--bg-2)] px-1">
+            d
+          </kbd>
+        </span>
       </div>
     </aside>
   )
