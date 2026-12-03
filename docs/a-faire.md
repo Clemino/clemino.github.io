@@ -6,11 +6,6 @@
 
 - [ ] **Ajouter des proches à la liste de test Google.** L'appli Google reste en mode Test, comme Clément l'a décidé le 9 novembre 2026 : seuls les comptes de sa liste peuvent se connecter, donc ouvrir un cours. Il faut leurs adresses Gmail exactes, à ajouter dans la [console Google, page Audience](https://console.cloud.google.com/auth/audience?project=cours-513918), bouton **Add users** (100 personnes maximum). À la première connexion, Google affiche « Google n'a pas validé cette application » : il faut cliquer sur **Continuer**.
 
-## Site
-
-- [ ] **Compléter Trading :** 18 sections de théorie rédigées sur 83 prévues ; les modules 4 à 15 sont presque vides. Le contenu se trouve dans `moteur/courses/trd/`, puis se publie avec `cd moteur && pnpm publish:course trd`.
-- [ ] **Ajouter les ateliers d'IA responsable** (diapositives 18, 27 et 34), si leurs documents sont disponibles : le PDF ne contient que leurs titres.
-
 ## Jeux (`site/jeu/`)
 
 Main basse a reçu le 1er décembre 2026 la table ronde, la boutique, les quêtes, le bonus du jour, les parties rapides et classées, le chat et les émotes. Dégaine !, un duel de cow-boys à rôles secrets inspiré du genre de Bang!, mais avec ses propres nom, héros, cartes et dessins, est arrivé le même jour.
@@ -32,8 +27,8 @@ Main basse a reçu le 1er décembre 2026 la table ronde, la boutique, les quête
 Relevé le 10 novembre 2026 en parcourant le site comme un étudiant.
 
 - [ ] **Dire que l'accès se fait sur invitation.** La page de connexion promet « choisis tes cours dans la bibliothèque », mais un nouveau compte n'a accès à rien et lit « Aucune matière ne t'est encore ouverte ». Une personne absente de la liste de test Google est bloquée par Google, sans explication sur le site. Le dire avant la connexion, avec à qui demander l'accès.
-- [ ] **Afficher le titre de la matière créée dans « Mes propositions ».** La liste reprend le titre et la catégorie tels qu'ils ont été saisis (« IA-responsable · informatique »), à côté de la carte « IA responsable · Informatique ».
-- [ ] **Ne pas couper les descriptions des cartes.** Celle d'IA responsable s'arrête à « explicabilité,… ». Les titres des cartes ne sont pas non plus à la même hauteur : celui de Trading est plus bas que celui d'IA responsable.
+- [ ] **Afficher le titre de la matière créée dans « Mes propositions ».** La liste reprend le titre et la catégorie tels qu'ils ont été saisis, et non ceux de la matière créée.
+- [ ] **Ne pas couper les descriptions des cartes.** Une description longue s'arrête sur « … », et les titres des cartes n'étaient pas tous à la même hauteur. Relevé sur les cartes d'IA responsable et de Trading, supprimées depuis : à vérifier sur les autres.
 - [ ] **Ajouter une icône d'onglet et une description** à `/cours/` et à la racine : pas de favicon (erreur 404), pas de `<meta name="description">` pour le partage d'un lien.
 - [ ] **Ajouter une page 404 au site** (`site/404.html`) : une adresse inconnue affiche celle de GitHub, en anglais.
 - [ ] **Dire qui fait le site et comment le contacter.** Ni la bibliothèque ni les « À propos » des cours ne donnent d'auteur ou de contact. La page de confidentialité est déjà prévue dans « Ouvrir le site à tout le monde ».
@@ -53,7 +48,7 @@ Demandé par Clément le 10 novembre 2026.
 Relevé le 10 novembre 2026. Le moteur est commun aux cours : corriger dans `moteur/`, puis republier chaque cours avec `pnpm publish:course <id>`. Le contenu des cours n'est pas concerné : il vient des documents de chaque matière.
 
 - [ ] **Traduire ce qui reste en anglais et retirer le jargon** : « gate » (« débloquer le gate », « gate — » dans Statistiques), « done », « SM-2 spaced repetition », « ease 2.50 · int 0j », « 1 exos ».
-- [ ] **Un chapitre vide ne doit pas paraître terminé.** Un chapitre sans théorie ni exercice s'affiche « done », car 0 sur 0 compte comme fini, et le quiz de validation demande de finir des exercices qui n'existent pas (Trading, modules 4 à 15). L'afficher « à venir ».
+- [ ] **Un chapitre vide ne doit pas paraître terminé.** Un chapitre sans théorie ni exercice s'affiche « done », car 0 sur 0 compte comme fini, et le quiz de validation demande de finir des exercices qui n'existent pas. L'afficher « à venir ». Aucun cours publié n'a plus de chapitre vide depuis la suppression de Trading : à régler avant d'en publier un.
 - [ ] **Décider si le parcours est vraiment verrouillé.** L'accueil promet un « parcours strictement linéaire et verrouillé », mais « Sauter ce module » valide tout sans rien faire, chaque exercice a « Passer et valider », et la page des examens dit « Accès libre » quand l'accueil affiche « Examens blancs : Verrouillé ».
 - [ ] **La révision ne doit proposer que ce qui a été vu.** Après une seule section lue, elle affiche 30 notions « à réviser » et 1 « en retard », dont des notions de modules encore verrouillés.
 - [ ] **Chercher dans le contenu.** La recherche (Ctrl+K) ne trouve que les titres des modules, chapitres et examens : « Blanco » ne donne rien, alors que l'arrêt est une notion du cours.

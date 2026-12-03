@@ -18,11 +18,9 @@ site/                   Publié tel quel sur https://clemino.github.io
 │   └── degaine/        Dégaine ! : duel de cow-boys à rôles secrets, de 4 à 7 joueurs, avec 12 héros à Super,
 │                       route des niveaux, boutique, quêtes et chat ; mêmes modes que Main basse
 ├── admin/              Droit administratif   ┐
-├── contrats/           Droit des contrats    │
-├── culture/            Culture générale      │ générés par moteur/ :
-├── finances/           Finances publiques    │
-├── ia-responsable/     IA responsable        │ ne pas modifier à la main
-└── trd/                Trading               ┘
+├── contrats/           Droit des contrats    │ générés par moteur/ :
+├── culture/            Culture générale      │ ne pas modifier à la main
+└── finances/           Finances publiques    ┘
 moteur/                 Moteur des cours et contenu de chaque matière (courses/<id>/)
 sources/<id>/           Documents d'origine de chaque matière, avec leur version texte
 supabase/               Scripts SQL à lancer dans Supabase
@@ -64,8 +62,6 @@ pnpm publish:course <id>          # écrit la matière dans site/<id>/
 | `site/contrats/` | Droit des contrats, L2 semestre 3 : sources de l'obligation, réforme de 2016, conclusion du contrat, vices du consentement, capacité et contenu. Les corrigés types servent à s'entraîner : ils ne sont pas officiels. |
 | `site/culture/` | Culture générale, thème « Crises et critiques des démocraties » : populisme, définition du peuple, critiques de la démocratie de Platon à Schmitt, délibération et démocratie libérale, démocratie représentative, partis et civisme. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
 | `site/finances/` | Finances publiques : dépense publique et APU, histoire des finances, État libéral et État providence, principes budgétaires, économie de marché européenne, déficits excessifs, LOLF, structure du budget de l'État, relations financières avec les collectivités. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
-| `site/ia-responsable/` | IA responsable : le dossier de confiance d'un système d'IA, des risques à la décision. |
-| `site/trd/` | Trading, du niveau zéro au bot : marchés, analyse, gestion du risque, backtest, automatisation, certification AMF. |
 
 ## Bibliothèque
 

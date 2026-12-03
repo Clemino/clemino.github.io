@@ -42,7 +42,7 @@ Claude ne lit ni n'affiche jamais cette clé : seul le script s'en sert. Si le s
 
 ## 3. Choisir l'identifiant
 
-Court, en minuscules, sans accent (comme `admin` ou `trd`), et absent de `LIBRARY` dans `site/cours/index.html` comme de `moteur/courses/`. Il ne changera plus jamais : les matières suivies, les accès et la progression pointent dessus.
+Court, en minuscules, sans accent (comme `admin` ou `contrats`), et absent de `LIBRARY` dans `site/cours/index.html` comme de `moteur/courses/`. Il ne changera plus jamais : les matières suivies, les accès et la progression pointent dessus.
 
 ## 4. Récupérer et lire les sources
 
