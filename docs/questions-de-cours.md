@@ -27,28 +27,6 @@ Cours sur le site : https://clemino.github.io/admin/
 
 Coquilles du CM sur la partie 2 : l'arrêt Nicolo fait primer le traité sur la loi même **postérieure** (pas « antérieure ») ; « Gitsy et Fabil » est l'arrêt GISTI et FAPIL (2012) ; « Saran » est Sarran (1998) ; « Connect » est l'arrêt Koné (1996) ; Air Algérie (2012) est un arrêt du Conseil d'État, pas du Conseil constitutionnel ; dans Société Air France (2021), le Conseil constitutionnel déclare la loi conforme, il ne l'« écarte » pas ; Perreux (2009) ne rend pas « toutes les directives » invocables, mais seulement les dispositions précises et inconditionnelles d'une directive non transposée dans les délais.
 
-### Trading : `sources/trd/`
-
-Cours sur le site : https://clemino.github.io/trd/
-
-| Fichier | Contenu |
-|---|---|
-| `Module 1` à `Module 14` (`.pdf` et `.txt`) | Zerodha Varsity, en anglais : marchés, analyse technique et fondamentale, futures, options, fiscalité indienne, devises et matières premières, gestion du risque, systèmes de trading, finance personnelle, modélisation financière (module 13), assurance. |
-| `m1-yale-*` | Cours Financial Markets de Robert Shiller (Yale, ECON 252) : transcription de la leçon 1, supports et QCM de la leçon 8. Les supports sont surtout des images : peu de texte. |
-| `m2-amf-*` | AMF : acheter et vendre en bourse, ordres de bourse, exécution d'un ordre. |
-| `m2-service-public-pea.md` | Service-public.fr : le plan d'épargne en actions (PEA). |
-| `m3-bitcoin-livre-blanc-fr.pdf` | Livre blanc de Bitcoin, en français. |
-| `m3-esma-mica-factsheet-fr.pdf` | ESMA : ce que le règlement MiCA change pour un investisseur en crypto-actifs. |
-| `m3-notice-2086.pdf` | Notice de la déclaration 2086 : plus-values sur crypto-actifs. |
-
-### IA responsable : `sources/ia-responsable/`
-
-Cours sur le site : https://clemino.github.io/ia-responsable/
-
-| Fichier | Contenu |
-|---|---|
-| `1-Dossier_de_confiance.pdf` et `.txt` | Diapositives du cours de Souhila Arib (CY Tech, option IA) : les cinq pièces du dossier de confiance (risques, équité, explicabilité et recours, conformité AI Act et RGPD, décision), les ateliers, le projet et sa grille d'évaluation. Les notes des diapositives, qui précisent les sources, ne sont pas dans le PDF. |
-
 ### Droit des contrats : `sources/contrats/`
 
 Cours sur le site : https://clemino.github.io/contrats/

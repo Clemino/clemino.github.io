@@ -375,7 +375,7 @@ L'élève compare sa réponse au `modelAnswer` et coche les critères de la `rub
 
 ### Autres types
 
-Les autres types servent à des matières particulières : `PREDICT_OUTPUT`, `CODE_WRITE`, `CODE_FIX` et `CODE_ANALYSIS` (programmation, voir `courses/cpp`), `ALGO_TRACE` et `FIGURE_INTERPRET` (`courses/ia`), `CHART_READ` et `TRADE_PLAN` (`courses/trd`), les réseaux de Petri `PETRI_*` (`courses/psr`), `SQL_DDL` et `PLSQL_*` (bases de données). Leur `payload` et leur `solution` sont décrits dans `moteur/lib/validators/types.ts`.
+Les autres types servent à des matières particulières : `PREDICT_OUTPUT`, `CODE_WRITE`, `CODE_FIX` et `CODE_ANALYSIS` (programmation, voir `courses/cpp`), `ALGO_TRACE` et `FIGURE_INTERPRET` (`courses/ia`), `CHART_READ` et `TRADE_PLAN` (graphiques de trading), les réseaux de Petri `PETRI_*` (`courses/psr`), `SQL_DDL` et `PLSQL_*` (bases de données). Leur `payload` et leur `solution` sont décrits dans `moteur/lib/validators/types.ts`.
 
 ## Examens : exam/<examen>.json
 

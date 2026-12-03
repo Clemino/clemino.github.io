@@ -33,7 +33,7 @@ Prends le temps qu'il faut. Une relecture complète vaut mieux qu'une relecture 
 
 Par défaut, **tout le site** : la page d'accueil (`/`), la bibliothèque (`/cours/`), chaque cours de `LIBRARY` (`site/cours/index.html`), Palworld (`/palworld/`) et les adresses inconnues.
 
-La consigne qui te lance peut le restreindre : « seulement la bibliothèque », « seulement Trading », « seulement sur téléphone », « vérifie les points de a-faire », « rapide ». Respecte-la, et dis dans le rapport ce qui a été couvert et ce qui ne l'a pas été.
+La consigne qui te lance peut le restreindre : « seulement la bibliothèque », « seulement Contrats », « seulement sur téléphone », « vérifie les points de a-faire », « rapide ». Respecte-la, et dis dans le rapport ce qui a été couvert et ce qui ne l'a pas été.
 
 ## 1. Préparer
 
@@ -47,7 +47,7 @@ La consigne qui te lance peut le restreindre : « seulement la bibliothèque »,
    node scripts/relecture/scan.mjs
    ```
 
-   Il lit les 2 600 pages HTML (liens cassés, titres, descriptions), puis ouvre un échantillon de chaque sorte de page sur plusieurs écrans et thèmes : page plus large que l'écran, texte coupé, cibles trop petites, éléments cachés sous un autre, boutons sans nom, mots anglais ou techniques, erreurs JavaScript, fichiers introuvables, accessibilité (axe-core), vitesse. Il écrit `.relecture/<date>/scan/resume.md`. Options : `--cours admin,trd`, `--ecrans telephone,ordinateur`, `--themes sombre`, `--rapide`, `--sans-axe`. Il dure environ 4 minutes (une minute avec `--rapide`) : lance-le avec un délai de 10 minutes.
+   Il lit les quelque 2 000 pages HTML (liens cassés, titres, descriptions), puis ouvre un échantillon de chaque sorte de page sur plusieurs écrans et thèmes : page plus large que l'écran, texte coupé, cibles trop petites, éléments cachés sous un autre, boutons sans nom, mots anglais ou techniques, erreurs JavaScript, fichiers introuvables, accessibilité (axe-core), vitesse. Il écrit `.relecture/<date>/scan/resume.md`. Options : `--cours admin,contrats`, `--ecrans telephone,ordinateur`, `--themes sombre`, `--rapide`, `--sans-axe`. Il dure environ 4 minutes (une minute avec `--rapide`) : lance-le avec un délai de 10 minutes.
 
    Ce résumé est une **liste de pistes**. Chacune se vérifie à l'œil sur la capture ou dans le navigateur avant d'entrer dans le rapport. Le balayage ne voit pas tout : la suite de la relecture est manuelle.
 
@@ -212,7 +212,7 @@ Relève chaque endroit où le site se contredit :
 - **Comportement** : une même action donne-t-elle le même résultat partout (Échap ferme toutes les fenêtres, les messages apparaissent au même endroit, « Annuler » existe partout ou nulle part) ?
 - **Promesses** : chaque phrase qui promet quelque chose est-elle vraie (« parcours strictement linéaire et verrouillé », « la progression suit sur tous les appareils », « Accès libre », « choisis tes cours dans la bibliothèque ») ? Un même chiffre affiché à deux endroits (progression de l'accueil, des modules, des statistiques) est-il le même ?
 - **Chiffres** : compare chaque nombre affiché à la réalité. Le nombre d'exercices, de sections ou de notions annoncé correspond-il aux pages publiées (`site/<cours>/modules/…`) ? Un compteur de la bibliothèque correspond-il aux cartes ?
-- **Entre les cours** : les six cours devraient se ressembler ; note chaque différence (module vide, examen absent, réglage en plus) et dis si elle est voulue.
+- **Entre les cours** : les quatre cours devraient se ressembler ; note chaque différence (module vide, examen absent, réglage en plus) et dis si elle est voulue.
 - **Navigation** : titres d'onglet, fil d'Ariane, liens « Retour » : mènent-ils où on l'attend ?
 - **Messages** : chaque message d'erreur dit-il ce qui s'est passé et quoi faire, en français et sans code technique ? Chaque confirmation dit-elle ce qui a été fait ?
 

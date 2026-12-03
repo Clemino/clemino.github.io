@@ -6,7 +6,7 @@
 //    and runs the checks of checks.mjs, axe-core, timing, and a capture of each.
 // 3. Writes .relecture/<date>/scan/resultats.json and resume.md, grouped by problem.
 //
-//   node scripts/relecture/scan.mjs [--cours admin,trd] [--ecrans telephone,ordinateur]
+//   node scripts/relecture/scan.mjs [--cours admin,contrats] [--ecrans telephone,ordinateur]
 //                                   [--themes sombre,clair] [--rapide] [--sans-axe]
 
 import { execSync } from "node:child_process"
