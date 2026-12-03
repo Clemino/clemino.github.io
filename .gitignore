@@ -1,2 +1,6 @@
 # Supabase secret key for scripts/proposals.mjs: never commit it
 .env*.local
+
+# Site review (relecteur-site agent): captures and results, and its tools
+.relecture/
+scripts/relecture/node_modules/
