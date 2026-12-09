@@ -1,0 +1,644 @@
+{
+  "slug": "galop-essai",
+  "title": "Galop d'essai",
+  "description": "Modules 1 à 5, 90 minutes, noté sur 20. QCM sur 12 points et deux cas guidés sur 8 points. Les dissertations se travaillent dans les modules.",
+  "durationMinutes": 90,
+  "totalPoints": 20,
+  "exercises": [
+    {
+      "chapterSlug": "chose-et-bien",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Lequel de ces éléments est un bien sans être une chose ?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Une créance de 500 € sur un client"
+          },
+          {
+            "id": "b",
+            "label": "L'air que l'on respire, qui reste à l'usage de tous"
+          },
+          {
+            "id": "c",
+            "label": "Une table achetée chez un antiquaire"
+          },
+          {
+            "id": "d",
+            "label": "Un terrain à bâtir"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Le bien est une chose appropriée ou un droit qui a une valeur : la créance est un bien, mais pas une chose. L'air est une chose qui n'est pas un bien.",
+      "concepts": [
+        "chose",
+        "bien",
+        "creance-bien"
+      ],
+      "source": "Cours, introduction et partie 1, chose et bien",
+      "hint": "Toutes les choses ne sont pas des biens, tous les biens ne sont pas des choses."
+    },
+    {
+      "chapterSlug": "theorie-patrimoine",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Selon la théorie d'Aubry et Rau, laquelle de ces propositions est exacte ?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Une personne n'a qu'un seul patrimoine"
+          },
+          {
+            "id": "b",
+            "label": "Une personne peut avoir autant de patrimoines qu'elle exerce d'activités professionnelles"
+          },
+          {
+            "id": "c",
+            "label": "Un patrimoine peut exister sans titulaire"
+          },
+          {
+            "id": "d",
+            "label": "Seuls les commerçants ont un patrimoine"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Toute personne a un patrimoine, tout patrimoine appartient à une personne, une personne n'a qu'un seul patrimoine.",
+      "concepts": [
+        "unicite-patrimoine"
+      ],
+      "source": "Cours, introduction et partie 1, théorie du patrimoine",
+      "hint": "Rappelle les trois propositions de la théorie classique."
+    },
+    {
+      "chapterSlug": "evolutions-patrimoine",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Depuis la loi du 14 février 2022, le patrimoine professionnel de l'entrepreneur individuel est séparé de son patrimoine personnel…",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Automatiquement, sans déclaration"
+          },
+          {
+            "id": "b",
+            "label": "Seulement s'il a déposé une déclaration d'affectation au registre du commerce et des sociétés"
+          },
+          {
+            "id": "c",
+            "label": "Seulement s'il crée une EURL"
+          },
+          {
+            "id": "d",
+            "label": "Jamais : l'unicité du patrimoine l'interdit"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "La loi de 2022 rend la séparation automatique, après le système de la déclaration de 2010.",
+      "concepts": [
+        "patrimoine-affectation"
+      ],
+      "source": "Cours, introduction et partie 1, évolutions du patrimoine",
+      "hint": "Compare avec le système de 2010."
+    },
+    {
+      "chapterSlug": "immeubles",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Les lits d'un hôtel appartenant au propriétaire de l'immeuble sont…",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Des immeubles par destination, pour le service et l'exploitation du fonds"
+          },
+          {
+            "id": "b",
+            "label": "Des immeubles par nature, puisqu'ils se trouvent à l'intérieur d'un bâtiment"
+          },
+          {
+            "id": "c",
+            "label": "Des meubles par anticipation"
+          },
+          {
+            "id": "d",
+            "label": "Des immeubles par l'objet"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Article 524 : meubles placés par le propriétaire pour le service et l'exploitation de l'immeuble.",
+      "concepts": [
+        "immeuble-par-destination"
+      ],
+      "source": "Cours, partie 1, meubles et immeubles",
+      "hint": "Pense à l'article 524."
+    },
+    {
+      "chapterSlug": "meubles-animaux",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Depuis la loi du 16 février 2015, les animaux sont…",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Des êtres vivants doués de sensibilité, soumis au régime des biens"
+          },
+          {
+            "id": "b",
+            "label": "Des personnes juridiques titulaires de droits, que leur maître représente en justice"
+          },
+          {
+            "id": "c",
+            "label": "Des immeubles par nature"
+          },
+          {
+            "id": "d",
+            "label": "Exclus de tout régime juridique"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Article 515-14 : sous réserve des lois qui les protègent, ils sont soumis au régime des biens.",
+      "concepts": [
+        "statut-animal"
+      ],
+      "source": "Cours, partie 1, meubles et immeubles",
+      "hint": "Pense à l'article 515-14."
+    },
+    {
+      "chapterSlug": "distinctions-materielles",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Un prêt d'argent est toujours…",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Un prêt de consommation"
+          },
+          {
+            "id": "b",
+            "label": "Un prêt à usage, puisque l'emprunteur doit rendre exactement les mêmes billets qu'il a reçus"
+          },
+          {
+            "id": "c",
+            "label": "Un usufruit"
+          },
+          {
+            "id": "d",
+            "label": "Un dépôt"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "La monnaie est juridiquement consomptible : l'emprunteur en devient propriétaire et rend l'équivalent (article 1874).",
+      "concepts": [
+        "consomptibilite"
+      ],
+      "source": "Cours, partie 1, classifications des choses",
+      "hint": "La monnaie est-elle consomptible ?"
+    },
+    {
+      "chapterSlug": "choses-non-appropriees",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "À qui revient un immeuble vacant et sans maître ?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "À la commune où il est situé"
+          },
+          {
+            "id": "b",
+            "label": "Au premier occupant qui s'y installe de manière publique et paisible"
+          },
+          {
+            "id": "c",
+            "label": "Aux propriétaires voisins"
+          },
+          {
+            "id": "d",
+            "label": "Il reste sans propriétaire"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Article 713 : à la commune ; seuls les meubles peuvent rester sans maître.",
+      "concepts": [
+        "biens-vacants"
+      ],
+      "source": "Cours, partie 1, choses non appropriées",
+      "hint": "Pense à l'article 713."
+    },
+    {
+      "chapterSlug": "commerce-domanialite",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Une route départementale fait partie du domaine public. Elle est…",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Inaliénable et imprescriptible"
+          },
+          {
+            "id": "b",
+            "label": "Aliénable à tout moment par simple délibération, sans déclassement préalable"
+          },
+          {
+            "id": "c",
+            "label": "Prescriptible par trente ans de possession"
+          },
+          {
+            "id": "d",
+            "label": "Saisissable par les créanciers du département"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Le domaine public est inaliénable et imprescriptible ; il n'en sort que par déclassement.",
+      "concepts": [
+        "domaine-public"
+      ],
+      "source": "Cours, partie 1, domanialité",
+      "hint": "Quels sont les caractères du domaine public ?"
+    },
+    {
+      "chapterSlug": "monnaie",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Que signifie le nominalisme monétaire ?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Une dette de 1 000 € reste une dette de 1 000 €, quelle que soit l'inflation"
+          },
+          {
+            "id": "b",
+            "label": "La valeur d'une dette suit automatiquement l'indice des prix, sans qu'aucune clause soit nécessaire"
+          },
+          {
+            "id": "c",
+            "label": "La monnaie n'a de valeur que par son métal"
+          },
+          {
+            "id": "d",
+            "label": "Seule la monnaie fiduciaire libère le débiteur"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "La valeur nominale ne varie pas ; l'indexation (article 1343) corrige ce principe par contrat.",
+      "concepts": [
+        "nominalisme-monetaire"
+      ],
+      "source": "Cours, partie 1, monnaie",
+      "hint": "Pense à la valeur nominale."
+    },
+    {
+      "chapterSlug": "droit-reel-personnel",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Qu'est-ce qui caractérise le droit réel par rapport au droit personnel ?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Il s'exerce directement sur la chose, sans passer par un débiteur"
+          },
+          {
+            "id": "b",
+            "label": "Il oblige une personne déterminée à faire quelque chose au profit du créancier"
+          },
+          {
+            "id": "c",
+            "label": "Il n'est opposable qu'aux parties au contrat"
+          },
+          {
+            "id": "d",
+            "label": "Il ne peut porter que sur des meubles"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Le droit réel est un rapport direct entre la personne et la chose ; il est opposable à tous et comporte un droit de suite.",
+      "concepts": [
+        "droit-reel"
+      ],
+      "source": "Cours, partie 2, droit réel",
+      "hint": "Rapport à la chose ou rapport à une personne ?"
+    },
+    {
+      "chapterSlug": "conception-historique",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Que reconnaît l'article 17 de la DDHC à propos de l'expropriation ?",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Elle suppose une nécessité publique légalement constatée et une juste et préalable indemnité"
+          },
+          {
+            "id": "b",
+            "label": "Elle est libre pour l'État, qui peut toujours reprendre un bien sans indemnité au nom de l'intérêt général"
+          },
+          {
+            "id": "c",
+            "label": "Elle est interdite"
+          },
+          {
+            "id": "d",
+            "label": "Elle ne vise que les biens des étrangers"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "La propriété est un droit inviolable et sacré, dont nul ne peut être privé sans ces conditions.",
+      "concepts": [
+        "expropriation"
+      ],
+      "source": "Cours, partie 2, propriété, droit fondamental",
+      "hint": "Pense aux conditions de l'expropriation."
+    },
+    {
+      "chapterSlug": "composantes-propriete",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Les loyers d'un appartement loué sont…",
+      "payload": {
+        "options": [
+          {
+            "id": "a",
+            "label": "Des fruits civils"
+          },
+          {
+            "id": "b",
+            "label": "Des produits, puisqu'ils diminuent la substance de l'appartement à chaque échéance"
+          },
+          {
+            "id": "c",
+            "label": "Des fruits naturels"
+          },
+          {
+            "id": "d",
+            "label": "Des accessoires par union"
+          }
+        ]
+      },
+      "solution": {
+        "correct": [
+          "a"
+        ]
+      },
+      "explanation": "Article 584 : loyers et intérêts sont des fruits civils, périodiques et sans altération de la substance.",
+      "concepts": [
+        "fruits-produits"
+      ],
+      "source": "Cours, partie 2, fructus",
+      "hint": "Pense à l'article 584."
+    },
+    {
+      "chapterSlug": "immeubles",
+      "type": "CASE_STUDY",
+      "difficulty": 3,
+      "points": 4,
+      "prompt": "Cas : la propriété de Mme Arnaud.",
+      "payload": {
+        "scenario": "Mme Arnaud possède une ferme. Elle y a installé un pressoir pour l'exploitation de ses vignes et a scellé une statue dans une niche du mur, qu'on ne pourrait enlever sans dégrader le mur. Elle a vendu à un négociant sa prochaine récolte de raisin, encore sur pied. Elle prête enfin à son voisin 10 000 € pour un an.",
+        "subQuestions": [
+          {
+            "id": "q1",
+            "type": "TRUE_FALSE",
+            "prompt": "Le pressoir est un immeuble par destination.",
+            "payload": {}
+          },
+          {
+            "id": "q2",
+            "type": "MCQ_SINGLE",
+            "prompt": "La statue scellée est…",
+            "payload": {
+              "options": [
+                {
+                  "id": "a",
+                  "label": "un immeuble par destination, attaché à perpétuelle demeure"
+                },
+                {
+                  "id": "b",
+                  "label": "un meuble par nature"
+                },
+                {
+                  "id": "c",
+                  "label": "un immeuble par l'objet"
+                }
+              ]
+            }
+          },
+          {
+            "id": "q3",
+            "type": "MCQ_SINGLE",
+            "prompt": "La récolte vendue sur pied est…",
+            "payload": {
+              "options": [
+                {
+                  "id": "a",
+                  "label": "un meuble par anticipation"
+                },
+                {
+                  "id": "b",
+                  "label": "un immeuble par nature pour l'acheteur"
+                },
+                {
+                  "id": "c",
+                  "label": "un immeuble par destination"
+                }
+              ]
+            }
+          },
+          {
+            "id": "q4",
+            "type": "TRUE_FALSE",
+            "prompt": "Le voisin devra rendre les mêmes billets.",
+            "payload": {}
+          }
+        ]
+      },
+      "solution": {
+        "subSolutions": [
+          {
+            "id": "q1",
+            "solution": {
+              "value": true
+            }
+          },
+          {
+            "id": "q2",
+            "solution": {
+              "correct": [
+                "a"
+              ]
+            }
+          },
+          {
+            "id": "q3",
+            "solution": {
+              "correct": [
+                "a"
+              ]
+            }
+          },
+          {
+            "id": "q4",
+            "solution": {
+              "value": false
+            }
+          }
+        ]
+      },
+      "explanation": "Pressoir : article 524 ; statue scellée : article 525 ; récolte vendue avant d'être coupée : meuble par anticipation ; prêt d'argent : prêt de consommation, l'emprunteur rend l'équivalent.",
+      "concepts": [
+        "immeuble-par-destination",
+        "consomptibilite"
+      ],
+      "source": "Cours, partie 1, meubles et immeubles ; classifications des choses",
+      "hint": "Classe chaque chose avant de répondre."
+    },
+    {
+      "chapterSlug": "composantes-propriete",
+      "type": "CASE_STUDY",
+      "difficulty": 3,
+      "points": 4,
+      "prompt": "Cas : le domaine de M. Benoît.",
+      "payload": {
+        "scenario": "M. Benoît possède un domaine où se trouvent une carrière de pierre, un verger et une maison louée. Il veut détruire une vieille grange située dans un site classé. Par son testament, il interdit à son fils de vendre la maison pendant cinq ans, pour qu'elle reste dans la famille.",
+        "subQuestions": [
+          {
+            "id": "q1",
+            "type": "TRUE_FALSE",
+            "prompt": "Les pierres extraites de la carrière sont des fruits.",
+            "payload": {}
+          },
+          {
+            "id": "q2",
+            "type": "TRUE_FALSE",
+            "prompt": "Les pommes du verger sont des fruits naturels ou industriels.",
+            "payload": {}
+          },
+          {
+            "id": "q3",
+            "type": "TRUE_FALSE",
+            "prompt": "M. Benoît peut détruire librement la grange, en vertu de son abusus.",
+            "payload": {}
+          },
+          {
+            "id": "q4",
+            "type": "TRUE_FALSE",
+            "prompt": "La clause d'inaliénabilité de cinq ans peut être valable si elle est justifiée par un intérêt sérieux et légitime.",
+            "payload": {}
+          }
+        ]
+      },
+      "solution": {
+        "subSolutions": [
+          {
+            "id": "q1",
+            "solution": {
+              "value": false
+            }
+          },
+          {
+            "id": "q2",
+            "solution": {
+              "value": true
+            }
+          },
+          {
+            "id": "q3",
+            "solution": {
+              "value": false
+            }
+          },
+          {
+            "id": "q4",
+            "solution": {
+              "value": true
+            }
+          }
+        ]
+      },
+      "explanation": "Les pierres d'une carrière sont des produits, non renouvelables. Les pommes sont des fruits (article 583). L'abusus est limité dans un site classé. Article 900-1 : clause temporaire et justifiée.",
+      "concepts": [
+        "fruits-produits",
+        "abusus",
+        "clause-inalienabilite"
+      ],
+      "source": "Cours, partie 2, composantes de la propriété",
+      "hint": "Distingue fruits et produits, puis les limites de l'abusus."
+    }
+  ]
+}

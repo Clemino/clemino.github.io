@@ -1,0 +1,958 @@
+[
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "FILL_BLANK",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Complète l'article 646.",
+    "payload": {
+      "template": "Tout propriétaire peut obliger son voisin au {{a}} de leurs propriétés contiguës, à frais {{b}}.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "bornage"
+        ],
+        "b": [
+          "communs"
+        ]
+      }
+    },
+    "explanation": "Le bornage est un droit et un devoir ; son coût est partagé.",
+    "hint": "Une limite marquée par des pierres.",
+    "concepts": [
+      "bornage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Qui peut agir en bornage ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Le propriétaire"
+        },
+        {
+          "id": "b",
+          "label": "Le nu-propriétaire"
+        },
+        {
+          "id": "c",
+          "label": "L'usufruitier"
+        },
+        {
+          "id": "d",
+          "label": "Le titulaire d'un droit d'habitation"
+        },
+        {
+          "id": "e",
+          "label": "Le locataire"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    "explanation": "Tout titulaire d'un droit réel sur le fonds ; le locataire n'a qu'un droit personnel.",
+    "hint": "Droit réel ou droit personnel ?",
+    "concepts": [
+      "bornage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Deux terrains séparés par une route peuvent faire l'objet d'un bornage entre eux.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Le bornage suppose des fonds contigus : pas de bornage quand une voie publique les sépare.",
+    "hint": "Les terrains se touchent-ils ?",
+    "concepts": [
+      "bornage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Le bornage fixe définitivement la propriété de chacun des voisins.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Le bornage n'est pas une action en revendication : la propriété peut finir par le contredire.",
+    "hint": "Bornage et revendication sont-ils la même action ?",
+    "concepts": [
+      "bornage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque séparation à sa nature.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Des bornes plantées aux angles du terrain"
+        },
+        {
+          "id": "l1",
+          "label": "Une haie ou un mur"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Une séparation discontinue"
+        },
+        {
+          "id": "r1",
+          "label": "Une séparation continue"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1"
+      }
+    },
+    "explanation": "Le bornage matérialise une limite par des points ; la clôture sépare de manière continue et protège la vie privée.",
+    "hint": "Des points ou une ligne ?",
+    "concepts": [
+      "bornage",
+      "droit-de-clore"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Dans une ville de 80 000 habitants, quelle est la hauteur minimale du mur de séparation selon l'article 663 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "3,20 m"
+        },
+        {
+          "id": "b",
+          "label": "2,60 m"
+        },
+        {
+          "id": "c",
+          "label": "3,60 m"
+        },
+        {
+          "id": "d",
+          "label": "1,90 m"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Article 663 : 3,20 m dans les villes de 50 000 habitants et plus, 2,60 m ailleurs. Les notes donnent à tort 3,6 m.",
+    "hint": "Le seuil est de 50 000 habitants.",
+    "concepts": [
+      "droit-de-clore"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "En ville, un propriétaire peut contraindre son voisin à contribuer à la construction d'un mur de séparation.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "En ville, le droit de se clore devient un devoir (article 663).",
+    "hint": "Le droit de se clore change-t-il en ville ?",
+    "concepts": [
+      "droit-de-clore"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Que n'est pas la mitoyenneté, selon la doctrine ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une servitude"
+        },
+        {
+          "id": "b",
+          "label": "Une indivision"
+        },
+        {
+          "id": "c",
+          "label": "Une propriété privative coupée en deux"
+        },
+        {
+          "id": "d",
+          "label": "Une forme particulière de copropriété"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "C'est une copropriété particulière ; ni servitude, malgré le Code, ni indivision, qui est temporaire et partageable.",
+    "hint": "Pense à ce que dit la doctrine, pas au plan du Code civil.",
+    "concepts": [
+      "mitoyennete"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 3 (p. 73-74)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Didier veut adosser son garage au mur privatif de sa voisine Estelle. Que peut-il faire ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Rendre le mur mitoyen en remboursant à Estelle la moitié du coût du mur et de la valeur du sol"
+        },
+        {
+          "id": "b",
+          "label": "Rien sans l'accord d'Estelle, qui reste seule maîtresse de son mur privatif et peut toujours refuser"
+        },
+        {
+          "id": "c",
+          "label": "S'y adosser gratuitement, puisqu'un mur sert aux deux voisins"
+        },
+        {
+          "id": "d",
+          "label": "Demander le partage du mur devant le juge"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Article 661 : le voisin peut acquérir la mitoyenneté en remboursant la moitié du coût du mur et la moitié de la valeur du sol ; c'est une cession forcée.",
+    "hint": "Pense à l'article 661.",
+    "concepts": [
+      "mitoyennete"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 3 (p. 73-74)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "On peut ouvrir une fenêtre dans un mur mitoyen sans l'accord de son voisin.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Jours et vues sont interdits dans un mur mitoyen sans l'accord de l'autre copropriétaire.",
+    "hint": "Pense à l'indiscrétion.",
+    "concepts": [
+      "mitoyennete"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 3 (p. 73-74)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un copropriétaire veut abandonner la mitoyenneté pour ne plus payer l'entretien du mur. À quelle condition ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Que son bâtiment ne s'appuie pas sur le mur, et en abandonnant aussi le sol"
+        },
+        {
+          "id": "b",
+          "label": "Il peut toujours le faire, à tout moment, en gardant le sol sur lequel le mur est construit"
+        },
+        {
+          "id": "c",
+          "label": "Il ne peut jamais abandonner la mitoyenneté"
+        },
+        {
+          "id": "d",
+          "label": "Avec l'autorisation du maire"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'abandon emporte le sol (déguerpissement) et suppose les charges payées et aucun bâtiment appuyé sur le mur.",
+    "hint": "Pense à l'article 656 et à ce qui s'appuie sur le mur.",
+    "concepts": [
+      "mitoyennete"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 3 (p. 73-74)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Le propriétaire d'un mur privatif en est seul responsable : son voisin ne contribue pas à l'entretien.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Le mur privatif est construit entièrement sur un terrain ; son propriétaire en est le maître.",
+    "hint": "À qui appartient le mur ?",
+    "concepts": [
+      "mitoyennete"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 3 (p. 73-74)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Quel texte consacre la responsabilité pour trouble anormal de voisinage ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "L'article 1253, issu de la loi du 15 avril 2024"
+        },
+        {
+          "id": "b",
+          "label": "L'article 544, qui définit la propriété comme le droit de jouir et disposer des choses de la manière la plus absolue"
+        },
+        {
+          "id": "c",
+          "label": "L'article 646"
+        },
+        {
+          "id": "d",
+          "label": "L'article 637"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La loi du 15 avril 2024 a consacré la jurisprudence à l'article 1253.",
+    "hint": "Une loi récente.",
+    "concepts": [
+      "trouble-anormal-voisinage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, B (p. 74-75)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Qui peut être responsable d'un trouble anormal de voisinage selon l'article 1253 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Le propriétaire"
+        },
+        {
+          "id": "b",
+          "label": "Le locataire"
+        },
+        {
+          "id": "c",
+          "label": "L'occupant sans titre"
+        },
+        {
+          "id": "d",
+          "label": "Le maître d'ouvrage qui fait faire des travaux"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    "explanation": "L'article 1253 rend responsables de plein droit le propriétaire, le locataire, l'occupant avec ou sans titre et le maître d'ouvrage, auteurs du trouble.",
+    "hint": "La liste est large.",
+    "concepts": [
+      "trouble-anormal-voisinage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, B (p. 74-75)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Au sens de l'article 1253, le voisinage ne se limite pas aux terrains contigus.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Une nuisance, comme le bruit ou les odeurs, ne s'arrête pas aux bornes.",
+    "hint": "Jusqu'où porte une odeur ?",
+    "concepts": [
+      "trouble-anormal-voisinage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, B (p. 74-75)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon le cours, d'après quoi apprécie-t-on l'anormalité du trouble ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Sa gravité"
+        },
+        {
+          "id": "b",
+          "label": "Sa répétition"
+        },
+        {
+          "id": "c",
+          "label": "Le cadre de vie habituel du voisinage"
+        },
+        {
+          "id": "d",
+          "label": "La fortune de l'auteur du trouble"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Le trouble doit dépasser un seuil de gravité et de répétition, et le cadre habituel de vie ; il est donc relatif.",
+    "hint": "L'anormalité est relative au lieu.",
+    "concepts": [
+      "trouble-anormal-voisinage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, B (p. 74-75)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Un trouble jugé anormal dans un quartier l'est forcément partout.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Certains troubles anormaux quelque part sont normaux ailleurs : tout dépend du cadre de vie.",
+    "hint": "Pense à la ville et à la campagne.",
+    "concepts": [
+      "trouble-anormal-voisinage"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, B (p. 74-75)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "L'article 552, selon lequel la propriété du sol emporte celle du dessus et du dessous, est d'ordre public.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Il n'est pas d'ordre public : on peut y renoncer et dissocier sol et bâtiment.",
+    "hint": "Peut-on y déroger par contrat ?",
+    "concepts": [
+      "superficie-volumes"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, II (p. 75)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Qu'est-ce qui distingue le droit de superficie de la copropriété ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Chacun est pleinement propriétaire de sa partie, sans parties communes"
+        },
+        {
+          "id": "b",
+          "label": "Chacun détient une quote-part des parties communes et vote en assemblée générale selon ses tantièmes"
+        },
+        {
+          "id": "c",
+          "label": "Il ne peut porter que sur un terrain non bâti"
+        },
+        {
+          "id": "d",
+          "label": "Il est réservé aux personnes publiques"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Le superficiaire a une propriété pleine et distincte ; les espaces partagés sont réglés par des servitudes.",
+    "hint": "Y a-t-il des quotes-parts ?",
+    "concepts": [
+      "superficie-volumes"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, II (p. 75)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque fonds à son rôle.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Fonds dominant"
+        },
+        {
+          "id": "l1",
+          "label": "Fonds servant"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Bénéficie de la servitude"
+        },
+        {
+          "id": "r1",
+          "label": "Supporte la charge"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1"
+      }
+    },
+    "explanation": "Article 637 : une charge imposée à un héritage pour l'utilité d'un autre.",
+    "hint": "Qui sert qui ?",
+    "concepts": [
+      "servitude"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 1 (p. 76)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quand le fonds servant est vendu, la servitude disparaît.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Charge réelle, accessoire du fonds, elle le suit : l'acquéreur le reçoit grevé.",
+    "hint": "La servitude est attachée à quoi ?",
+    "concepts": [
+      "servitude"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 1 (p. 76)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Une servitude peut obliger le propriétaire du fonds servant à entretenir chaque année le jardin de son voisin.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Une servitude ne peut pas imposer un service à la personne (article 686) : entretenir le jardin du voisin n'est pas une charge du fonds. Seuls les ouvrages nécessaires à la servitude peuvent être mis, par le titre, à la charge du fonds servant (article 698).",
+    "hint": "Souffrir, s'abstenir, ou faire ?",
+    "concepts": [
+      "servitude"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 1 (p. 76)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "L'acte constitutif d'une servitude de passage oblige Fanny à entretenir à ses frais le chemin ; cette charge lui pèse. Que peut-elle faire ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Abandonner au voisin la partie du fonds assujettie à la servitude"
+        },
+        {
+          "id": "b",
+          "label": "Y mettre fin seule, à tout moment, en notifiant simplement sa décision au propriétaire du fonds dominant"
+        },
+        {
+          "id": "c",
+          "label": "Exiger une indemnité annuelle en échange de la servitude"
+        },
+        {
+          "id": "d",
+          "label": "Rien : la servitude est perpétuelle"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Article 699 : elle peut s'affranchir de la charge des travaux en abandonnant le fonds assujetti au propriétaire du fonds dominant ; c'est le déguerpissement.",
+    "hint": "Pense à l'article 699.",
+    "concepts": [
+      "servitude"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 1 (p. 76)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque servitude à son contenu.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Servitude de passage"
+        },
+        {
+          "id": "l1",
+          "label": "Servitude non aedificandi"
+        },
+        {
+          "id": "l2",
+          "label": "Servitude de vue"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "label": "Ne pas construire"
+        },
+        {
+          "id": "r0",
+          "label": "Laisser passer le voisin"
+        },
+        {
+          "id": "r2",
+          "label": "Préserver une ouverture et l'intimité"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "Trois servitudes classiques citées par le cours.",
+    "hint": "Pense au sens latin d'aedificare.",
+    "concepts": [
+      "servitude"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 2 (p. 76-77)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque exemple à sa source selon l'article 639.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "L'écoulement naturel des eaux du fonds supérieur"
+        },
+        {
+          "id": "l1",
+          "label": "Un droit de passage stipulé dans l'acte de vente"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "label": "La convention"
+        },
+        {
+          "id": "r0",
+          "label": "La situation naturelle des lieux"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1"
+      }
+    },
+    "explanation": "Article 639 : situation naturelle des lieux (article 640), loi, convention.",
+    "hint": "Pense à l'article 640.",
+    "concepts": [
+      "sources-servitudes"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 2 (p. 76-77)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quelles servitudes peuvent s'acquérir par la possession, selon l'article 690 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Les servitudes continues et apparentes"
+        },
+        {
+          "id": "b",
+          "label": "Toutes les servitudes, qu'elles soient continues ou discontinues, apparentes ou non, après une longue possession"
+        },
+        {
+          "id": "c",
+          "label": "Les seules servitudes conventionnelles"
+        },
+        {
+          "id": "d",
+          "label": "Les servitudes discontinues, comme le passage"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Deux conditions cumulatives : continue (sans fait actuel de l'homme) et apparente (signe extérieur), comme une vue.",
+    "hint": "Deux conditions cumulatives.",
+    "concepts": [
+      "sources-servitudes"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 2 (p. 76-77)"
+  },
+  {
+    "chapterSlug": "servitudes",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une servitude de vue par une fenêtre est continue et apparente.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Elle s'exerce sans fait de l'homme et se manifeste par la fenêtre : elle peut s'acquérir par la possession.",
+    "hint": "Faut-il agir pour en profiter ?",
+    "concepts": [
+      "sources-servitudes"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 2, section 2 (p. 76-77)"
+  },
+  {
+    "chapterSlug": "delimitation-voisinage",
+    "type": "CASE_STUDY",
+    "difficulty": 3,
+    "points": 3,
+    "prompt": "Cas d'entraînement : les voisins de la rue des Tilleuls.",
+    "payload": {
+      "scenario": "Gilles et Hélène possèdent deux maisons voisines dans une ville de 60 000 habitants. Leurs jardins se touchent et la limite est incertaine. Gilles veut un mur entre les deux jardins ; Hélène refuse de payer. Le mur de la grange de Gilles est construit entièrement sur son terrain ; Hélène voudrait y adosser un abri. Depuis plus de trente ans, une fenêtre de la maison d'Hélène donne directement sur le jardin de Gilles.",
+      "subQuestions": [
+        {
+          "id": "q1",
+          "type": "TRUE_FALSE",
+          "prompt": "Gilles peut obliger Hélène au bornage, les frais étant partagés.",
+          "payload": {}
+        },
+        {
+          "id": "q2",
+          "type": "MCQ_SINGLE",
+          "prompt": "Le mur de séparation…",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "peut être imposé à Hélène, avec une hauteur minimale de 3,20 m"
+              },
+              {
+                "id": "b",
+                "label": "ne peut pas être imposé à Hélène"
+              },
+              {
+                "id": "c",
+                "label": "doit être payé par Gilles seul"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "type": "TRUE_FALSE",
+          "prompt": "Gilles peut refuser qu'Hélène rende mitoyen le mur de sa grange si elle lui rembourse la moitié de son coût et de la valeur du sol.",
+          "payload": {}
+        },
+        {
+          "id": "q4",
+          "type": "TRUE_FALSE",
+          "prompt": "La vue d'Hélène peut avoir été acquise par la possession.",
+          "payload": {}
+        }
+      ]
+    },
+    "solution": {
+      "subSolutions": [
+        {
+          "id": "q1",
+          "solution": {
+            "value": true
+          }
+        },
+        {
+          "id": "q2",
+          "solution": {
+            "correct": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "solution": {
+            "value": false
+          }
+        },
+        {
+          "id": "q4",
+          "solution": {
+            "value": true
+          }
+        }
+      ]
+    },
+    "explanation": "Bornage : article 646, à frais communs. En ville, le mur de séparation peut être imposé, 3,20 m dans une ville de 50 000 habitants et plus (article 663). Article 661 : cession forcée de la mitoyenneté contre la moitié du coût du mur et de la valeur du sol. Une vue est continue et apparente : elle s'acquiert par la possession (article 690).",
+    "hint": "Prends chaque fait dans l'ordre et cherche son article.",
+    "concepts": [
+      "bornage",
+      "droit-de-clore",
+      "mitoyennete",
+      "sources-servitudes"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73) ; Cours, partie 2, titre III, chapitre 1, I, A, 3 (p. 73-74) ; Cours, partie 2, titre III, chapitre 2, section 2 (p. 76-77)"
+  },
+  {
+    "chapterSlug": "relations-voisinage",
+    "type": "WRITING",
+    "difficulty": 3,
+    "points": 4,
+    "prompt": "« Les relations de voisinage échappent de plus en plus au droit des biens. » Discute cette affirmation en un plan détaillé.",
+    "payload": {
+      "modelAnswer": "Introduction : les rapports égalitaires entre propriétés voisines ; le droit des biens (bornage, clôtures, mitoyenneté, servitudes) et le droit des obligations (responsabilité). Problématique : le voisinage est-il devenu une affaire de responsabilité ?\n\nI. Un domaine traditionnel du droit des biens\nA. Délimiter : le bornage (article 646), le droit de se clore et le mur de ville (article 663).\nB. Partager et servir : la mitoyenneté, copropriété particulière (article 661), les servitudes (article 637).\n\nII. Une personnalisation croissante\nA. La montée des nuisances (zones industrielles, exode rural) et le recours à la responsabilité extracontractuelle.\nB. La consécration du trouble anormal de voisinage (article 1253, loi du 15 avril 2024) : des personnes visées au-delà des propriétaires, un voisinage au-delà de la contiguïté, une anormalité relative.\n\nConclusion : le droit des biens organise toujours l'espace, mais le règlement des nuisances relève désormais de la responsabilité.",
+      "rubric": [
+        {
+          "id": "c0",
+          "label": "Les institutions du droit des biens sont présentées avec leurs articles"
+        },
+        {
+          "id": "c1",
+          "label": "L'évolution vers la responsabilité est expliquée par ses causes"
+        },
+        {
+          "id": "c2",
+          "label": "L'article 1253 et la loi du 15 avril 2024 sont exactement exposés"
+        },
+        {
+          "id": "c3",
+          "label": "Le plan répond à la question posée"
+        }
+      ]
+    },
+    "solution": {},
+    "explanation": "Ce plan n'est qu'un exemple d'entraînement, pas un corrigé officiel.",
+    "concepts": [
+      "trouble-anormal-voisinage",
+      "bornage",
+      "mitoyennete",
+      "servitude"
+    ],
+    "source": "Cours, partie 2, titre III, chapitre 1, I, A, 1 et 2 (p. 72-73) ; Cours, partie 2, titre III, chapitre 1, I, B (p. 74-75) ; Cours, partie 2, titre III, chapitre 2, section 1 (p. 76)"
+  }
+]
