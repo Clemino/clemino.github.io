@@ -1,0 +1,1121 @@
+[
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Qu'est-ce qui distingue, par leur structure, le droit réel et le droit personnel ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Le droit réel s'exerce directement sur la chose, le droit personnel passe par un débiteur"
+        },
+        {
+          "id": "b",
+          "label": "Le droit réel porte toujours sur un immeuble, le droit personnel toujours sur un meuble, comme le prévoit l'article 516"
+        },
+        {
+          "id": "c",
+          "label": "Le droit réel doit toujours être publié, alors que le droit personnel ne l'est jamais"
+        },
+        {
+          "id": "d",
+          "label": "Le droit réel est perpétuel, alors que le droit personnel s'éteint dans tous les cas au bout de cinq ans"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Le titulaire d'un droit réel exerce son pouvoir sur la chose sans intermédiaire ; le créancier n'obtient la prestation que par son débiteur. La publicité n'est exigée que pour certains droits réels (immeubles, certaines œuvres).",
+    "hint": "Pense à la place du débiteur.",
+    "concepts": [
+      "droit-reel",
+      "droit-personnel"
+    ],
+    "source": "Cours, partie 2, introduction et titre préliminaire (p. 25)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque droit à sa catégorie.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "La propriété d'une voiture"
+        },
+        {
+          "id": "l1",
+          "label": "L'hypothèque consentie à la banque qui a prêté"
+        },
+        {
+          "id": "l2",
+          "label": "La créance de remboursement d'un prêt"
+        },
+        {
+          "id": "l3",
+          "label": "Les charges dues par chaque propriétaire successif d'un appartement"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Droit réel principal"
+        },
+        {
+          "id": "r1",
+          "label": "Droit réel accessoire"
+        },
+        {
+          "id": "r3",
+          "label": "Obligation propter rem"
+        },
+        {
+          "id": "r2",
+          "label": "Droit personnel"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "La propriété donne accès à la chose ; l'hypothèque s'ajoute à une créance et donne accès à la valeur de la chose ; la créance passe par un débiteur ; les charges de copropriété pèsent sur le propriétaire en tant que tel.",
+    "hint": "Demande-toi si le droit donne accès à la chose, à sa valeur ou à une prestation.",
+    "concepts": [
+      "droit-reel",
+      "droit-personnel",
+      "obligation-propter-rem"
+    ],
+    "source": "Cours, partie 2, introduction et titre préliminaire (p. 25) ; Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "L'hypothèque permet à la banque d'occuper la maison hypothéquée si l'emprunteur ne la rembourse pas.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "L'hypothèque est un droit réel accessoire : elle ne donne pas accès à la chose elle-même, mais à sa valeur. La banque sera payée sur le prix de la maison.",
+    "hint": "Distingue l'accès à la chose et l'accès à sa valeur.",
+    "concepts": [
+      "droit-reel"
+    ],
+    "source": "Cours, partie 2, introduction et titre préliminaire (p. 25)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon le cours, un droit personnel peut être opposable aux tiers sans que ces tiers en deviennent débiteurs.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "L'effet relatif interdit de rendre un tiers débiteur ; il n'empêche pas l'opposabilité. Preuve : les créances sont saisissables par les créanciers de leur titulaire.",
+    "hint": "Ne confonds pas opposabilité et effet relatif.",
+    "concepts": [
+      "opposabilite",
+      "droit-personnel"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon la théorie classique, quels caractères les droits réels ont-ils, et les droits personnels non ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Le droit de suivre la chose en quelques mains qu'elle passe"
+        },
+        {
+          "id": "b",
+          "label": "L'opposabilité à tous du seul fait de leur existence"
+        },
+        {
+          "id": "c",
+          "label": "La possibilité d'être abandonnés par la seule volonté du titulaire"
+        },
+        {
+          "id": "d",
+          "label": "La possibilité d'être cédés à un tiers"
+        },
+        {
+          "id": "e",
+          "label": "La possibilité d'être saisis par les créanciers du titulaire"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Droit de suite, opposabilité automatique et abandon unilatéral sont prêtés aux droits réels. Les créances aussi se cèdent et se saisissent : ces traits ne les distinguent pas.",
+    "hint": "Écarte ce que les créances permettent aussi.",
+    "concepts": [
+      "droit-reel",
+      "opposabilite",
+      "droit-de-suite"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la phrase.",
+    "payload": {
+      "template": "Le droit de {{a}} permet au titulaire d'un droit réel de suivre la chose en quelques mains qu'elle passe ; le droit de {{b}} permet de passer avant les autres créanciers lors de la saisie d'un bien.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "suite"
+        ],
+        "b": [
+          "préférence",
+          "preference"
+        ]
+      }
+    },
+    "explanation": "Le droit de suite découle de l'opposabilité automatique des droits réels ; le droit de préférence est propre aux droits réels accessoires, les sûretés réelles.",
+    "hint": "Deux attributs classiques du droit réel.",
+    "concepts": [
+      "droit-de-suite",
+      "droit-de-preference"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Un tiers achète un bien en violation d'un pacte de préférence. Quand est-il sanctionné, selon le cours ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "S'il connaissait l'existence du pacte"
+        },
+        {
+          "id": "b",
+          "label": "Toujours, car tout droit personnel est opposable à tous du seul fait de son existence, sans aucune mesure de publicité"
+        },
+        {
+          "id": "c",
+          "label": "Jamais, car l'effet relatif des conventions empêche d'atteindre un tiers"
+        },
+        {
+          "id": "d",
+          "label": "Seulement si le pacte a été publié au service de la publicité foncière"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'opposabilité effective du droit personnel compte pour sanctionner sa violation : le tiers qui ignorait le pacte n'est pas sanctionné, seul le tiers de mauvaise foi l'est.",
+    "hint": "Pense à la bonne foi du tiers.",
+    "concepts": [
+      "opposabilite"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Pourquoi le cours dit-il que la propriété ne confère pas de droit de préférence ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Parce qu'elle donne un droit exclusif sur la chose, sans concours avec d'autres créanciers"
+        },
+        {
+          "id": "b",
+          "label": "Parce qu'elle n'est opposable aux créanciers du propriétaire qu'après une mesure de publicité au fichier immobilier"
+        },
+        {
+          "id": "c",
+          "label": "Parce que le droit de préférence est réservé aux droits personnels"
+        },
+        {
+          "id": "d",
+          "label": "Parce que la propriété se perd si le propriétaire n'use pas de sa chose"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Le droit de préférence n'a de sens qu'entre créanciers concurrents ; il appartient aux sûretés réelles. Le propriétaire n'est pas en concours : il est seul titulaire de la chose.",
+    "hint": "Une priorité suppose plusieurs prétendants.",
+    "concepts": [
+      "droit-de-preference"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "droit-reel-personnel",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un créancier peut éteindre sa créance par sa seule volonté, comme le titulaire d'un droit réel peut l'abandonner.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Le droit réel s'abandonne en principe unilatéralement. La remise de dette, elle, suppose l'accord du débiteur : c'est un acte bilatéral.",
+    "hint": "Pense à la remise de dette.",
+    "concepts": [
+      "droit-personnel",
+      "droit-reel"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque conception à son contenu.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Mancipium"
+        },
+        {
+          "id": "l1",
+          "label": "Dominium"
+        },
+        {
+          "id": "l2",
+          "label": "Proprietas"
+        },
+        {
+          "id": "l3",
+          "label": "Domaine utile"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Pouvoir du pater familias sur les choses et les personnes de sa famille"
+        },
+        {
+          "id": "r3",
+          "label": "Droit du tenancier qui exploite la terre contre un cens"
+        },
+        {
+          "id": "r2",
+          "label": "Droit distinct de la possession, qui admet d'autres droits réels sur la chose"
+        },
+        {
+          "id": "r1",
+          "label": "Maîtrise stable, limitée notamment par l'intérêt général"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "Rome va du mancipium, presque tyrannique, à la proprietas, proche du modèle français. Sous l'Ancien Régime, le domaine utile appartient au tenancier, le domaine éminent au seigneur.",
+    "hint": "Du plus large au plus raffiné.",
+    "concepts": [
+      "conceptions-romaines",
+      "domaine-eminent-utile"
+    ],
+    "source": "Cours, partie 2, titre I, introduction et chapitre 1 (p. 27-28)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "ORDERING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Remets ces conceptions de la propriété dans l'ordre chronologique.",
+    "payload": {
+      "items": [
+        {
+          "id": "i4",
+          "label": "L'abolition des privilèges"
+        },
+        {
+          "id": "i3",
+          "label": "Le partage de la terre entre domaine éminent et domaine utile"
+        },
+        {
+          "id": "i1",
+          "label": "Le dominium"
+        },
+        {
+          "id": "i0",
+          "label": "Le mancipium"
+        },
+        {
+          "id": "i2",
+          "label": "La proprietas"
+        }
+      ]
+    },
+    "solution": {
+      "order": [
+        "i0",
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    },
+    "explanation": "Le droit romain raffine peu à peu sa conception, du mancipium à la proprietas. L'époque féodale divise la terre ; la nuit du 4 août 1789 abolit les privilèges et réunit la propriété au profit du domaine utile.",
+    "hint": "Du droit romain à la Révolution.",
+    "concepts": [
+      "conceptions-romaines",
+      "domaine-eminent-utile"
+    ],
+    "source": "Cours, partie 2, titre I, introduction et chapitre 1 (p. 27-28)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Sous l'Ancien Régime, le tenancier, titulaire du domaine utile, payait au seigneur une redevance appelée le cens.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "La tenure n'est pas gratuite : le tenancier paie le cens au seigneur, titulaire du domaine éminent.",
+    "hint": "La tenure n'est pas gratuite.",
+    "concepts": [
+      "domaine-eminent-utile"
+    ],
+    "source": "Cours, partie 2, titre I, introduction et chapitre 1 (p. 27-28)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "À qui la Révolution attribue-t-elle la propriété de la terre ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Au titulaire du domaine utile, qui exploite la terre"
+        },
+        {
+          "id": "b",
+          "label": "Au seigneur, titulaire du domaine éminent, dont les droits sur la terre sont confirmés mais deviennent rachetables"
+        },
+        {
+          "id": "c",
+          "label": "À l'État, qui redistribue ensuite les terres aux communes"
+        },
+        {
+          "id": "d",
+          "label": "À la commune, au titre de la propriété collective"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "En brisant la distinction des deux domaines, la Révolution attribue toute la propriété au domaine utile : le domaine éminent n'a plus de raison d'être une fois les privilèges abolis.",
+    "hint": "Que devient le statut de seigneur le 4 août 1789 ?",
+    "concepts": [
+      "domaine-eminent-utile"
+    ],
+    "source": "Cours, partie 2, titre I, introduction et chapitre 1 (p. 27-28)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quels textes encadrent l'expropriation, selon le cours ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "L'article 17 de la Déclaration des droits de l'homme et du citoyen"
+        },
+        {
+          "id": "b",
+          "label": "L'article 545 du Code civil"
+        },
+        {
+          "id": "c",
+          "label": "Le Code de l'expropriation pour cause d'utilité publique"
+        },
+        {
+          "id": "d",
+          "label": "L'article 537 du Code civil"
+        },
+        {
+          "id": "e",
+          "label": "L'article 900-1 du Code civil"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Les trois textes exigent une utilité publique et une juste et préalable indemnité. L'article 537 pose la libre disposition, l'article 900-1 encadre les clauses d'inaliénabilité.",
+    "hint": "Trois textes, de 1789 à aujourd'hui.",
+    "concepts": [
+      "expropriation"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 1 (p. 28-29)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète l'article 545 du Code civil.",
+    "payload": {
+      "template": "« Nul ne peut être contraint de céder sa propriété, si ce n'est pour cause d'utilité {{a}}, et moyennant une juste et {{b}} indemnité. »",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "publique"
+        ],
+        "b": [
+          "préalable",
+          "prealable"
+        ]
+      }
+    },
+    "explanation": "Deux conditions cumulatives : une utilité publique, et une indemnité juste, versée avant la dépossession.",
+    "hint": "Deux conditions, dont l'une porte sur le moment du paiement.",
+    "concepts": [
+      "expropriation"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 1 (p. 28-29)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "L'expropriation est possible dès lors que l'État verse une juste indemnité, même sans utilité publique.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Les deux conditions sont cumulatives : utilité publique et juste et préalable indemnité (article 17 de la DDHC, article 545 du Code civil).",
+    "hint": "Combien de conditions l'expropriation suppose-t-elle ?",
+    "concepts": [
+      "expropriation"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 1 (p. 28-29)"
+  },
+  {
+    "chapterSlug": "conception-historique",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Selon l'article 2 de la Déclaration de 1789, la propriété fait partie des droits naturels et imprescriptibles de l'homme.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "L'article 2 range la propriété parmi les droits naturels et imprescriptibles, avec la liberté, la sûreté et la résistance à l'oppression. La Déclaration fait partie du bloc de constitutionnalité.",
+    "hint": "Pense aux quatre droits de l'article 2.",
+    "concepts": [
+      "propriete-droit-fondamental"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 1 (p. 28-29)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Que reproche Frédéric Zenati à la définition de la propriété par ses composantes ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Lister les prérogatives du propriétaire risque d'en oublier et de réduire la propriété"
+        },
+        {
+          "id": "b",
+          "label": "Elle oublie que la propriété est un droit personnel, exercé contre un débiteur, et non un droit réel sur la chose"
+        },
+        {
+          "id": "c",
+          "label": "Elle ne tient pas compte de la distinction des meubles et des immeubles"
+        },
+        {
+          "id": "d",
+          "label": "Elle accorde trop de place aux fruits"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Si la propriété est le droit le plus total, toute liste de ses prérogatives est incomplète : les composantes ne représentent pas le tout.",
+    "hint": "Une liste peut-elle épuiser le droit le plus total ?",
+    "concepts": [
+      "usus",
+      "fructus",
+      "abusus"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque acte du propriétaire à la composante qu'il met en œuvre.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Habiter sa maison"
+        },
+        {
+          "id": "l1",
+          "label": "Percevoir les loyers de son appartement"
+        },
+        {
+          "id": "l2",
+          "label": "Démolir sa cabane de jardin"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "label": "Le fructus"
+        },
+        {
+          "id": "r0",
+          "label": "L'usus"
+        },
+        {
+          "id": "r2",
+          "label": "L'abusus"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "Utiliser la chose relève de l'usus ; en percevoir les revenus, du fructus ; porter atteinte à sa substance, de l'abusus.",
+    "hint": "Utiliser, percevoir, disposer.",
+    "concepts": [
+      "usus",
+      "fructus",
+      "abusus"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Depuis 2004, le propriétaire peut s'opposer à toute exploitation commerciale de l'image de son bien.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "L'Assemblée plénière (7 mai 2004) pose le principe inverse : pas de droit exclusif sur l'image. Le propriétaire ne peut s'opposer qu'en cas de trouble anormal.",
+    "hint": "Principe, puis exception.",
+    "concepts": [
+      "image-des-biens"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Que décide l'Assemblée plénière le 7 mai 2004 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Le propriétaire n'a pas de droit exclusif sur l'image de sa chose, mais peut s'opposer à une exploitation qui lui cause un trouble anormal"
+        },
+        {
+          "id": "b",
+          "label": "Les tiers peuvent librement exploiter l'image d'un bien, sans que son propriétaire puisse jamais s'y opposer, pas même en cas de concurrence déloyale"
+        },
+        {
+          "id": "c",
+          "label": "Le propriétaire est seul à pouvoir exploiter son bien sous quelque forme que ce soit, y compris par la photographie"
+        },
+        {
+          "id": "d",
+          "label": "L'image d'un bien appartient au photographe, et non au propriétaire du bien photographié"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'arrêt renverse la solution de 1999 : liberté de principe, et exception en cas de trouble anormal, comme dans l'affaire du château concurrent (2012).",
+    "hint": "L'arrêt pose un principe et une exception.",
+    "concepts": [
+      "image-des-biens"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque arrêt à sa solution.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Première chambre civile, 10 mars 1999 : cartes postales d'un café"
+        },
+        {
+          "id": "l1",
+          "label": "Assemblée plénière, 7 mai 2004 : dépliant montrant un hôtel"
+        },
+        {
+          "id": "l2",
+          "label": "Chambre commerciale, 31 mars 2015 : fournitures reproduisant le Moulin Rouge"
+        },
+        {
+          "id": "l3",
+          "label": "Première chambre civile, 10 juillet 2024 : vidéo d'un élevage tournée par intrusion"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "label": "Pas de droit exclusif sur l'image, sauf trouble anormal"
+        },
+        {
+          "id": "r3",
+          "label": "Trouble anormal retenu"
+        },
+        {
+          "id": "r2",
+          "label": "Pas de trouble anormal"
+        },
+        {
+          "id": "r0",
+          "label": "Le propriétaire a seul le droit d'exploiter son bien"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "1999 consacre une vision stricte, renversée en 2004. Depuis, tout dépend du trouble anormal : écarté pour le Moulin Rouge, retenu pour la vidéo tournée par intrusion.",
+    "hint": "Situe d'abord le revirement.",
+    "concepts": [
+      "image-des-biens"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Lesquels sont des fruits au sens du cours ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Les loyers d'un appartement"
+        },
+        {
+          "id": "b",
+          "label": "Les petits d'un troupeau"
+        },
+        {
+          "id": "c",
+          "label": "Les intérêts d'un compte d'épargne"
+        },
+        {
+          "id": "d",
+          "label": "Le granit extrait d'une carrière"
+        },
+        {
+          "id": "e",
+          "label": "Le prix de vente d'une maison"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Loyers et intérêts sont des fruits civils (article 584), le croît des animaux un fruit naturel (article 583). Le granit est un produit, qui entame la substance de la carrière ; le prix de vente remplace la maison, il n'en est pas un revenu.",
+    "hint": "Un fruit est détachable et renouvelable.",
+    "concepts": [
+      "fruits-produits",
+      "fructus"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la phrase.",
+    "payload": {
+      "template": "Les loyers et les intérêts sont des fruits {{a}}, visés à l'article 584 du Code civil.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "civils"
+        ]
+      }
+    },
+    "explanation": "Les fruits incorporels, revenus d'un capital mobilier ou immobilier, sont des fruits civils ; les fruits naturels et industriels relèvent de l'article 583.",
+    "hint": "Ce sont des fruits incorporels.",
+    "concepts": [
+      "fruits-produits"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon l'article 673, les fruits tombés naturellement des branches d'un arbre sur le terrain voisin appartiennent au voisin.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "C'est une exception au principe qui attribue les fruits au propriétaire de la chose (articles 547 et 548).",
+    "hint": "Une exception au principe des articles 547 et 548.",
+    "concepts": [
+      "fructus"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Pour une chose consomptible, comme l'essence, l'usus se confond avec l'abusus.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Utiliser une chose consomptible, c'est la détruire : l'acte d'usage revient à un acte de disposition.",
+    "hint": "Que reste-t-il de l'essence après usage ?",
+    "concepts": [
+      "abusus"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une donation contient une clause d'inaliénabilité. À quelles conditions est-elle valable ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Elle doit être temporaire et justifiée par un intérêt sérieux et légitime"
+        },
+        {
+          "id": "b",
+          "label": "Elle doit être perpétuelle, pour garantir que le bien reste dans la famille du donateur après sa mort"
+        },
+        {
+          "id": "c",
+          "label": "Elle doit être approuvée par le juge le jour de la donation"
+        },
+        {
+          "id": "d",
+          "label": "Elle doit porter sur un immeuble"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Article 900-1 : temporaire et justifiée par un intérêt sérieux et légitime. Le juge peut même lever la clause si l'intérêt a disparu ou si un intérêt plus important l'exige.",
+    "hint": "Article 900-1.",
+    "concepts": [
+      "clause-inalienabilite"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Le propriétaire d'un tableau veut en repeindre une partie. Qui peut s'y opposer ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "L'auteur de l'œuvre, au nom du droit au respect de son œuvre"
+        },
+        {
+          "id": "b",
+          "label": "Le précédent propriétaire du tableau, au nom du droit de suite qu'il garde sur la chose qu'il a vendue"
+        },
+        {
+          "id": "c",
+          "label": "Personne, car l'abusus du propriétaire est sans limite"
+        },
+        {
+          "id": "d",
+          "label": "Le musée qui l'a exposé, au titre du domaine public"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Le propriétaire du support doit respecter le droit au respect de l'œuvre de son auteur (article L.121-1 du Code de la propriété intellectuelle). Le vendeur, lui, n'a plus de droit sur la chose.",
+    "hint": "Distingue le support et l'œuvre.",
+    "concepts": [
+      "abusus"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "CASE_STUDY",
+    "difficulty": 3,
+    "points": 3,
+    "prompt": "Cas d'entraînement : l'immeuble de Marc.",
+    "payload": {
+      "scenario": "Marc a reçu de son père, par donation, un immeuble à Paris. L'acte contient une clause : « le donataire ne pourra jamais vendre l'immeuble ». Marc loue les appartements. Pour financer des travaux, il a emprunté à une banque, qui a pris une hypothèque sur l'immeuble. Une société vend des cartes postales représentant la façade, sans lui avoir demandé son avis. Marc voudrait enfin transformer un appartement en boutique.",
+      "subQuestions": [
+        {
+          "id": "q1",
+          "type": "MCQ_SINGLE",
+          "prompt": "Les loyers que perçoit Marc sont…",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "des fruits civils"
+              },
+              {
+                "id": "b",
+                "label": "des produits de l'immeuble"
+              },
+              {
+                "id": "c",
+                "label": "des fruits industriels"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "type": "TRUE_FALSE",
+          "prompt": "Si Marc ne rembourse pas, la banque pourra s'installer dans un appartement libre.",
+          "payload": {}
+        },
+        {
+          "id": "q3",
+          "type": "TRUE_FALSE",
+          "prompt": "Si l'immeuble est saisi, la banque sera payée sur son prix avant les créanciers qui n'ont pas de sûreté.",
+          "payload": {}
+        },
+        {
+          "id": "q4",
+          "type": "TRUE_FALSE",
+          "prompt": "Marc peut interdire les cartes postales au seul motif qu'il est propriétaire de l'immeuble.",
+          "payload": {}
+        },
+        {
+          "id": "q5",
+          "type": "TRUE_FALSE",
+          "prompt": "La clause « ne pourra jamais vendre » est valable telle qu'elle est rédigée.",
+          "payload": {}
+        }
+      ]
+    },
+    "solution": {
+      "subSolutions": [
+        {
+          "id": "q1",
+          "solution": {
+            "correct": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "solution": {
+            "value": false
+          }
+        },
+        {
+          "id": "q3",
+          "solution": {
+            "value": true
+          }
+        },
+        {
+          "id": "q4",
+          "solution": {
+            "value": false
+          }
+        },
+        {
+          "id": "q5",
+          "solution": {
+            "value": false
+          }
+        }
+      ]
+    },
+    "explanation": "Les loyers sont des fruits civils (article 584). L'hypothèque, droit réel accessoire, donne accès à la valeur de l'immeuble et un droit de préférence, pas à son usage. Depuis 2004, Marc n'a pas de droit exclusif sur l'image de l'immeuble : il lui faudrait prouver un trouble anormal. La clause d'inaliénabilité doit être temporaire (article 900-1). Enfin, transformer un logement en boutique suppose une autorisation, et à Paris une compensation.",
+    "hint": "Reprends chaque composante de la propriété, puis ses limites.",
+    "concepts": [
+      "fruits-produits",
+      "droit-de-preference",
+      "image-des-biens",
+      "clause-inalienabilite"
+    ],
+    "source": "Cours, partie 2, titre préliminaire (p. 25-27) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+  },
+  {
+    "chapterSlug": "composantes-propriete",
+    "type": "WRITING",
+    "difficulty": 3,
+    "points": 4,
+    "prompt": "Commente l'article 544 du Code civil : « La propriété est le droit de jouir et disposer des choses de la manière la plus absolue, pourvu qu'on n'en fasse pas un usage prohibé par les lois ou par les règlements. » Rédige un plan détaillé.",
+    "payload": {
+      "modelAnswer": "Introduction : un texte de 1804, héritier de la Révolution (fin du domaine éminent, propriété individuelle) ; un texte symbolique, « excessif et incomplet ». La propriété, droit réel fondamental, est aussi un droit fondamental (article 2 de la DDHC, protocole n° 1 de la CEDH). Problématique : comment l'article concilie-t-il un pouvoir présenté comme absolu et ses limites ?\n\nI. Un pouvoir étendu sur la chose\nA. Jouir : l'usus (utiliser, choisir l'usage, ne pas user) et le fructus (fruits naturels, industriels, civils ; distinction des produits).\nB. Disposer : l'abusus matériel (transformer, détruire) et juridique (céder, abandonner, grever d'un droit réel), sous le principe de libre disposition (article 537).\n\nII. Un pouvoir encadré\nA. Par les lois et les règlements : changement d'usage soumis à autorisation, taxe sur les logements vacants, sites classés, droit au respect de l'œuvre, clause d'inaliénabilité limitée (article 900-1), expropriation (article 545).\nB. Par le juge : l'image des biens (Assemblée plénière, 7 mai 2004 : pas de droit exclusif, sauf trouble anormal).\n\nConclusion : « la plus absolue » ne veut pas dire « sans limite » ; l'énumération des composantes reste elle-même incomplète (Zenati).",
+      "rubric": [
+        {
+          "id": "c0",
+          "label": "L'introduction situe le texte : héritage révolutionnaire, propriété droit fondamental"
+        },
+        {
+          "id": "c1",
+          "label": "Les trois composantes (usus, fructus, abusus) sont définies avec des exemples"
+        },
+        {
+          "id": "c2",
+          "label": "Les limites légales et jurisprudentielles sont illustrées par des textes et des arrêts du cours"
+        },
+        {
+          "id": "c3",
+          "label": "Le plan répond à la problématique au lieu de paraphraser l'article"
+        }
+      ]
+    },
+    "solution": {},
+    "explanation": "Ce plan n'est qu'un exemple d'entraînement, pas un corrigé officiel.",
+    "concepts": [
+      "usus",
+      "fructus",
+      "abusus",
+      "image-des-biens"
+    ],
+    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+  }
+]
