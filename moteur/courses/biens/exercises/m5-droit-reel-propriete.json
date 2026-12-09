@@ -17,7 +17,7 @@
         },
         {
           "id": "c",
-          "label": "Le droit réel doit toujours être publié, alors que le droit personnel ne l'est jamais"
+          "label": "Le droit réel doit être publié pour exister, alors que le droit personnel n'a pas à l'être"
         },
         {
           "id": "d",
@@ -31,7 +31,7 @@
       ]
     },
     "explanation": "Le titulaire d'un droit réel exerce son pouvoir sur la chose sans intermédiaire ; le créancier n'obtient la prestation que par son débiteur. La publicité n'est exigée que pour certains droits réels (immeubles, certaines œuvres).",
-    "hint": "Pense à la place du débiteur.",
+    "hint": "Le créancier a-t-il besoin de quelqu'un pour obtenir sa prestation ?",
     "concepts": [
       "droit-reel",
       "droit-personnel"
@@ -78,7 +78,7 @@
         },
         {
           "id": "r2",
-          "label": "Droit personnel"
+          "label": "Droit personnel ordinaire (créance)"
         }
       ]
     },
@@ -110,7 +110,7 @@
       "value": false
     },
     "explanation": "L'hypothèque est un droit réel accessoire : elle ne donne pas accès à la chose elle-même, mais à sa valeur. La banque sera payée sur le prix de la maison.",
-    "hint": "Distingue l'accès à la chose et l'accès à sa valeur.",
+    "hint": "Pense à la nature de l'hypothèque.",
     "concepts": [
       "droit-reel"
     ],
@@ -156,7 +156,7 @@
         },
         {
           "id": "d",
-          "label": "La possibilité d'être cédés à un tiers"
+          "label": "La possibilité de coexister avec d'autres droits du même type sur le même patrimoine"
         },
         {
           "id": "e",
@@ -171,7 +171,7 @@
         "c"
       ]
     },
-    "explanation": "Droit de suite, opposabilité automatique et abandon unilatéral sont prêtés aux droits réels. Les créances aussi se cèdent et se saisissent : ces traits ne les distinguent pas.",
+    "explanation": "Droit de suite, opposabilité automatique et abandon unilatéral sont prêtés aux droits réels. Les créances aussi se saisissent, et plusieurs dettes coexistent sans difficulté : ces traits ne distinguent pas les droits réels.",
     "hint": "Écarte ce que les créances permettent aussi.",
     "concepts": [
       "droit-reel",
@@ -187,7 +187,7 @@
     "points": 1,
     "prompt": "Complète la phrase.",
     "payload": {
-      "template": "Le droit de {{a}} permet au titulaire d'un droit réel de suivre la chose en quelques mains qu'elle passe ; le droit de {{b}} permet de passer avant les autres créanciers lors de la saisie d'un bien.",
+      "template": "Le droit de {{a}} permet au titulaire d'un droit réel de l'exercer en quelques mains que la chose passe ; le droit de {{b}} permet de passer avant les autres créanciers lors de la saisie d'un bien.",
       "slots": [
         {
           "id": "a",
@@ -250,7 +250,7 @@
       ]
     },
     "explanation": "L'opposabilité effective du droit personnel compte pour sanctionner sa violation : le tiers qui ignorait le pacte n'est pas sanctionné, seul le tiers de mauvaise foi l'est.",
-    "hint": "Pense à la bonne foi du tiers.",
+    "hint": "L'opposabilité effective d'un droit personnel compte-t-elle ?",
     "concepts": [
       "opposabilite"
     ],
@@ -430,7 +430,7 @@
       "value": true
     },
     "explanation": "La tenure n'est pas gratuite : le tenancier paie le cens au seigneur, titulaire du domaine éminent.",
-    "hint": "La tenure n'est pas gratuite.",
+    "hint": "Qui exploite la terre, et à quel titre ?",
     "concepts": [
       "domaine-eminent-utile"
     ],
@@ -512,7 +512,7 @@
       ]
     },
     "explanation": "Les trois textes exigent une utilité publique et une juste et préalable indemnité. L'article 537 pose la libre disposition, l'article 900-1 encadre les clauses d'inaliénabilité.",
-    "hint": "Trois textes, de 1789 à aujourd'hui.",
+    "hint": "Cherche les textes qui posent l'utilité publique et l'indemnité.",
     "concepts": [
       "expropriation"
     ],
@@ -566,7 +566,7 @@
       "value": false
     },
     "explanation": "Les deux conditions sont cumulatives : utilité publique et juste et préalable indemnité (article 17 de la DDHC, article 545 du Code civil).",
-    "hint": "Combien de conditions l'expropriation suppose-t-elle ?",
+    "hint": "Relis l'article 545.",
     "concepts": [
       "expropriation"
     ],
@@ -621,7 +621,7 @@
       ]
     },
     "explanation": "Si la propriété est le droit le plus total, toute liste de ses prérogatives est incomplète : les composantes ne représentent pas le tout.",
-    "hint": "Une liste peut-elle épuiser le droit le plus total ?",
+    "hint": "Pense à ce que Zenati pense de la propriété : le droit le plus total.",
     "concepts": [
       "usus",
       "fructus",
@@ -692,7 +692,7 @@
       "value": false
     },
     "explanation": "L'Assemblée plénière (7 mai 2004) pose le principe inverse : pas de droit exclusif sur l'image. Le propriétaire ne peut s'opposer qu'en cas de trouble anormal.",
-    "hint": "Principe, puis exception.",
+    "hint": "Pense au revirement de 2004.",
     "concepts": [
       "image-des-biens"
     ],
@@ -730,7 +730,7 @@
       ]
     },
     "explanation": "L'arrêt renverse la solution de 1999 : liberté de principe, et exception en cas de trouble anormal, comme dans l'affaire du château concurrent (2012).",
-    "hint": "L'arrêt pose un principe et une exception.",
+    "hint": "L'arrêt renverse la solution de 1999.",
     "concepts": [
       "image-des-biens"
     ],
@@ -772,7 +772,7 @@
         },
         {
           "id": "r2",
-          "label": "Pas de trouble anormal"
+          "label": "Pas de trouble anormal : la piètre qualité des objets ne suffit pas"
         },
         {
           "id": "r0",
@@ -880,7 +880,7 @@
       "value": true
     },
     "explanation": "C'est une exception au principe qui attribue les fruits au propriétaire de la chose (articles 547 et 548).",
-    "hint": "Une exception au principe des articles 547 et 548.",
+    "hint": "À qui appartiennent en principe les fruits ?",
     "concepts": [
       "fructus"
     ],
@@ -897,7 +897,7 @@
       "value": true
     },
     "explanation": "Utiliser une chose consomptible, c'est la détruire : l'acte d'usage revient à un acte de disposition.",
-    "hint": "Que reste-t-il de l'essence après usage ?",
+    "hint": "Pense aux choses consomptibles.",
     "concepts": [
       "abusus"
     ],
@@ -1032,6 +1032,12 @@
           "type": "TRUE_FALSE",
           "prompt": "La clause « ne pourra jamais vendre » est valable telle qu'elle est rédigée.",
           "payload": {}
+        },
+        {
+          "id": "q6",
+          "type": "TRUE_FALSE",
+          "prompt": "Marc peut librement transformer un appartement en boutique.",
+          "payload": {}
         }
       ]
     },
@@ -1068,6 +1074,12 @@
           "solution": {
             "value": false
           }
+        },
+        {
+          "id": "q6",
+          "solution": {
+            "value": false
+          }
         }
       ]
     },
@@ -1088,7 +1100,7 @@
     "points": 4,
     "prompt": "Commente l'article 544 du Code civil : « La propriété est le droit de jouir et disposer des choses de la manière la plus absolue, pourvu qu'on n'en fasse pas un usage prohibé par les lois ou par les règlements. » Rédige un plan détaillé.",
     "payload": {
-      "modelAnswer": "Introduction : un texte de 1804, héritier de la Révolution (fin du domaine éminent, propriété individuelle) ; un texte symbolique, « excessif et incomplet ». La propriété, droit réel fondamental, est aussi un droit fondamental (article 2 de la DDHC, protocole n° 1 de la CEDH). Problématique : comment l'article concilie-t-il un pouvoir présenté comme absolu et ses limites ?\n\nI. Un pouvoir étendu sur la chose\nA. Jouir : l'usus (utiliser, choisir l'usage, ne pas user) et le fructus (fruits naturels, industriels, civils ; distinction des produits).\nB. Disposer : l'abusus matériel (transformer, détruire) et juridique (céder, abandonner, grever d'un droit réel), sous le principe de libre disposition (article 537).\n\nII. Un pouvoir encadré\nA. Par les lois et les règlements : changement d'usage soumis à autorisation, taxe sur les logements vacants, sites classés, droit au respect de l'œuvre, clause d'inaliénabilité limitée (article 900-1), expropriation (article 545).\nB. Par le juge : l'image des biens (Assemblée plénière, 7 mai 2004 : pas de droit exclusif, sauf trouble anormal).\n\nConclusion : « la plus absolue » ne veut pas dire « sans limite » ; l'énumération des composantes reste elle-même incomplète (Zenati).",
+      "modelAnswer": "Introduction : un texte de 1804, héritier de la Révolution (fin du domaine éminent, propriété individuelle) ; un texte symbolique, « excessif et incomplet ». La propriété, droit réel fondamental, est aussi un droit fondamental (article 2 de la DDHC, protocole n° 1 de la CEDH). Problématique : comment l'article concilie-t-il un pouvoir présenté comme absolu et ses limites ?\n\nI. Un pouvoir étendu sur la chose\nA. Jouir : l'usus (utiliser, choisir l'usage, ne pas user) et le fructus (fruits naturels, industriels, civils ; distinction des produits).\nB. Disposer : l'abusus matériel (transformer, détruire) et juridique (céder, abandonner, grever d'un droit réel), sous le principe de libre disposition (article 537).\n\nII. Un pouvoir encadré\nA. Par les lois et les règlements : changement d'usage soumis à autorisation, taxe sur les logements vacants, sites classés, droit au respect de l'œuvre, clause d'inaliénabilité limitée (article 900-1), expropriation (article 545).\nB. Par le juge : l'abus de droit (Req., 3 août 1915, Clément-Bayard, vu au module suivant) et l'image des biens (Assemblée plénière, 7 mai 2004 : pas de droit exclusif, sauf trouble anormal).\n\nConclusion : « la plus absolue » ne veut pas dire « sans limite » ; l'énumération des composantes reste elle-même incomplète (Zenati).",
       "rubric": [
         {
           "id": "c0",
@@ -1116,6 +1128,6 @@
       "abusus",
       "image-des-biens"
     ],
-    "source": "Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
+    "source": "Cours, partie 2, titre I, introduction et chapitre 1 (p. 27-29) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 1 (p. 29-31) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 2 (p. 31-32) ; Cours, partie 2, titre I, chapitre 2, section 1, I, A, 3 (p. 32-33)"
   }
 ]
