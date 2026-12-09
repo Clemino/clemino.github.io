@@ -13,10 +13,11 @@ site/                   Publié tel quel sur https://clemino.github.io
 ├── palworld/           Parcours des objets de collection de Palworld : page autonome venue de clemino/palworld,
 │                       dont les coches sont communes à tous les visiteurs, sans compte
 ├── admin/              Droit administratif   ┐
-├── contrats/           Droit des contrats    │
-├── culture/            Culture générale      │ générés par moteur/ :
-├── finances/           Finances publiques    │
-├── ia-responsable/     IA responsable        │ ne pas modifier à la main
+├── biens/              Droit des biens       │
+├── contrats/           Droit des contrats    │ générés par moteur/ :
+├── culture/            Culture générale      │
+├── finances/           Finances publiques    │ ne pas modifier à la main
+├── ia-responsable/     IA responsable        │
 └── trd/                Trading               ┘
 moteur/                 Moteur des cours et contenu de chaque matière (courses/<id>/)
 sources/<id>/           Documents d'origine de chaque matière, avec leur version texte
@@ -52,6 +53,7 @@ pnpm publish:course <id>          # écrit la matière dans site/<id>/
 | Dossier | Matière |
 |---|---|
 | `site/admin/` | Droit administratif, L2 semestre 1 : service public, police administrative, sources de la légalité, limites et contrôle. Les corrigés types et les sujets de dissertation servent à s'entraîner : ils ne sont pas officiels. |
+| `site/biens/` | Droit des biens : chose, bien et patrimoine, meubles et immeubles, classifications des choses, biens incorporels et monnaie, droit réel et propriété, possession et usucapion, acquisition et preuve de la propriété, indivision, copropriété et fiducie, usufruit et autres droits sur la chose d'autrui, voisinage et servitudes. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
 | `site/contrats/` | Droit des contrats, L2 semestre 3 : sources de l'obligation, réforme de 2016, conclusion du contrat, vices du consentement, capacité et contenu. Les corrigés types servent à s'entraîner : ils ne sont pas officiels. |
 | `site/culture/` | Culture générale, thème « Crises et critiques des démocraties » : populisme, définition du peuple, critiques de la démocratie de Platon à Schmitt, délibération et démocratie libérale, démocratie représentative, partis et civisme. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
 | `site/finances/` | Finances publiques : dépense publique et APU, histoire des finances, État libéral et État providence, principes budgétaires, économie de marché européenne, déficits excessifs, LOLF, structure du budget de l'État, relations financières avec les collectivités. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
