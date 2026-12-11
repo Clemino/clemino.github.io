@@ -289,9 +289,9 @@ describe.each([
     id: "contrats",
     minAuto: 20,
     minTypes: 5,
-    longest: [19, 77],
-    vrai: [29, 64],
-    missing: 3,
+    longest: [23, 95],
+    vrai: [38, 81],
+    missing: 0,
   },
 ])(
   "the measures of $id",

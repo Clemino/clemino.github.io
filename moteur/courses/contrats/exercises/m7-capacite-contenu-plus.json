@@ -1,0 +1,612 @@
+[
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "FILL_BLANK",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Complète l'article 1170 du Code civil, issu de la réforme de 2016.",
+    "payload": {
+      "template": "Toute clause qui prive de sa {{a}} l'obligation {{b}} du débiteur est réputée non écrite.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "substance"
+        ],
+        "b": [
+          "essentielle"
+        ]
+      }
+    },
+    "explanation": "Le texte vise la clause qui prive de sa substance l'obligation essentielle du débiteur : celle qui ruine la force obligatoire du contrat, pas celle qui le déséquilibre un peu. La formule, distincte de celle de Chronopost (« contredisait la portée de l'engagement pris »), marque un dispositif exceptionnel.",
+    "hint": "Le texte vise le cœur du contrat, sa raison d'être, et ce qui en fait la consistance.",
+    "concepts": [
+      "obligation-essentielle"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 3-4)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "L'article 1170 ne permet d'écarter que les clauses limitatives de responsabilité, comme celle de l'affaire Chronopost.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "L'article 1170 vise « toute clause » : pas seulement les clauses limitatives au cœur de Chronopost, mais aussi, par exemple, des clauses relatives à l'assurance ou des clauses d'indemnité.",
+    "hint": "Demande-toi si le texte nomme un type de clause particulier.",
+    "concepts": [
+      "obligation-essentielle"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 3)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "ORDERING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Remets dans l'ordre chronologique les étapes de l'affaire Chronopost.",
+    "payload": {
+      "items": [
+        {
+          "id": "i3",
+          "label": "La Chambre commerciale casse l'arrêt et répute la clause non écrite"
+        },
+        {
+          "id": "i0",
+          "label": "Le pli contenant la candidature à l'adjudication arrive en retard"
+        },
+        {
+          "id": "i5",
+          "label": "La Cour de cassation revient à la limite prévue par le contrat type messagerie"
+        },
+        {
+          "id": "i2",
+          "label": "La cour d'appel de Rennes donne effet à la clause limitative"
+        },
+        {
+          "id": "i4",
+          "label": "La cour d'appel de Caen, juridiction de renvoi, désactive la clause"
+        },
+        {
+          "id": "i1",
+          "label": "Les premiers juges neutralisent la clause"
+        }
+      ]
+    },
+    "solution": {
+      "order": [
+        "i0",
+        "i1",
+        "i2",
+        "i3",
+        "i4",
+        "i5"
+      ]
+    },
+    "explanation": "Retard, première instance, appel à Rennes, cassation du 22 octobre 1996, renvoi devant Caen, puis Com., 9 juillet 2002 : la loi de 1982 sur les transports renvoie au contrat type messagerie, qui prévoit la même limite au prix du transport. C'est le « retour à la case départ ».",
+    "hint": "L'affaire est remontée deux fois devant la Cour de cassation : en 1996, puis en 2002.",
+    "concepts": [
+      "obligation-essentielle"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 2-3)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Dans l'arrêt Chronopost du 22 octobre 1996, sur quel fondement et avec quelle sanction la Chambre commerciale neutralise-t-elle la clause ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Ancien article 1131 (la cause) : le contrat entier est annulé"
+        },
+        {
+          "id": "b",
+          "label": "Ancien article 1131 (la cause) : la clause est réputée non écrite"
+        },
+        {
+          "id": "c",
+          "label": "Ancien article 1134 (la force obligatoire) : la clause est réputée non écrite"
+        },
+        {
+          "id": "d",
+          "label": "Code de la consommation : la clause abusive est réputée non écrite"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "b"
+      ]
+    },
+    "explanation": "La cassation intervient au visa de l'ancien article 1131 : la clause, « qui contredisait la portée de l'engagement pris », est réputée non écrite, et le contrat maintenu. C'est justement ce qui étonne : l'absence de cause entraîne normalement la nullité du contrat. Le Code de la consommation ne pouvait jouer : le client était une société.",
+    "hint": "L'arrêt s'inscrit dans le mouvement de renouveau d'une notion supprimée par la réforme de 2016.",
+    "concepts": [
+      "obligation-essentielle",
+      "repute-non-ecrit"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 1-3)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quelles critiques la doctrine adresse-t-elle au raisonnement de l'arrêt Chronopost ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La cause, qui existait objectivement, est appréciée de façon subjective"
+        },
+        {
+          "id": "b",
+          "label": "La cause est appréciée au moment de l'exécution, et non de la formation du contrat"
+        },
+        {
+          "id": "c",
+          "label": "Le constat d'une absence de cause ne fait tomber qu'une clause, au lieu d'annuler le contrat"
+        },
+        {
+          "id": "d",
+          "label": "Le client, simple consommateur, disposait déjà du Code de la consommation"
+        },
+        {
+          "id": "e",
+          "label": "La clause n'était pas limitative mais exonératoire"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Deux critiques : la notion de cause est déformée (elle existait objectivement, transport rapide contre surcoût, mais est appréciée subjectivement et lors de l'exécution), et la sanction étonne (l'absence de cause devrait entraîner la nullité du contrat). Le client était une société, ce qui fait justement l'intérêt de l'arrêt : offrir à un professionnel un outil proche de celui des consommateurs.",
+    "hint": "Les critiques portent sur deux points : la notion utilisée et la sanction retenue.",
+    "concepts": [
+      "obligation-essentielle",
+      "repute-non-ecrit"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 2-3)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Une obligation secondaire à l'origine peut devenir l'obligation essentielle visée par l'article 1170 si les parties en ont fait un point crucial du contrat.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "C'est l'obligation subjectivement essentielle, admise à côté de l'obligation objectivement essentielle (celle qu'on trouve dans tout contrat du même type). Il n'y a pas à choisir entre les deux : tout dépend de l'analyse du contrat.",
+    "hint": "Le cours distingue deux façons pour une obligation d'être au cœur du contrat.",
+    "concepts": [
+      "obligation-essentielle"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 3-4)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Le réputé non écrit joue de plein droit : il suffit de le constater, sans qu'un juge ait à prononcer la disparition de la clause.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Selon la thèse de Sophie Gaudemet, le réputé non écrit n'est pas une nullité partielle mais une inexistence partielle : la clause est censée n'avoir jamais existé. À la différence de la nullité, il n'a qu'à être constaté, et il est en principe imprescriptible.",
+    "hint": "Sophie Gaudemet le distingue de la nullité partielle.",
+    "concepts": [
+      "repute-non-ecrit"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 4)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Comme en droit de la consommation, le juge du droit commun des contrats peut relever d'office qu'une clause est réputée non écrite.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Le relevé d'office est propre aux clauses abusives du Code de la consommation. En droit commun des contrats, le juge doit attendre d'être saisi de la question par une partie.",
+    "hint": "Demande-toi qui doit soulever la question devant le juge.",
+    "concepts": [
+      "repute-non-ecrit",
+      "clause-abusive"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 4)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque texte de lutte contre les clauses déséquilibrantes à son régime.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Code de la consommation (L.212-1)"
+        },
+        {
+          "id": "l1",
+          "label": "Code de commerce (L.442-1)"
+        },
+        {
+          "id": "l2",
+          "label": "Article 1171 du Code civil"
+        },
+        {
+          "id": "l3",
+          "label": "Article 1170 du Code civil"
+        }
+      ],
+      "right": [
+        {
+          "id": "r2",
+          "label": "Réputé non écrit dans un contrat d'adhésion, sans liste de clauses présumées abusives"
+        },
+        {
+          "id": "r0",
+          "label": "Réputé non écrit, avec une liste noire et une liste grise"
+        },
+        {
+          "id": "r3",
+          "label": "Réputé non écrit dans tout contrat, pour la clause qui ruine la force obligatoire"
+        },
+        {
+          "id": "r1",
+          "label": "Responsabilité de l'auteur, nullité depuis 2019, contrôle du prix possible"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "Seul le Code de commerce sanctionne d'abord par la responsabilité (la nullité de la clause s'y ajoute depuis l'ordonnance de 2019, art. L.442-4) et permet de contrôler l'adéquation du prix. Les listes noire (R.212-1) et grise (R.212-2) n'existent qu'en droit de la consommation. L'article 1170 vaut pour tous les contrats ; l'article 1171, pour les seuls contrats d'adhésion.",
+    "hint": "Un seul de ces textes vient du droit de la concurrence : c'est lui qui sanctionne autrement.",
+    "concepts": [
+      "clause-abusive",
+      "obligation-essentielle",
+      "repute-non-ecrit",
+      "lesion"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 4-7)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Que doit établir celui qui demande, sur le fondement de l'article 1171, qu'une clause soit réputée non écrite ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Que le contrat est un contrat d'adhésion"
+        },
+        {
+          "id": "b",
+          "label": "Que la clause est non négociable et déterminée à l'avance par l'autre partie"
+        },
+        {
+          "id": "c",
+          "label": "Que la clause crée un déséquilibre significatif entre les droits et obligations des parties"
+        },
+        {
+          "id": "d",
+          "label": "Que la clause figure sur la liste noire de l'article R.212-1"
+        },
+        {
+          "id": "e",
+          "label": "Que le prix est inadéquat à la prestation fournie"
+        },
+        {
+          "id": "f",
+          "label": "Qu'il a la qualité de consommateur"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Trois conditions : un contrat d'adhésion, dont la preuve incombe à celui qui invoque le texte (à la différence du Code de la consommation) ; une clause non négociable, parmi celles qui qualifient le contrat d'adhésion ; un déséquilibre significatif. Le juge n'a pas de liste noire en droit commun, l'adéquation du prix est exclue par l'alinéa 2, et le texte ne demande pas d'être consommateur.",
+    "hint": "Le texte vise un type de contrat, un type de clause et un standard d'appréciation.",
+    "concepts": [
+      "clause-abusive",
+      "contrat-adhesion"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 6-7)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la règle qui articule droit commun et droit spécial depuis la réforme.",
+    "payload": {
+      "template": "Selon l'article 1105, alinéa 3, les règles générales s'appliquent sous réserve des lois particulières : la règle spéciale n'évince la règle générale qu'en cas d'{{a}}, c'est-à-dire si elle prévoit l'inverse ; sinon, les deux textes s'appliquent de façon {{b}}.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "antinomie",
+          "antinomies"
+        ],
+        "b": [
+          "cumulative"
+        ]
+      }
+    },
+    "explanation": "L'adage specialia generalibus derogant a d'abord été lu comme une éviction automatique de la règle générale. L'article 1105, al. 3 en réduit la portée : si les deux textes portent la même règle sur le même objet, la règle spéciale n'est qu'une reprise adaptée de la règle générale, et l'application est cumulative.",
+    "hint": "Le premier mot désigne l'opposition entre deux textes ; le second dit si les deux textes jouent ensemble ou l'un à la place de l'autre.",
+    "concepts": [
+      "specialia-generalibus"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 8)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un grossiste en fruits, qui exerce une activité de distribution, a signé sans pouvoir le discuter le contrat type d'un gros producteur. Une clause non négociable lui paraît très déséquilibrée. Selon la jurisprudence la plus récente, sur quel fondement doit-il agir ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "L'article 1171, puisque le contrat est un contrat d'adhésion"
+        },
+        {
+          "id": "b",
+          "label": "L'article L.442-1 du Code de commerce"
+        },
+        {
+          "id": "c",
+          "label": "Au choix, l'article 1171 ou l'article L.442-1, les textes se cumulant"
+        },
+        {
+          "id": "d",
+          "label": "L'article L.212-1 du Code de la consommation"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "b"
+      ]
+    },
+    "explanation": "Com., 13 mai 2026, dans la lignée de Com., 26 janvier 2022 et des travaux de la loi de ratification du 20 avril 2018 : l'article 1171 ne s'applique pas aux contrats conclus par une personne exerçant des activités de production, de distribution ou de services, qui relèvent du Code de commerce. L'article 1171 est subsidiaire et résiduel : le cumul est écarté. Le Code de la consommation ne vise pas les rapports entre professionnels.",
+    "hint": "Demande-toi quelle activité exerce le grossiste et quel code vise cette activité.",
+    "concepts": [
+      "clause-abusive",
+      "specialia-generalibus"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 8-9)"
+  },
+  {
+    "chapterSlug": "clauses-desequilibrantes",
+    "type": "CASE_STUDY",
+    "difficulty": 3,
+    "points": 3,
+    "prompt": "Cas pratique : le voilier loué sur un contrat non négociable.",
+    "payload": {
+      "scenario": "Hugo, simple particulier, loue pour la première fois son voilier cet été, avec un contrat qu'il a rédigé seul et qu'il refuse de modifier. Camille, particulière, le signe pour la semaine du 14 juillet.\n\nLe contrat contient trois stipulations :\n1. « Le loueur ne doit aucune indemnité si le bateau n'est pas mis à disposition à la date convenue, quelle qu'en soit la raison. »\n2. « Le loueur conserve l'intégralité du dépôt de garantie pour toute rayure, même minime, constatée par lui seul au retour. »\n3. Le prix de la semaine, que Camille juge deux fois supérieur à celui du marché.\n\nLe 14 juillet, Hugo, qui a préféré partir lui-même en mer, ne remet pas le bateau. Camille veut se débarrasser des stipulations 1 et 2 et obtenir une baisse du prix.",
+      "subQuestions": [
+        {
+          "id": "q1",
+          "type": "MCQ_SINGLE",
+          "prompt": "Camille peut-elle invoquer les clauses abusives du Code de la consommation ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Oui, puisqu'elle contracte pour ses besoins personnels"
+              },
+              {
+                "id": "b",
+                "label": "Non, le contrat est conclu entre deux particuliers, sans professionnel"
+              },
+              {
+                "id": "c",
+                "label": "Oui, puisque tout contrat d'adhésion y est soumis"
+              },
+              {
+                "id": "d",
+                "label": "Non, le Code de la consommation ne s'applique qu'aux contrats de vente de biens"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "type": "TRUE_FALSE",
+          "prompt": "Pour invoquer l'article 1171, Camille doit d'abord prouver que le contrat est un contrat d'adhésion.",
+          "payload": {}
+        },
+        {
+          "id": "q3",
+          "type": "MCQ_SINGLE",
+          "prompt": "Dans une lecture cumulative des articles 1170 et 1171, comment Camille choisit-elle son fondement contre la stipulation 1 ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Elle doit invoquer l'article 1171, seul applicable aux contrats d'adhésion"
+              },
+              {
+                "id": "b",
+                "label": "Elle doit invoquer l'article 1170, seul applicable entre particuliers"
+              },
+              {
+                "id": "c",
+                "label": "Selon la nature du déséquilibre : l'article 1170 vise la clause qui prive le contrat de sa raison d'être"
+              },
+              {
+                "id": "d",
+                "label": "Selon la sanction qu'elle recherche : l'article 1170 annule tout le contrat, l'article 1171 la seule clause"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "type": "MCQ_SINGLE",
+          "prompt": "Camille peut-elle obtenir une baisse du prix sur le fondement de l'article 1171 ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Oui, un prix double de celui du marché crée à lui seul un déséquilibre significatif entre les parties"
+              },
+              {
+                "id": "b",
+                "label": "Non, l'appréciation du déséquilibre ne porte pas sur l'adéquation du prix à la prestation"
+              },
+              {
+                "id": "c",
+                "label": "Oui, mais seulement si une telle clause de prix figure dans la liste grise"
+              },
+              {
+                "id": "d",
+                "label": "Non, car le prix a forcément été négocié entre les parties"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "type": "MCQ_SINGLE",
+          "prompt": "Si le juge retient que la stipulation 2 crée un déséquilibre significatif, quelle sanction s'applique ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "La nullité de tout le contrat de location"
+              },
+              {
+                "id": "b",
+                "label": "Des dommages-intérêts, la clause restant en vigueur"
+              },
+              {
+                "id": "c",
+                "label": "La clause est réputée non écrite, le contrat est maintenu"
+              },
+              {
+                "id": "d",
+                "label": "La nullité de la clause et des dommages-intérêts, comme en droit commercial"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "type": "TRUE_FALSE",
+          "prompt": "Depuis les arrêts de la Chambre commerciale du 26 janvier 2022 et du 13 mai 2026, l'article 1171 ne peut plus être invoqué par Camille, puisqu'il est devenu subsidiaire.",
+          "payload": {}
+        }
+      ]
+    },
+    "solution": {
+      "subSolutions": [
+        {
+          "id": "q1",
+          "solution": {
+            "correct": [
+              "b"
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "solution": {
+            "value": true
+          }
+        },
+        {
+          "id": "q3",
+          "solution": {
+            "correct": [
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "solution": {
+            "correct": [
+              "b"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "solution": {
+            "correct": [
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q6",
+          "solution": {
+            "value": false
+          }
+        }
+      ]
+    },
+    "explanation": "Droit spécial : le Code de la consommation suppose un professionnel face à un consommateur ou un non-professionnel (L.212-1 et L.212-2), et le Code de commerce vise les professionnels ; aucun ne joue entre deux particuliers. L'article 1171 est subsidiaire, pas supprimé : il vise justement les contrats d'adhésion entre particuliers. Camille doit prouver le contrat d'adhésion (clauses non négociables déterminées à l'avance par Hugo). Stipulation 1 : elle vide de sa substance l'obligation essentielle du loueur, mettre le bateau à disposition ; dans une lecture cumulative, l'article 1170 vise ce déséquilibre flagrant, l'article 1171 les déséquilibres moins graves. Stipulation 2 : déséquilibre significatif, réputé non écrit, contrat maintenu. Prix : l'alinéa 2 de l'article 1171 l'exclut, pour ne pas contourner l'exclusion de la lésion (art. 1168).",
+    "hint": "Commence par chercher un texte spécial applicable, puis vérifie, clause par clause, ce que les articles 1170 et 1171 permettent d'écarter.",
+    "concepts": [
+      "clause-abusive",
+      "obligation-essentielle",
+      "contrat-adhesion",
+      "repute-non-ecrit",
+      "specialia-generalibus",
+      "lesion"
+    ],
+    "source": "CM 2, Partie I, équilibre des clauses accessoires (p. 3-9) ; CM, Partie I, Titre 2, chap. 3, section 2 (p. 16)"
+  }
+]

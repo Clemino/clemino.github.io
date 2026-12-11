@@ -259,7 +259,7 @@ export const MODULES: ModuleDef[] = [
     title: "La capacité et le contenu du contrat",
     subtitle: "Capacité, licéité, certitude, équilibre",
     description:
-      "Qui peut contracter, puis ce que le contrat peut contenir : un contenu licite et certain, sans lésion en principe, mais avec une contrepartie réelle. Séance de TD n° 6.",
+      "Qui peut contracter, puis ce que le contrat peut contenir : un contenu licite et certain, sans lésion en principe, avec une contrepartie réelle et sans clause déséquilibrante. Séance de TD n° 6.",
     icon: "Scale",
     chapters: [
       {
@@ -287,10 +287,86 @@ export const MODULES: ModuleDef[] = [
         sections: ["04-equilibre-contrat"],
       },
       {
-        slug: "td-seance-6",
+        slug: "clauses-desequilibrantes",
         order: 5,
+        title: "Les clauses déséquilibrantes",
+        sections: ["05-obligation-essentielle", "06-clauses-abusives"],
+      },
+      {
+        slug: "td-seance-6",
+        order: 6,
         title: "Séance 6 : la contrepartie et la cause",
-        sections: ["05-td-seance-6"],
+        sections: ["07-td-seance-6"],
+      },
+    ],
+  },
+  {
+    slug: "m8-force-obligatoire",
+    order: 8,
+    title: "La force obligatoire du contrat",
+    subtitle: "Les effets du contrat entre les parties (1)",
+    description:
+      "Le contrat tient lieu de loi aux parties : il s'exécute, ne se modifie ni ne se révoque seul. Puis le rôle du juge : qualifier, interpréter sans dénaturer, et réviser dans les cas permis, jusqu'à l'imprévision de l'article 1195.",
+    icon: "Gavel",
+    chapters: [
+      {
+        slug: "force-obligatoire-parties",
+        order: 1,
+        title: "La force obligatoire et les parties",
+        sections: ["01-force-obligatoire-parties"],
+      },
+      {
+        slug: "interpretation-contrat",
+        order: 2,
+        title: "L'interprétation du contrat par le juge",
+        sections: ["02-qualification-denaturation", "03-methodes-interpretation"],
+      },
+      {
+        slug: "revision-contrat",
+        order: 3,
+        title: "La révision du contrat par le juge",
+        sections: ["04-revision-exceptions"],
+      },
+      {
+        slug: "revision-imprevision",
+        order: 4,
+        title: "La révision pour imprévision",
+        sections: ["05-canal-de-craponne", "06-article-1195"],
+      },
+    ],
+  },
+  {
+    slug: "m9-inexecution",
+    order: 9,
+    title: "Les sanctions de l'inexécution",
+    subtitle: "Les effets du contrat entre les parties (2)",
+    description:
+      "Ce que peut faire le créancier quand le contrat n'est pas exécuté : la liste de l'article 1217, l'exécution forcée et la faculté de remplacement, l'exception d'inexécution et la clause pénale, puis la résolution, judiciaire ou unilatérale.",
+    icon: "OctagonX",
+    chapters: [
+      {
+        slug: "panorama-sanctions",
+        order: 1,
+        title: "Le choix des sanctions",
+        sections: ["01-panorama-sanctions"],
+      },
+      {
+        slug: "execution-forcee",
+        order: 2,
+        title: "L'exécution forcée",
+        sections: ["02-execution-forcee", "03-faculte-remplacement"],
+      },
+      {
+        slug: "incitations-execution",
+        order: 3,
+        title: "Exception d'inexécution et clause pénale",
+        sections: ["04-exception-inexecution", "05-clause-penale"],
+      },
+      {
+        slug: "resolution",
+        order: 4,
+        title: "La résolution du contrat",
+        sections: ["06-resolution-judiciaire", "07-resolutions-unilaterales"],
       },
     ],
   },

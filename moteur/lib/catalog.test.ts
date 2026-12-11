@@ -68,7 +68,7 @@ describe("catalog", () => {
 
   it("exposes an index without any exercise content", () => {
     const index = JSON.stringify(getCourseIndex())
-    expect(index).not.toContain("solution")
-    expect(index).not.toContain("explanation")
+    expect(index).not.toContain(`"solution"`)
+    expect(index).not.toContain(`"explanation"`)
   })
 })

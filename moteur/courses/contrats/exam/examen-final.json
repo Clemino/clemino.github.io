@@ -1,15 +1,171 @@
 {
  "slug": "examen-final",
  "title": "Examen final",
- "description": "Tout le cours, 120 minutes, noté sur 20. QCM sur 12 points et deux cas guidés sur 8 points. Le commentaire d'arrêt se travaille dans les modules.",
+ "description": "Tout le cours, des sources de l'obligation aux sanctions de l'inexécution, 120 minutes, noté sur 20 : 22 questions à 0,5 point, sur 11 points, et trois cas guidés à 3 points, sur 9 points. Le commentaire d'arrêt se travaille dans les modules.",
  "durationMinutes": 120,
  "totalPoints": 20,
  "exercises": [
   {
+   "chapterSlug": "obligation-sources",
+   "type": "MCQ_SINGLE",
+   "difficulty": 2,
+   "points": 0.5,
+   "prompt": "Deux procès : Inès doit prouver le bail qu'elle a signé avec son propriétaire ; Hugo doit prouver l'accident de vélo que lui a causé un passant. Qui doit en principe produire un écrit ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Inès seulement"
+     },
+     {
+      "id": "b",
+      "label": "Hugo seulement"
+     },
+     {
+      "id": "c",
+      "label": "Tous les deux"
+     },
+     {
+      "id": "d",
+      "label": "Aucun des deux : la preuve est libre"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "Le bail est un acte juridique, manifestation de volonté destinée à produire des effets de droit : il se prouve en principe par écrit. L'accident est un fait juridique, dont les effets de droit n'ont pas été voulus : il se prouve librement. Répondre « tous les deux », c'est oublier que la preuve dépend de la nature de la source.",
+   "hint": "Demande-toi, pour chaque procès, si les effets de droit ont été voulus.",
+   "concepts": [
+    "acte-juridique",
+    "fait-juridique"
+   ],
+   "source": "CM, Section 1, §1 et §2 (p. 1) ; TD n° 1, doc. 1"
+  },
+  {
+   "chapterSlug": "dissertation-cas-pratique",
+   "type": "MCQ_SINGLE",
+   "difficulty": 1,
+   "points": 0.5,
+   "prompt": "Selon le fascicule, dans quel ordre traiter les fondements envisageables d'un cas pratique ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "En commençant par les moins pertinents, pour les écarter vite"
+     },
+     {
+      "id": "b",
+      "label": "En commençant par le plus solide, pour sécuriser l'essentiel des points"
+     },
+     {
+      "id": "c",
+      "label": "Dans l'ordre des articles du Code civil, du plus ancien au plus récent"
+     },
+     {
+      "id": "d",
+      "label": "Dans l'ordre où les parties les invoquent dans l'énoncé"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "Le fascicule demande de traiter les fondements successivement, en commençant par ceux qui semblent les moins pertinents : certains sont ainsi rapidement éliminés. Pour chacun, on vérifie les conditions une à une, on tire les effets, puis on compare les fondements retenus. Commencer par le plus solide inverse l'ordre conseillé.",
+   "hint": "Pense à l'économie de ta copie : par où vaut-il mieux commencer pour ne pas t'encombrer ?",
+   "concepts": [
+    "methode-cas-pratique"
+   ],
+   "source": "Fascicule de méthodologie, « La méthode du cas pratique » (p. 32)"
+  },
+  {
+   "chapterSlug": "definition-classifications",
+   "type": "MCQ_SINGLE",
+   "difficulty": 2,
+   "points": 0.5,
+   "prompt": "Julie prête gratuitement sa voiture à un ami pour le week-end. Comment qualifier ce prêt à usage ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Unilatéral, gratuit et réel"
+     },
+     {
+      "id": "b",
+      "label": "Synallagmatique, gratuit et consensuel"
+     },
+     {
+      "id": "c",
+      "label": "Unilatéral, onéreux et réel"
+     },
+     {
+      "id": "d",
+      "label": "Synallagmatique, onéreux et solennel"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "Le prêt à usage est l'exemple type du contrat unilatéral (art. 1106) : il naît d'un accord de volontés, mais une seule partie s'oblige. Sans contrepartie, il est à titre gratuit (art. 1107). Il ne se forme que par la remise de la chose : c'est un contrat réel (art. 1109). Le piège « synallagmatique » confond l'accord des deux volontés avec la réciprocité des obligations.",
+   "hint": "Trois questions : les obligations sont-elles réciproques, y a-t-il une contrepartie, que faut-il pour que le contrat se forme ?",
+   "concepts": [
+    "contrat-synallagmatique",
+    "contrat-onereux",
+    "contrat-consensuel"
+   ],
+   "source": "CM, Section 2, §2 (p. 2-3) ; TD n° 2, doc. 1"
+  },
+  {
+   "chapterSlug": "acceptation",
+   "type": "MCQ_SINGLE",
+   "difficulty": 2,
+   "points": 0.5,
+   "prompt": "Lundi, Léa envoie par lettre son acceptation d'une offre de vente. Mardi, avant que la lettre parvienne au vendeur, elle lui adresse un courriel, reçu aussitôt, par lequel elle retire son acceptation. Que vaut ce retrait ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Il est efficace : l'acceptation n'était pas encore parvenue au vendeur"
+     },
+     {
+      "id": "b",
+      "label": "Il est sans effet : le contrat s'est formé dès l'envoi de la lettre"
+     },
+     {
+      "id": "c",
+      "label": "Il empêche le contrat, mais engage la responsabilité extracontractuelle de Léa"
+     },
+     {
+      "id": "d",
+      "label": "Il n'est efficace que si l'offre ne fixait aucun délai d'acceptation"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "Le contrat est conclu dès que l'acceptation parvient à l'offrant (art. 1121, théorie de la réception) ; tant qu'elle n'est pas parvenue, elle peut être rétractée (art. 1118, al. 2). Le courriel arrive avant la lettre : aucun contrat ne s'est formé. La théorie de l'émission a été écartée par la réforme, et la responsabilité de l'article 1116 sanctionne la rétractation prématurée de l'offre, non celle de l'acceptation.",
+   "hint": "Cherche le moment où le contrat se forme entre absents.",
+   "concepts": [
+    "acceptation",
+    "theorie-reception"
+   ],
+   "source": "CM, Partie I, Titre 1, chap. 1, section 2 (p. 5-6)"
+  },
+  {
    "chapterSlug": "vices-consentement",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Selon l'article 1130, quand un vice du consentement est-il pris en compte ?",
    "payload": {
     "options": [
@@ -47,7 +203,7 @@
    "chapterSlug": "erreur-nullite",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Un tableau était vendu « attribué à » un maître ; il s'avère authentique. Le vendeur peut-il invoquer l'erreur ?",
    "payload": {
     "options": [
@@ -85,7 +241,7 @@
    "chapterSlug": "erreurs-indifferentes",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Un acheteur paie un bien trop cher, sans se tromper sur ses qualités. Que peut-il invoquer ?",
    "payload": {
     "options": [
@@ -123,7 +279,7 @@
    "chapterSlug": "dol",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "De qui doit venir le dol pour annuler le contrat ?",
    "payload": {
     "options": [
@@ -161,7 +317,7 @@
    "chapterSlug": "violence-classique",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Qu'est-ce qui distingue la violence du dol quant à leur auteur ?",
    "payload": {
     "options": [
@@ -199,7 +355,7 @@
    "chapterSlug": "abus-dependance",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Quel arrêt décide que la contrainte économique se rattache à la violence et non à la lésion ?",
    "payload": {
     "options": [
@@ -237,7 +393,7 @@
    "chapterSlug": "information-precontractuelle",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "De quelle nature est le devoir d'information de l'article 1112-1 ?",
    "payload": {
     "options": [
@@ -275,7 +431,7 @@
    "chapterSlug": "reflexion-retractation",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Selon le cours, quel délai de rétractation s'applique à un contrat conclu par voie électronique à distance ?",
    "payload": {
     "options": [
@@ -313,7 +469,7 @@
    "chapterSlug": "capacite",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Qui doit être représenté pour contracter ?",
    "payload": {
     "options": [
@@ -351,7 +507,7 @@
    "chapterSlug": "contenu-licite",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Selon l'article 1162, un but contraire à l'ordre public annule le contrat…",
    "payload": {
     "options": [
@@ -389,7 +545,7 @@
    "chapterSlug": "equilibre-contrat",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Un contrat de fourniture conclu en 2018 devient ruineux après une hausse imprévisible des matières premières. Quel texte invoquer ?",
    "payload": {
     "options": [
@@ -427,7 +583,7 @@
    "chapterSlug": "td-seance-6",
    "type": "MCQ_SINGLE",
    "difficulty": 1,
-   "points": 1,
+   "points": 0.5,
    "prompt": "Quelle conception de la cause l'arrêt Com., 9 juin 2009 retient-il ?",
    "payload": {
     "options": [
@@ -462,10 +618,223 @@
    "source": "TD n° 6, doc. 9"
   },
   {
+   "chapterSlug": "clauses-desequilibrantes",
+   "type": "MCQ_SINGLE",
+   "difficulty": 3,
+   "points": 0.5,
+   "prompt": "Deux particuliers négocient pendant des semaines, clause par clause, la location d'un garage où l'un entreposera sa voiture de collection. Le contrat stipule que le bailleur « ne doit rien, même s'il ne met jamais le garage à disposition ». Sur quel fondement le locataire peut-il faire écarter cette clause ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "L'article 1170"
+     },
+     {
+      "id": "b",
+      "label": "L'article 1171"
+     },
+     {
+      "id": "c",
+      "label": "Le Code de la consommation"
+     },
+     {
+      "id": "d",
+      "label": "L'article 1168"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "La clause prive de sa substance l'obligation essentielle du bailleur, mettre le garage à disposition : elle est réputée non écrite par l'article 1170, qui joue dans tous les contrats. L'article 1171 suppose un contrat d'adhésion, or celui-ci a été négocié ; le Code de la consommation suppose un professionnel face à un consommateur ou un non-professionnel ; l'article 1168 porte sur le défaut d'équivalence des prestations, pas sur une clause.",
+   "hint": "Le contrat a été négocié entre particuliers : vérifie le domaine de chaque texte.",
+   "concepts": [
+    "obligation-essentielle",
+    "repute-non-ecrit",
+    "contrat-adhesion"
+   ],
+   "source": "CM 2, Partie I, III, A, 2 (p. 3-4) et articulation des articles 1170 et 1171 (p. 7-8)"
+  },
+  {
+   "chapterSlug": "force-obligatoire-parties",
+   "type": "MCQ_SINGLE",
+   "difficulty": 2,
+   "points": 0.5,
+   "prompt": "Une salle de sport signe un contrat d'entretien de ses machines pour trois ans. Au bout d'un an, elle veut y mettre fin seule, en offrant un préavis de trois mois. Le peut-elle ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Oui : l'article 1211 le permet, pourvu qu'un délai raisonnable soit respecté"
+     },
+     {
+      "id": "b",
+      "label": "Non, sauf accord du prestataire ou cause que la loi autorise"
+     },
+     {
+      "id": "c",
+      "label": "Oui : la liberté individuelle permet toujours de sortir d'un contrat"
+     },
+     {
+      "id": "d",
+      "label": "Oui, mais seulement après avoir obtenu l'autorisation du juge"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "b"
+    ]
+   },
+   "explanation": "Le contrat est à durée déterminée : l'article 1211, qui permet d'y mettre fin à tout moment avec un préavis, ne vise que les contrats à durée indéterminée. Reste le principe de l'article 1193 : pas de révocation sans consentement mutuel (mutuus dissensus) ou cause que la loi autorise. La liberté individuelle (art. 4 DDHC) fonde la résiliation des seuls contrats sans terme.",
+   "hint": "Regarde la durée du contrat avant de chercher un texte.",
+   "concepts": [
+    "intangibilite",
+    "resiliation-unilaterale",
+    "force-obligatoire"
+   ],
+   "source": "CM du 25/11, Partie 2, titre 1, chap. 1, section 1 (p. 1)"
+  },
+  {
+   "chapterSlug": "interpretation-contrat",
+   "type": "TRUE_FALSE",
+   "difficulty": 2,
+   "points": 0.5,
+   "prompt": "Un contrat de transport de personnes ne dit rien de la sécurité du voyageur : blessé pendant le trajet, celui-ci ne peut donc reprocher au transporteur aucun manquement contractuel.",
+   "payload": {},
+   "solution": {
+    "value": false
+   },
+   "explanation": "Faux. Selon l'article 1194 (ancien art. 1135), le contrat oblige aussi à toutes les suites que lui donnent l'équité, l'usage ou la loi. Sur ce fondement, la jurisprudence juge depuis 1911 que le transporteur doit mener le voyageur en sécurité, même sans clause expresse, et qu'il répond des blessures subies pendant le transport.",
+   "hint": "Le contrat n'oblige pas seulement à ce qui y est écrit.",
+   "concepts": [
+    "theorie-des-suites"
+   ],
+   "source": "CM du 25/11, Partie 2, titre 1, chap. 1, section 2, I, B (p. 3-4)"
+  },
+  {
+   "chapterSlug": "revision-imprevision",
+   "type": "MCQ_SINGLE",
+   "difficulty": 3,
+   "points": 0.5,
+   "prompt": "En 2015, une imprimerie s'engage pour dix ans à livrer des catalogues à prix fixe. En 2022, le prix du papier triple. Elle demande au juge de réviser le contrat. Que doit-il répondre ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Il peut réviser le contrat, sur le fondement de l'article 1195"
+     },
+     {
+      "id": "b",
+      "label": "Il refuse : le contrat, antérieur au 1er octobre 2016, relève de Canal de Craponne"
+     },
+     {
+      "id": "c",
+      "label": "Il peut réviser le contrat, en lisant l'ancien droit à la lumière de l'article 1195"
+     },
+     {
+      "id": "d",
+      "label": "Il refuse : un juge ne peut jamais réviser un contrat, quelle que soit sa date"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "b"
+    ]
+   },
+   "explanation": "L'article 1195 ne s'applique qu'aux contrats conclus depuis le 1er octobre 2016 (art. 9 de l'ordonnance). Le contrat de 2015 reste soumis à l'arrêt Canal de Craponne (Civ., 6 mars 1876) : pas de révision judiciaire pour imprévision. Toute application rétroactive de l'imprévision, même sous couvert d'interprétation du droit ancien à la lumière du nouveau, est refusée (TJ Paris, 21 mars 2024). Le juge peut en revanche réviser dans d'autres cas, comme la clause pénale ou le délai de grâce.",
+   "hint": "Regarde d'abord la date de conclusion du contrat.",
+   "concepts": [
+    "canal-de-craponne",
+    "imprevision",
+    "application-temps"
+   ],
+   "source": "CM du 25/11, Partie 2, titre 1, chap. 1, section 2, II, 4 (p. 4-7) ; TD n° 2, doc. 5 et 6"
+  },
+  {
+   "chapterSlug": "execution-forcee",
+   "type": "MCQ_SINGLE",
+   "difficulty": 2,
+   "points": 0.5,
+   "prompt": "Un client n'a pas payé la machine qu'il a achetée. Poursuivi en exécution forcée, il invoque ses difficultés de trésorerie : le paiement lui serait impossible au sens de l'article 1221. Que vaut cet argument ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Il échoue : le paiement d'une somme d'argent n'est jamais impossible"
+     },
+     {
+      "id": "b",
+      "label": "Il réussit : l'impossibilité fait obstacle à l'exécution forcée en nature"
+     },
+     {
+      "id": "c",
+      "label": "Il réussit s'il est de bonne foi, puisque l'article 1221 protège ce débiteur"
+     },
+     {
+      "id": "d",
+      "label": "Il échoue, mais le juge doit alors lui accorder un délai de grâce"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "L'article 1221 écarte l'exécution forcée en cas d'impossibilité, mais celle-ci ne touche que les obligations de faire ou de ne pas faire : le paiement d'une somme d'argent n'est jamais considéré comme impossible. La bonne foi du débiteur ne compte que pour l'autre limite, la disproportion manifeste entre le coût de l'exécution et l'intérêt du créancier. Le délai de grâce (art. 1343-5) est une faculté du juge, pas une obligation.",
+   "hint": "Demande-toi quelles obligations l'impossibilité peut toucher.",
+   "concepts": [
+    "execution-forcee"
+   ],
+   "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1 (p. 8-9)"
+  },
+  {
+   "chapterSlug": "incitations-execution",
+   "type": "MCQ_SINGLE",
+   "difficulty": 3,
+   "points": 0.5,
+   "prompt": "Un grossiste doit livrer un traiteur le 1er du mois prochain, contre paiement à trente jours. Le traiteur vient d'annoncer à tous ses fournisseurs qu'il ne paiera plus aucune facture. Que peut faire le grossiste dès maintenant ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Suspendre sa livraison, en le notifiant au traiteur dans les meilleurs délais"
+     },
+     {
+      "id": "b",
+      "label": "Rien : il doit livrer, puisque l'inexécution du traiteur n'est pas encore constatée"
+     },
+     {
+      "id": "c",
+      "label": "Suspendre sa livraison, mais seulement après une mise en demeure restée sans effet"
+     },
+     {
+      "id": "d",
+      "label": "Résoudre le contrat sur-le-champ, sans formalité, puisque l'inexécution est certaine"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "a"
+    ]
+   },
+   "explanation": "C'est l'exception d'inexécution par anticipation de l'article 1220 : une partie peut suspendre son exécution dès lors qu'il est manifeste que l'autre ne s'exécutera pas à l'échéance et que les conséquences en sont suffisamment graves pour elle. La suspension doit être notifiée dans les meilleurs délais ; aucune mise en demeure n'est exigée. L'article 1219, lui, suppose une inexécution déjà survenue, et la résolution suppose une inexécution déjà survenue, en principe précédée d'une mise en demeure ou d'une notification.",
+   "hint": "L'inexécution n'est pas encore survenue, mais elle est annoncée.",
+   "concepts": [
+    "exception-inexecution"
+   ],
+   "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1 (p. 9-10)"
+  },
+  {
    "chapterSlug": "dol",
    "type": "CASE_STUDY",
    "difficulty": 3,
-   "points": 4,
+   "points": 3,
    "prompt": "Cas guidé : une cession de parts.",
    "payload": {
     "scenario": "Antoine cède à Inès toutes les parts de sa société. Il sait qu'un redressement fiscal menace gravement la société, mais n'en dit rien. Inès, ancienne dirigeante d'entreprise, n'a fait aucune vérification. Elle demande l'annulation de la cession ; Antoine lui oppose qu'elle aurait dû se renseigner.",
@@ -588,7 +957,7 @@
    "chapterSlug": "contenu-certain",
    "type": "CASE_STUDY",
    "difficulty": 3,
-   "points": 4,
+   "points": 3,
    "prompt": "Cas guidé : un prix fixé par une seule partie.",
    "payload": {
     "scenario": "En 2025, une association signe un contrat de maintenance de son matériel de sonorisation. Le contrat prévoit que le prestataire fixera seul, chaque trimestre, le prix de ses interventions. En 2026, il double ce prix sans explication.",
@@ -688,6 +1057,151 @@
     "imprevision"
    ],
    "source": "CM, Partie I, Titre 2, chap. 3, section 1, §2 (p. 16)"
+  },
+  {
+   "chapterSlug": "resolution",
+   "type": "CASE_STUDY",
+   "difficulty": 3,
+   "points": 3,
+   "prompt": "Cas guidé : la chambre froide du restaurant.",
+   "payload": {
+    "scenario": "En mars 2025, Nadia, qui tient un restaurant, conclut avec Paul, frigoriste installé à son compte, un contrat de maintenance de sa chambre froide pour trois ans, à 300 euros par mois. Deux clauses retiennent l'attention :\n1. « Si le prestataire n'intervient pas dans les 24 heures d'un appel, il versera une pénalité forfaitaire de 20 000 euros. »\n2. « Le contrat sera résolu de plein droit si le prestataire n'intervient pas dans les 24 heures d'un appel et qu'une mise en demeure reste sans effet pendant huit jours. »\n\nEn juillet 2026, la chambre froide tombe en panne. Malgré plusieurs appels, Paul ne se déplace pas : Nadia perd 800 euros de marchandises. Elle lui réclame les 20 000 euros et veut mettre fin au contrat.",
+    "subQuestions": [
+     {
+      "id": "q1",
+      "type": "MCQ_SINGLE",
+      "prompt": "Nadia veut à la fois toucher la pénalité et obtenir en justice que Paul vienne réparer. Le peut-elle ?",
+      "payload": {
+       "options": [
+        {
+         "id": "a",
+         "label": "Oui, toujours : la pénalité punit, l'exécution répare"
+        },
+        {
+         "id": "b",
+         "label": "Non, sauf si le contrat a prévu ce cumul"
+        },
+        {
+         "id": "c",
+         "label": "Non, jamais : la clause pénale ferme la voie de l'exécution forcée"
+        },
+        {
+         "id": "d",
+         "label": "Oui, mais seulement si le juge réduit d'abord la pénalité"
+        }
+       ]
+      }
+     },
+     {
+      "id": "q2",
+      "type": "TRUE_FALSE",
+      "prompt": "Le juge pourrait réduire la pénalité même si elle ne dépassait que de peu la perte de Nadia.",
+      "payload": {}
+     },
+     {
+      "id": "q3",
+      "type": "TRUE_FALSE",
+      "prompt": "Sans la clause 2, si Nadia résolvait le contrat par notification et que Paul contestait, ce serait à Paul de prouver que son manquement n'était pas grave.",
+      "payload": {}
+     },
+     {
+      "id": "q4",
+      "type": "MCQ_SINGLE",
+      "prompt": "Nadia envoie sa mise en demeure le 1er août, en sachant Paul en vacances pour trois semaines, puis fait jouer la clause 2. Que risque-t-elle ?",
+      "payload": {
+       "options": [
+        {
+         "id": "a",
+         "label": "Rien : la clause résolutoire n'exige aucune gravité"
+        },
+        {
+         "id": "b",
+         "label": "Que la clause soit écartée, mise en œuvre de mauvaise foi"
+        },
+        {
+         "id": "c",
+         "label": "Que la clause soit réputée non écrite comme clause abusive"
+        },
+        {
+         "id": "d",
+         "label": "De devoir obtenir l'autorisation du juge pour résoudre"
+        }
+       ]
+      }
+     },
+     {
+      "id": "q5",
+      "type": "MCQ_SINGLE",
+      "prompt": "La résolution acquise, que deviennent les mensualités payées pour les mois où la maintenance a été assurée ?",
+      "payload": {
+       "options": [
+        {
+         "id": "a",
+         "label": "Paul doit toutes les restituer, puisque la résolution est rétroactive"
+        },
+        {
+         "id": "b",
+         "label": "Elles restent acquises à Paul : la résolution est ici une résiliation"
+        },
+        {
+         "id": "c",
+         "label": "Nadia doit encore payer les mensualités restant jusqu'au terme des trois ans"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   "solution": {
+    "subSolutions": [
+     {
+      "id": "q1",
+      "solution": {
+       "correct": [
+        "b"
+       ]
+      }
+     },
+     {
+      "id": "q2",
+      "solution": {
+       "value": false
+      }
+     },
+     {
+      "id": "q3",
+      "solution": {
+       "value": false
+      }
+     },
+     {
+      "id": "q4",
+      "solution": {
+       "correct": [
+        "b"
+       ]
+      }
+     },
+     {
+      "id": "q5",
+      "solution": {
+       "correct": [
+        "b"
+       ]
+      }
+     }
+    ]
+   },
+   "explanation": "Pénalité : en principe, on ne cumule pas l'exécution et la clause pénale, puisque le forfait remplace l'exécution ; les parties peuvent toutefois prévoir ce cumul. Le juge peut réviser la pénalité, même d'office (lois de 1975 et de 1985), mais seulement si elle est manifestement excessive ou dérisoire au regard des conséquences de l'inexécution pour le créancier (art. 1231-5) : 20 000 euros pour 800 euros de perte le sont, un léger écart ne le serait pas. Résolution : la clause résolutoire joue sans condition de gravité, après une mise en demeure infructueuse qui la mentionne (art. 1225) ; mais elle doit être mise en œuvre de bonne foi, ce que n'est pas une mise en demeure envoyée pendant les vacances du débiteur. Sans clause, la résolution par notification se fait aux risques et périls du créancier : si le débiteur conteste, c'est au créancier de prouver la gravité de l'inexécution (art. 1226, al. 4). Effets : la maintenance a trouvé son utilité au fur et à mesure ; il n'y a pas de restitution pour la période antérieure à la dernière prestation restée sans contrepartie, et la résolution est qualifiée de résiliation (art. 1229, al. 3).",
+   "hint": "Pour chaque clause, cherche l'article qui la régit et ce qu'il laisse au juge.",
+   "concepts": [
+    "clause-penale",
+    "clause-resolutoire",
+    "resolution-notification",
+    "resolution",
+    "bonne-foi"
+   ],
+   "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II, B (p. 10) ; section 2, introduction et II (p. 10-13)"
   }
  ]
 }

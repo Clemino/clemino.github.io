@@ -1,0 +1,1146 @@
+[
+  {
+    "chapterSlug": "panorama-sanctions",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Quel article du Code civil dresse la liste des sanctions ouvertes au créancier en cas d'inexécution du contrat ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Article 1217"
+        },
+        {
+          "id": "b",
+          "label": "Article 1221"
+        },
+        {
+          "id": "c",
+          "label": "Article 1224"
+        },
+        {
+          "id": "d",
+          "label": "Article 1231-5"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'article 1217 est le texte général : il énumère les cinq sanctions entre lesquelles le créancier choisit. Les autres articles règlent chacun une sanction : l'article 1221 l'exécution forcée en nature, l'article 1224 la résolution, l'article 1231-5 la clause pénale.",
+    "hint": "C'est le texte général du chapitre, placé avant les articles consacrés à chaque sanction.",
+    "concepts": [
+      "sanctions-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction (p. 7-8)"
+  },
+  {
+    "chapterSlug": "panorama-sanctions",
+    "type": "MCQ_MULTI",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Parmi ces mesures, lesquelles figurent dans la liste de l'article 1217 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Refuser d'exécuter ou suspendre sa propre obligation"
+        },
+        {
+          "id": "b",
+          "label": "Obtenir une réduction du prix"
+        },
+        {
+          "id": "c",
+          "label": "Provoquer la résolution du contrat"
+        },
+        {
+          "id": "d",
+          "label": "Demander au juge de réviser le contrat pour changement de circonstances"
+        },
+        {
+          "id": "e",
+          "label": "Faire prononcer la nullité du contrat"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "L'article 1217 permet de refuser d'exécuter ou de suspendre sa propre obligation, de poursuivre l'exécution forcée en nature, d'obtenir une réduction du prix, de provoquer la résolution et de demander réparation. La révision pour changement de circonstances relève de l'imprévision (art. 1195), qui ne suppose aucune inexécution. La nullité sanctionne un défaut dans la formation du contrat, pas son inexécution.",
+    "hint": "Les cinq sanctions répondent toutes à un engagement mal exécuté ou pas exécuté : aucune ne touche à la formation du contrat.",
+    "concepts": [
+      "sanctions-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction (p. 7-8)"
+  },
+  {
+    "chapterSlug": "panorama-sanctions",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Une exécution tardive suffit à ouvrir au créancier les sanctions de l'article 1217.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "L'article 1217 vise l'engagement qui n'a pas été exécuté, mais aussi celui qui l'a été imparfaitement : l'exécution partielle, l'exécution défectueuse et l'exécution tardive. Un simple retard entre donc dans le champ des sanctions ; il n'est pas réservé à l'inexécution totale.",
+    "hint": "Le texte vise deux situations, et la seconde en recouvre trois.",
+    "concepts": [
+      "sanctions-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction (p. 7-8)"
+  },
+  {
+    "chapterSlug": "panorama-sanctions",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Le créancier doit d'abord demander l'exécution forcée en nature ; il ne peut provoquer la résolution que si cette exécution échoue.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Il n'y a pas de hiérarchie entre les sanctions de l'article 1217 : le créancier choisit librement celle qui lui convient. Son choix n'est limité que par l'incompatibilité de certaines sanctions, par le contrat et par les règles du procès. Le piège vient de l'attachement du droit français à l'exécution forcée, qui ne crée pas pour autant un ordre obligatoire.",
+    "hint": "Pense à la liberté de choix que l'article 1217 laisse au créancier.",
+    "concepts": [
+      "sanctions-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction (p. 7-8)"
+  },
+  {
+    "chapterSlug": "panorama-sanctions",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque limite au choix des sanctions à son contenu.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Limite légale"
+        },
+        {
+          "id": "l1",
+          "label": "Limite conventionnelle"
+        },
+        {
+          "id": "l2",
+          "label": "Limite procédurale"
+        }
+      ],
+      "right": [
+        {
+          "id": "r2",
+          "label": "Les sanctions sont demandées dès le début du procès"
+        },
+        {
+          "id": "r0",
+          "label": "Les sanctions incompatibles ne se cumulent pas"
+        },
+        {
+          "id": "r1",
+          "label": "Le contrat peut écarter une sanction, voire deux"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "La limite légale vient de l'article 1217, alinéa 2 : on ne peut pas poursuivre en même temps l'exécution forcée et la résolution, mais les dommages et intérêts s'ajoutent toujours. La limite conventionnelle vient du contrat, qui peut exclure une ou deux sanctions, jamais toutes. La limite procédurale tient au principe de concentration des moyens : la demande faite au juge ne pourra plus être modifiée.",
+    "hint": "Une seule de ces limites découle de l'article 1217 lui-même.",
+    "concepts": [
+      "sanctions-inexecution",
+      "force-obligatoire"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction (p. 7-8)"
+  },
+  {
+    "chapterSlug": "panorama-sanctions",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un contrat stipule qu'en cas d'inexécution, le créancier ne pourra exercer aucune sanction : ni exception d'inexécution, ni exécution forcée, ni réduction du prix, ni résolution, ni dommages et intérêts. Que vaut cette stipulation selon le cours ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Elle est valable : la liberté contractuelle permet aux parties d'aménager comme elles l'entendent les sanctions de l'inexécution"
+        },
+        {
+          "id": "b",
+          "label": "Elle ne peut pas écarter toutes les sanctions : le contrat perdrait sa force obligatoire"
+        },
+        {
+          "id": "c",
+          "label": "Elle est valable, sauf pour l'exécution forcée, qu'aucune clause ne peut écarter"
+        },
+        {
+          "id": "d",
+          "label": "Elle est valable si elle profite aux deux parties de la même façon"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "b"
+      ]
+    },
+    "explanation": "Le contrat peut exclure une sanction, voire deux, mais pas toutes : un engagement dont l'inexécution resterait sans aucune sanction ne serait plus obligatoire. La liberté contractuelle n'autorise donc pas cette clause. L'exécution forcée, elle, peut justement être écartée : c'est l'exemple de clause valable que donne le cours.",
+    "hint": "Le cours admet les clauses qui écartent certaines sanctions : combien, au plus ?",
+    "concepts": [
+      "sanctions-inexecution",
+      "force-obligatoire"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction (p. 7-8)"
+  },
+  {
+    "chapterSlug": "execution-forcee",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Quelle formalité l'article 1221 impose-t-il au créancier avant de poursuivre l'exécution forcée en nature ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une mise en demeure adressée au débiteur défaillant"
+        },
+        {
+          "id": "b",
+          "label": "Une autorisation préalable du juge"
+        },
+        {
+          "id": "c",
+          "label": "Une notification motivée au débiteur"
+        },
+        {
+          "id": "d",
+          "label": "Aucune : l'exécution forcée est de droit"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'article 1221 permet au créancier de poursuivre l'exécution en nature « après mise en demeure ». L'autorisation préalable du juge n'est exigée, par l'article 1222, que pour détruire ce qui a été fait en violation d'une obligation. La notification motivée appartient à la résolution unilatérale (art. 1226).",
+    "hint": "Relis les premiers mots de l'article 1221.",
+    "concepts": [
+      "execution-forcee",
+      "mise-en-demeure"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, I, A (p. 8-9)"
+  },
+  {
+    "chapterSlug": "execution-forcee",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Avant la réforme de 2016, la jurisprudence imposait l'exécution forcée en nature au débiteur même quand son coût était exorbitant.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "La jurisprudence posait un principe de primauté de l'exécution forcée : elle pouvait être demandée tant qu'elle ne se heurtait pas à une impossibilité, matérielle ou morale, et s'imposait au débiteur quel qu'en soit le coût, ainsi qu'au juge. La limite tirée d'une disproportion manifeste est l'innovation de l'article 1221 : elle n'existait pas avant 2016.",
+    "hint": "Avant 2016, une seule limite à l'exécution forcée était admise.",
+    "concepts": [
+      "execution-forcee",
+      "force-obligatoire"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, I, A (p. 8-9)"
+  },
+  {
+    "chapterSlug": "execution-forcee",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque article à sa règle.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Ancien art. 1142"
+        },
+        {
+          "id": "l1",
+          "label": "Ancien art. 1144"
+        },
+        {
+          "id": "l2",
+          "label": "Art. 1221"
+        },
+        {
+          "id": "l3",
+          "label": "Art. 1222"
+        },
+        {
+          "id": "l4",
+          "label": "Art. 1344"
+        }
+      ],
+      "right": [
+        {
+          "id": "r3",
+          "label": "Faire exécuter par un tiers sans le juge, mais détruire avec son autorisation"
+        },
+        {
+          "id": "r0",
+          "label": "Les obligations de faire ou de ne pas faire se résolvent en dommages et intérêts"
+        },
+        {
+          "id": "r4",
+          "label": "La mise en demeure par sommation ou acte portant interpellation suffisante"
+        },
+        {
+          "id": "r2",
+          "label": "L'exécution en nature, sauf impossibilité ou disproportion manifeste"
+        },
+        {
+          "id": "r1",
+          "label": "Le remplacement du débiteur exige une autorisation judiciaire préalable"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3",
+        "l4": "r4"
+      }
+    },
+    "explanation": "L'ancien article 1142 semblait exclure l'exécution forcée des obligations de faire, mais la jurisprudence l'a toujours fait primer. L'ancien article 1144 exigeait une autorisation judiciaire pour remplacer le débiteur ; l'article 1222 en dispense le créancier, sauf pour détruire. L'article 1221 pose les deux limites de l'exécution forcée. L'article 1344 définit la mise en demeure.",
+    "hint": "Les deux anciens textes étaient plus restrictifs pour le créancier que ceux qui les ont remplacés.",
+    "concepts": [
+      "execution-forcee",
+      "faculte-remplacement",
+      "mise-en-demeure"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, I (p. 8-9)"
+  },
+  {
+    "chapterSlug": "execution-forcee",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète l'article 1221.",
+    "payload": {
+      "template": "Le créancier d'une obligation peut, après mise en demeure, en poursuivre l'exécution en nature sauf si cette exécution est {{a}} ou s'il existe une {{b}} manifeste entre son coût pour le débiteur de {{c}} et son intérêt pour le créancier.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        },
+        {
+          "id": "c",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "impossible"
+        ],
+        "b": [
+          "disproportion"
+        ],
+        "c": [
+          "bonne foi"
+        ]
+      }
+    },
+    "explanation": "Deux limites : l'impossibilité, qui ne frappe jamais le paiement d'une somme d'argent, et la disproportion manifeste entre le coût pour le débiteur et l'intérêt pour le créancier. La seconde ne protège que le débiteur de bonne foi : c'est une méthode de proportionnalité des intérêts, innovation de 2016.",
+    "hint": "Une limite tient aux faits, l'autre met en balance un coût et un intérêt ; seul un débiteur loyal profite de la seconde.",
+    "concepts": [
+      "execution-forcee",
+      "bonne-foi"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, I, A (p. 8-9)"
+  },
+  {
+    "chapterSlug": "execution-forcee",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Léo s'est engagé envers sa voisine à ne pas surélever son garage. Il y ajoute pourtant un étage. Après une mise en demeure restée sans effet, la voisine veut faire démolir cet étage par une entreprise, aux frais de Léo. De quoi a-t-elle encore besoin ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "D'une autorisation préalable du juge"
+        },
+        {
+          "id": "b",
+          "label": "De rien : depuis 2016, le créancier fait exécuter l'obligation par un tiers sans passer par le juge"
+        },
+        {
+          "id": "c",
+          "label": "D'une clause du contrat qui autorise expressément la démolition"
+        },
+        {
+          "id": "d",
+          "label": "D'un jugement qui condamne Léo à avancer les sommes nécessaires"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'article 1222 distingue deux voies. Le créancier peut faire exécuter lui-même l'obligation sans le juge ; mais pour détruire ce qui a été fait en violation d'une obligation de ne pas faire, il lui faut une autorisation préalable du juge. La dispense d'autorisation ne vaut donc pas ici. La demande d'avance des sommes (al. 2) reste facultative : la voisine peut avancer les frais et se faire rembourser.",
+    "hint": "L'article 1222 offre deux voies au créancier, qui ne sont pas soumises aux mêmes conditions.",
+    "concepts": [
+      "faculte-remplacement",
+      "mise-en-demeure"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, I, B (p. 9)"
+  },
+  {
+    "chapterSlug": "incitations-execution",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "L'exception d'inexécution était prévue par un texte général du Code civil de 1804.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Aucun texte du Code de 1804 ne la prévoyait. Elle entre dans le Code avec la réforme de 2016 : au premier tiret de l'article 1217, puis à l'article 1219, qui lui est entièrement consacré, et à l'article 1220 pour sa forme par anticipation.",
+    "hint": "Demande-toi à quel moment l'article 1219 est entré dans le Code civil.",
+    "concepts": [
+      "exception-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II, A (p. 9-10)"
+  },
+  {
+    "chapterSlug": "incitations-execution",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque article à son mécanisme.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Art. 1219"
+        },
+        {
+          "id": "l1",
+          "label": "Art. 1220"
+        },
+        {
+          "id": "l2",
+          "label": "Art. 1231-5"
+        }
+      ],
+      "right": [
+        {
+          "id": "r1",
+          "label": "Suspension notifiée face à une inexécution future manifeste"
+        },
+        {
+          "id": "r2",
+          "label": "Forfait fixé d'avance, révisable s'il est manifestement excessif ou dérisoire"
+        },
+        {
+          "id": "r0",
+          "label": "Refus d'exécuter face à une inexécution suffisamment grave"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "L'article 1219 vise une inexécution déjà constatée, sans mise en demeure. L'article 1220 crée l'exception par anticipation : l'inexécution n'a pas encore eu lieu, mais elle est manifeste, et la suspension doit être notifiée dans les meilleurs délais. L'article 1231-5 fusionne les anciens textes sur la clause pénale.",
+    "hint": "Les deux premiers articles se suivent et organisent la même riposte, à deux moments différents.",
+    "concepts": [
+      "exception-inexecution",
+      "clause-penale"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II (p. 9-10)"
+  },
+  {
+    "chapterSlug": "incitations-execution",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète l'histoire du pouvoir du juge sur la clause pénale.",
+    "payload": {
+      "template": "Depuis une loi du 9 juillet {{a}}, le juge peut réviser la clause pénale ; depuis une loi du 11 octobre {{b}}, il peut le faire {{c}}.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "sm"
+        },
+        {
+          "id": "b",
+          "width": "sm"
+        },
+        {
+          "id": "c",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "1975"
+        ],
+        "b": [
+          "1985"
+        ],
+        "c": [
+          "d'office",
+          "d’office",
+          "d office",
+          "doffice",
+          "même d'office",
+          "même d’office"
+        ]
+      }
+    },
+    "explanation": "La loi du 9 juillet 1975 donne au juge le pouvoir de réviser la clause pénale ; la loi du 11 octobre 1985 lui permet de le faire d'office, même si ni le débiteur ni le créancier ne le demandent. Ces règles sont aujourd'hui à l'article 1231-5.",
+    "hint": "Dix ans séparent les deux lois ; la seconde dispense le juge d'attendre une demande des parties.",
+    "concepts": [
+      "clause-penale",
+      "revision-judiciaire"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II, B (p. 10)"
+  },
+  {
+    "chapterSlug": "incitations-execution",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quelles affirmations sur la clause pénale sont exactes ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Le juge peut augmenter un forfait manifestement dérisoire"
+        },
+        {
+          "id": "b",
+          "label": "Le juge peut la réviser même si aucune partie ne le demande"
+        },
+        {
+          "id": "c",
+          "label": "Elle peut prendre la forme de pénalités de retard"
+        },
+        {
+          "id": "d",
+          "label": "Elle figure sur la liste noire des clauses irréfragablement abusives"
+        },
+        {
+          "id": "e",
+          "label": "Le créancier qui obtient l'exécution peut toujours réclamer le forfait en plus"
+        },
+        {
+          "id": "f",
+          "label": "Le juge mesure l'excès du forfait à la gravité de la faute du débiteur"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Le juge révise à la hausse ou à la baisse le forfait manifestement excessif ou dérisoire, et peut le faire d'office depuis 1985. Les pénalités de retard sont des clauses pénales. En revanche, la clause pénale est sur la liste grise, des clauses simplement présumées abusives ; elle ne se cumule pas avec l'exécution, sauf stipulation contraire ; et le juge apprécie l'excès au regard des conséquences de l'inexécution pour le créancier, pas de la faute du débiteur.",
+    "hint": "Rappelle-toi la double fonction de la clause, indemniser et punir, et les deux lois qui ont armé le juge.",
+    "concepts": [
+      "clause-penale",
+      "revision-judiciaire"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II, B (p. 10)"
+  },
+  {
+    "chapterSlug": "incitations-execution",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un traiteur livre le buffet commandé pour un mariage, mais il manque une corbeille de pain. Le client refuse de payer la totalité du prix en invoquant l'article 1219. A-t-il raison ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Non : l'inexécution n'est pas suffisamment grave pour justifier ce refus"
+        },
+        {
+          "id": "b",
+          "label": "Oui : toute inexécution, même minime, permet de suspendre sa propre obligation"
+        },
+        {
+          "id": "c",
+          "label": "Non : il devait d'abord mettre le traiteur en demeure"
+        },
+        {
+          "id": "d",
+          "label": "Oui, à condition de notifier sa décision au traiteur dans les meilleurs délais"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'article 1219 n'autorise le refus d'exécuter que si l'inexécution de l'autre est suffisamment grave : la riposte doit être proportionnée. Une corbeille de pain manquante ne justifie pas de refuser tout le prix. La mise en demeure n'est pas une condition de l'exception d'inexécution, et la notification appartient à l'exception par anticipation de l'article 1220.",
+    "hint": "Relis les deux conditions de l'article 1219 et confronte-les au manquement.",
+    "concepts": [
+      "exception-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II, A (p. 9-10)"
+  },
+  {
+    "chapterSlug": "incitations-execution",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un contrat de prestation informatique prévoit une pénalité de 50 000 euros par jour de retard. Le prestataire livre avec un jour de retard, ce qui n'a causé au client qu'un préjudice d'environ 300 euros. Aucune des parties ne demande la révision de la clause. Que peut faire le juge ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La réduire d'office, au vu du préjudice du client"
+        },
+        {
+          "id": "b",
+          "label": "Rien : il ne peut réviser la clause que si le prestataire le lui demande"
+        },
+        {
+          "id": "c",
+          "label": "L'annuler, puisque les clauses pénales figurent sur la liste grise"
+        },
+        {
+          "id": "d",
+          "label": "La réduire au regard de la faible gravité de la faute du prestataire"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Depuis la loi du 11 octobre 1985, le juge peut réviser d'office une clause pénale manifestement excessive (art. 1231-5). Il apprécie l'excès au regard des conséquences de l'inexécution pour le créancier, c'est-à-dire de son préjudice, non de la faute du débiteur. La liste grise ne fait que présumer la clause abusive : elle ne l'annule pas.",
+    "hint": "Deux questions : le juge peut-il agir seul, et à quoi compare-t-il le forfait ?",
+    "concepts": [
+      "clause-penale",
+      "revision-judiciaire"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 1, II, B (p. 10)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Qu'est-ce qui distingue la résolution de la nullité ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Leur cause : l'une sanctionne l'inexécution, l'autre la formation"
+        },
+        {
+          "id": "b",
+          "label": "Leur effet : seule la nullité anéantit le contrat"
+        },
+        {
+          "id": "c",
+          "label": "Leur auteur : seul le juge peut prononcer la résolution"
+        },
+        {
+          "id": "d",
+          "label": "Leur portée dans le temps : la résolution ne joue jamais que pour l'avenir"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Résolution et nullité anéantissent toutes deux le contrat, en principe rétroactivement : elles se distinguent par leur cause. La résolution sanctionne l'inexécution d'une ou plusieurs obligations, la nullité un défaut dans la formation du contrat. La résolution n'est pas réservée au juge (clause résolutoire, notification), et elle n'est limitée à l'avenir que dans certains cas, où elle est qualifiée de résiliation.",
+    "hint": "Demande-toi à quel moment de la vie du contrat se situe le défaut sanctionné.",
+    "concepts": [
+      "resolution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, introduction (p. 10-11)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "La résolution anéantit en principe le contrat rétroactivement, alors que la résiliation ne joue que pour l'avenir.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "La résolution provoque l'anéantissement, en principe rétroactif, du contrat ; la résiliation y met fin pour l'avenir seulement. La confusion vient de ce que la résolution ne joue parfois que pour l'avenir : quand les prestations ont trouvé leur utilité au fur et à mesure de l'exécution, l'article 1229, alinéa 3, la qualifie alors de résiliation.",
+    "hint": "Les deux notions se distinguent par leur effet dans le temps.",
+    "concepts": [
+      "resolution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, introduction (p. 10-11)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quel arrêt a admis, avant la réforme, la résolution unilatérale par notification en l'absence de clause résolutoire ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Civ. 1re, 13 octobre 1998 (Tocqueville)"
+        },
+        {
+          "id": "b",
+          "label": "Civ., 6 mars 1876 (Canal de Craponne)"
+        },
+        {
+          "id": "c",
+          "label": "Com., 18 janvier 2023"
+        },
+        {
+          "id": "d",
+          "label": "Civ. 3e, 3 novembre 2011"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'arrêt Tocqueville juge que la gravité du comportement d'une partie peut justifier que l'autre y mette fin unilatéralement, à ses risques et périls ; l'article 1226 consacre cette jurisprudence. Canal de Craponne refuse la révision pour imprévision ; Com., 18 janvier 2023 admet la résolution judiciaire malgré la force majeure ; Civ. 3e, 3 novembre 2011 est cité à propos des clauses qui interdiraient de saisir le juge.",
+    "hint": "Le cours la désigne par le nom d'une ville et l'associe à la « gravité du comportement ».",
+    "concepts": [
+      "resolution-notification"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, II, B (p. 12-13)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "ORDERING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Remets dans l'ordre les étapes de la résolution par notification (art. 1226).",
+    "payload": {
+      "items": [
+        {
+          "id": "i3",
+          "label": "Le créancier notifie la résolution et les raisons qui la motivent"
+        },
+        {
+          "id": "i0",
+          "label": "Le débiteur n'exécute pas son engagement"
+        },
+        {
+          "id": "i4",
+          "label": "Le débiteur conteste devant le juge ; le créancier prouve la gravité"
+        },
+        {
+          "id": "i2",
+          "label": "L'inexécution persiste à l'expiration du délai"
+        },
+        {
+          "id": "i1",
+          "label": "Le créancier le met en demeure de s'exécuter dans un délai raisonnable"
+        }
+      ]
+    },
+    "solution": {
+      "order": [
+        "i0",
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    },
+    "explanation": "Article 1226 : sauf urgence, le créancier met d'abord le débiteur défaillant en demeure de s'exécuter dans un délai raisonnable, en précisant qu'à défaut il pourra résoudre le contrat (al. 1 et 2). Si l'inexécution persiste, il notifie la résolution et ses raisons (al. 3). Le débiteur peut ensuite saisir le juge, et c'est au créancier de prouver la gravité de l'inexécution (al. 4).",
+    "hint": "La mise en demeure annonce la résolution ; la notification la réalise.",
+    "concepts": [
+      "resolution-notification",
+      "mise-en-demeure"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, II, B (p. 12-13)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque voie de résolution à la date où elle prend effet (art. 1229, al. 2).",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Clause résolutoire"
+        },
+        {
+          "id": "l1",
+          "label": "Résolution par notification"
+        },
+        {
+          "id": "l2",
+          "label": "Résolution judiciaire"
+        }
+      ],
+      "right": [
+        {
+          "id": "r2",
+          "label": "À la date fixée par le juge ou, à défaut, au jour de l'assignation"
+        },
+        {
+          "id": "r0",
+          "label": "Dans les conditions prévues par la clause"
+        },
+        {
+          "id": "r1",
+          "label": "À la réception de la notification par le débiteur"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "L'article 1229 règle les effets de la résolution (les notes du cours renvoient par erreur à l'article 1227, siège de la résolution judiciaire). Selon son alinéa 2, la date d'effet dépend de la voie choisie : la clause, la réception de la notification, ou la date fixée par le juge, à défaut celle de l'assignation en justice.",
+    "hint": "Chaque date d'effet se rattache à l'acte qui fonde la résolution.",
+    "concepts": [
+      "resolution",
+      "clause-resolutoire",
+      "resolution-notification"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, introduction (p. 10-11)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Pour faire jouer une clause résolutoire, le créancier doit établir que l'inexécution est suffisamment grave.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Contrairement à la résolution par notification et à la résolution judiciaire, la clause résolutoire n'exige aucune condition de gravité : elle précise elle-même les engagements dont l'inexécution entraîne la résolution (art. 1225, al. 1). Le créancier doit en revanche adresser une mise en demeure infructueuse qui mentionne expressément la clause, sauf stipulation contraire, et la mettre en œuvre de bonne foi.",
+    "hint": "La clause désigne elle-même les engagements dont l'inexécution entraînera la résolution.",
+    "concepts": [
+      "clause-resolutoire",
+      "bonne-foi"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, II, A (p. 12)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un agent commercial insulte publiquement et à plusieurs reprises son cocontractant, qui lui notifie aussitôt la résolution du contrat, sans mise en demeure préalable. Selon la jurisprudence du 18 octobre 2023, l'absence de mise en demeure ne rend pas, à elle seule, cette résolution irrégulière.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "L'article 1226 exige en principe une mise en demeure préalable, sauf urgence. Mais selon la Cour de cassation (18 octobre 2023), la mise en demeure n'est plus un préalable nécessaire quand le comportement reproché au débiteur est injurieux. Le créancier agit toutefois à ses risques et périls : si l'agent conteste, il devra prouver la gravité de l'inexécution.",
+    "hint": "Demande-toi si une mise en demeure aurait un sens face à ce type de comportement.",
+    "concepts": [
+      "resolution-notification",
+      "mise-en-demeure"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2, II, B (p. 12-13)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "MCQ_MULTI",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Quelles affirmations sur la résolution sont exactes ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La résolution judiciaire peut être demandée même si l'inexécution est due à un cas de force majeure"
+        },
+        {
+          "id": "b",
+          "label": "Si le débiteur conteste une résolution par notification, c'est au créancier de prouver la gravité de l'inexécution"
+        },
+        {
+          "id": "c",
+          "label": "La mise en demeure qui précède le jeu d'une clause résolutoire doit mentionner expressément cette clause"
+        },
+        {
+          "id": "d",
+          "label": "Depuis 2016, la résolution judiciaire reste le principe, et les résolutions unilatérales l'exception"
+        },
+        {
+          "id": "e",
+          "label": "Le créancier qui résout le contrat par notification n'a pas à en donner les raisons"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "La chambre commerciale admet, sur le fondement de l'article 1227, la résolution judiciaire même quand l'inexécution est due à la force majeure (Com., 18 janvier 2023). L'article 1226, alinéa 4, met la preuve de la gravité à la charge du créancier. L'article 1225, alinéa 2, n'accorde d'effet à la mise en demeure que si elle mentionne la clause. En revanche, l'article 1224 met les trois voies sur le même plan, sans hiérarchie : la primauté du juge était celle de l'ancien article 1184. Et la notification doit indiquer les raisons qui motivent la résolution (art. 1226, al. 3).",
+    "hint": "Compare les trois voies de l'article 1224 : qui décide, qui prouve, et ce que chaque acte doit contenir.",
+    "concepts": [
+      "resolution",
+      "clause-resolutoire",
+      "resolution-notification"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2 (p. 10-13)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "CASE_STUDY",
+    "difficulty": 3,
+    "points": 3,
+    "prompt": "Cas d'entraînement : le chantier abandonné.",
+    "payload": {
+      "scenario": "Marc confie à l'entreprise Bâtisud la rénovation de sa maison pour 60 000 euros, payables en trois tranches de 20 000 euros. Le contrat ne contient pas de clause résolutoire.\n\nAprès le paiement de la deuxième tranche, Bâtisud quitte le chantier et ne répond plus. La toiture n'est pas achevée, et l'hiver approche.\n\nMarc veut d'abord ne pas payer la troisième tranche, puis faire terminer la toiture par une autre entreprise aux frais de Bâtisud, et enfin mettre fin au contrat sans attendre l'issue d'un procès.",
+      "subQuestions": [
+        {
+          "id": "q1",
+          "type": "MCQ_SINGLE",
+          "prompt": "Marc peut-il refuser de payer la troisième tranche ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Oui, par l'exception d'inexécution, l'abandon du chantier étant suffisamment grave"
+              },
+              {
+                "id": "b",
+                "label": "Oui, mais seulement après avoir mis Bâtisud en demeure"
+              },
+              {
+                "id": "c",
+                "label": "Non : il doit d'abord obtenir la résolution du contrat"
+              },
+              {
+                "id": "d",
+                "label": "Non : ce refus n'est permis que si le contrat le prévoit"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "type": "TRUE_FALSE",
+          "prompt": "Pour faire achever la toiture par une autre entreprise, Marc doit obtenir l'autorisation préalable du juge.",
+          "payload": {}
+        },
+        {
+          "id": "q3",
+          "type": "MCQ_MULTI",
+          "prompt": "Quelles conditions Marc doit-il respecter pour faire achever la toiture par une autre entreprise ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Mettre Bâtisud en demeure au préalable"
+              },
+              {
+                "id": "b",
+                "label": "Agir dans un délai raisonnable"
+              },
+              {
+                "id": "c",
+                "label": "Engager un coût raisonnable"
+              },
+              {
+                "id": "d",
+                "label": "Prouver que l'exécution par Bâtisud est devenue impossible"
+              },
+              {
+                "id": "e",
+                "label": "Obtenir en justice que Bâtisud avance les sommes"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "type": "MCQ_SINGLE",
+          "prompt": "Faute de clause résolutoire, comment Marc peut-il mettre fin au contrat sans attendre un jugement ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Par une notification, à ses risques et périls, en principe après une mise en demeure"
+              },
+              {
+                "id": "b",
+                "label": "Il ne le peut pas : sans clause résolutoire, seule la résolution judiciaire est ouverte"
+              },
+              {
+                "id": "c",
+                "label": "En faisant constater la nullité du contrat pour inexécution"
+              },
+              {
+                "id": "d",
+                "label": "Par une notification immédiate, la mise en demeure n'étant jamais exigée"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "type": "TRUE_FALSE",
+          "prompt": "Si Bâtisud conteste la résolution devant le juge, c'est à Bâtisud de prouver que son inexécution n'était pas grave.",
+          "payload": {}
+        },
+        {
+          "id": "q6",
+          "type": "TRUE_FALSE",
+          "prompt": "Quelle que soit la sanction choisie, Marc pourra aussi demander des dommages et intérêts.",
+          "payload": {}
+        }
+      ]
+    },
+    "solution": {
+      "subSolutions": [
+        {
+          "id": "q1",
+          "solution": {
+            "correct": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "solution": {
+            "value": false
+          }
+        },
+        {
+          "id": "q3",
+          "solution": {
+            "correct": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "solution": {
+            "correct": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q5",
+          "solution": {
+            "value": false
+          }
+        },
+        {
+          "id": "q6",
+          "solution": {
+            "value": true
+          }
+        }
+      ]
+    },
+    "explanation": "Suspension du paiement : dans ce contrat synallagmatique, l'abandon du chantier, qui n'est pas imputable à Marc, est une inexécution suffisamment grave (art. 1219). Aucune mise en demeure n'est exigée. L'exception n'a qu'un effet temporaire : si la pression échoue, Marc se tourne vers une autre sanction.\n\nToiture : l'article 1222 permet à Marc, après mise en demeure, dans un délai et à un coût raisonnables, de faire exécuter l'obligation par un tiers sans autorisation du juge, puis de se faire rembourser. L'autorisation préalable n'est exigée que pour détruire, et l'avance des sommes par le juge est facultative. L'impossibilité est une limite de l'exécution forcée par le débiteur (art. 1221), pas une condition du remplacement.\n\nSortie du contrat : sans clause résolutoire, Marc peut résoudre par notification, à ses risques et périls (art. 1226, consacrant l'arrêt Tocqueville) : mise en demeure, sauf urgence, qui annonce la résolution, puis notification motivée. Depuis 2016, la voie judiciaire n'est plus le principe (art. 1224). Si Bâtisud conteste, c'est Marc qui doit prouver la gravité de l'inexécution (al. 4).\n\nAttention : faire achever la toiture aux frais de Bâtisud, c'est poursuivre l'exécution forcée ; elle est incompatible avec la résolution (art. 1217, al. 2). Marc doit choisir : s'il résout le contrat, le coût d'achèvement se réclame en dommages et intérêts.\n\nDommages et intérêts : selon l'article 1217, ils peuvent toujours s'ajouter aux autres sanctions.",
+    "hint": "Pour chaque demande de Marc, trouve la sanction en cause, puis vérifie ses conditions une à une.",
+    "concepts": [
+      "exception-inexecution",
+      "faculte-remplacement",
+      "resolution-notification",
+      "sanctions-inexecution"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, introduction, sections 1 et 2 (p. 7-13)"
+  },
+  {
+    "chapterSlug": "resolution",
+    "type": "WRITING",
+    "difficulty": 3,
+    "points": 4,
+    "prompt": "Dissertation d'entraînement : « La résolution unilatérale du contrat ». Rédige l'introduction et le plan détaillé.",
+    "payload": {
+      "modelAnswer": "Accroche : sous l'ancien article 1184, celui qui voulait sortir d'un contrat inexécuté devait en demander la résolution au juge. Depuis 2016, l'article 1224 lui permet de le faire seul.\n\nDéfinitions : la résolution est la sanction de l'inexécution qui aboutit à l'anéantissement, en principe rétroactif, du contrat. Elle se distingue de la nullité par sa cause (l'inexécution, non un défaut de formation) et de la résiliation, qui ne vaut que pour l'avenir. Elle est unilatérale quand elle procède de la seule volonté du créancier, sans décision du juge : par une clause résolutoire (art. 1225) ou par une notification (art. 1226).\n\nIntérêt : la résolution unilatérale évite au créancier l'attente, l'aléa et le coût d'un procès, mais elle le fait juge de sa propre cause, au risque d'un anéantissement brutal pour le débiteur.\n\nProblématique : comment le droit concilie-t-il l'efficacité de la résolution unilatérale et la protection du débiteur ?\n\nI. Une prérogative consacrée au nom de l'efficacité\nA. D'une exception à une voie autonome : la clause résolutoire admise très tôt, la résolution par notification admise par l'arrêt Tocqueville (Civ. 1re, 13 octobre 1998) ; l'article 1224 met les trois voies sur le même plan, et le rapport au Président de la République rattache la résolution unilatérale à l'efficacité économique, le juge devenant un ultime recours.\nB. Deux voies au régime distinct : la clause résolutoire précise les engagements visés et n'exige aucune gravité (art. 1225, al. 1) ; la notification suppose une inexécution suffisamment grave (art. 1224) et se fait aux risques et périls du créancier (art. 1226, al. 1).\n\nII. Une prérogative encadrée pour protéger le débiteur\nA. Un encadrement préalable : mise en demeure infructueuse qui mentionne la clause (art. 1225, al. 2) ; mise en demeure, sauf urgence, qui annonce la résolution, puis notification motivée (art. 1226, al. 1 à 3), assouplie quand le comportement du débiteur est injurieux (Cass., 18 octobre 2023) ; exigence de bonne foi, qui interdit par exemple une mise en demeure envoyée en été au débiteur absent.\nB. Un contrôle du juge après coup : le débiteur peut à tout moment contester la résolution, et le créancier doit alors prouver la gravité de l'inexécution (art. 1226, al. 4) ; s'il échoue, sa résolution n'était pas légitime. Les effets restent ceux de l'article 1229, et les restitutions celles des articles 1352 à 1352-9.",
+      "rubric": [
+        {
+          "id": "c0",
+          "label": "Les termes sont définis : résolution, unilatérale, et la distinction avec la nullité et la résiliation"
+        },
+        {
+          "id": "c1",
+          "label": "Les deux voies sont identifiées, avec leurs articles : clause résolutoire (1225) et notification (1226)"
+        },
+        {
+          "id": "c2",
+          "label": "L'évolution est expliquée : ancien article 1184, arrêt Tocqueville, absence de hiérarchie de l'article 1224"
+        },
+        {
+          "id": "c3",
+          "label": "Les garanties du débiteur sont exposées : mise en demeure, notification motivée, bonne foi, preuve de la gravité par le créancier"
+        },
+        {
+          "id": "c4",
+          "label": "La jurisprudence récente est utilisée (18 octobre 2023)"
+        },
+        {
+          "id": "c5",
+          "label": "La problématique oppose efficacité et protection, et le plan y répond au lieu de décrire"
+        }
+      ]
+    },
+    "solution": {},
+    "explanation": "Ce plan n'est qu'un exemple d'entraînement, pas un corrigé officiel : d'autres plans sont possibles, par exemple en opposant la clause résolutoire (I) et la résolution par notification (II).",
+    "concepts": [
+      "resolution",
+      "clause-resolutoire",
+      "resolution-notification",
+      "methode-dissertation"
+    ],
+    "source": "CM du 25/11, Partie 2, titre 1, chap. 2, section 2 (p. 10-13) ; fascicule de méthodologie, p. 27-29"
+  }
+]
