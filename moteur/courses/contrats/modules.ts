@@ -301,8 +301,43 @@ export const MODULES: ModuleDef[] = [
     ],
   },
   {
-    slug: "m8-force-obligatoire",
+    slug: "sanctions-validite",
     order: 8,
+    title: "La nullité et la caducité",
+    subtitle: "Les sanctions des conditions de validité",
+    description:
+      "Ce qui arrive au contrat mal formé : la nullité, relative ou absolue, son action, sa confirmation et sa prescription, ses effets entre les parties et envers les tiers ; puis la caducité du contrat qui perd un élément essentiel, seul ou avec les contrats qui lui sont liés.",
+    icon: "Ban",
+    chapters: [
+      {
+        slug: "nullite-notion",
+        order: 1,
+        title: "La nullité et ses deux formes",
+        sections: ["01-nullite-notions-voisines", "02-nullite-relative-absolue"],
+      },
+      {
+        slug: "action-nullite",
+        order: 2,
+        title: "La mise en œuvre de la nullité",
+        sections: ["03-titulaires-confirmation", "04-prescription-nullite-amiable"],
+      },
+      {
+        slug: "effets-nullite",
+        order: 3,
+        title: "Les conséquences de la nullité",
+        sections: ["05-etendue-retroactivite"],
+      },
+      {
+        slug: "caducite",
+        order: 4,
+        title: "La caducité",
+        sections: ["06-caducite-contrat-isole", "07-caducite-contrats-lies"],
+      },
+    ],
+  },
+  {
+    slug: "m8-force-obligatoire",
+    order: 9,
     title: "La force obligatoire du contrat",
     subtitle: "Les effets du contrat entre les parties (1)",
     description:
@@ -337,7 +372,7 @@ export const MODULES: ModuleDef[] = [
   },
   {
     slug: "m9-inexecution",
-    order: 9,
+    order: 10,
     title: "Les sanctions de l'inexécution",
     subtitle: "Les effets du contrat entre les parties (2)",
     description:

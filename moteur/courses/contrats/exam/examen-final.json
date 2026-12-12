@@ -1,7 +1,7 @@
 {
  "slug": "examen-final",
  "title": "Examen final",
- "description": "Tout le cours, des sources de l'obligation aux sanctions de l'inexécution, 120 minutes, noté sur 20 : 22 questions à 0,5 point, sur 11 points, et trois cas guidés à 3 points, sur 9 points. Le commentaire d'arrêt se travaille dans les modules.",
+ "description": "Tout le cours, des sources de l'obligation aux sanctions de l'inexécution, nullité et caducité comprises, 120 minutes, noté sur 20 : 24 questions à 0,5 point, sur 12 points, et trois cas guidés, sur 8 points (deux à 3 points, un à 2 points). Le commentaire d'arrêt se travaille dans les modules.",
  "durationMinutes": 120,
  "totalPoints": 20,
  "exercises": [
@@ -658,6 +658,85 @@
    "source": "CM 2, Partie I, III, A, 2 (p. 3-4) et articulation des articles 1170 et 1171 (p. 7-8)"
   },
   {
+   "chapterSlug": "action-nullite",
+   "type": "MCQ_SINGLE",
+   "difficulty": 3,
+   "points": 0.5,
+   "prompt": "Sous la menace de violences physiques, Marc vend sa maison à Hélène. Juste après la signature, toujours menacé, il signe une lettre où il renonce à agir en nullité, en désignant la vente et le vice qui l'affecte. Un an plus tard, la menace a cessé : il agit en nullité. Sa lettre l'en empêche-t-elle ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Oui : sa lettre mentionne le vice, c'est une confirmation expresse"
+     },
+     {
+      "id": "b",
+      "label": "Non : la violence n'avait pas cessé quand il a signé la lettre"
+     },
+     {
+      "id": "c",
+      "label": "Non : la violence entraîne une nullité absolue, impossible à confirmer"
+     },
+     {
+      "id": "d",
+      "label": "Oui : il a renoncé par écrit, et la renonciation est irrévocable"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "b"
+    ]
+   },
+   "explanation": "La lettre est postérieure à la conclusion et désigne l'objet de l'obligation et le vice, comme l'exige l'article 1182. Mais le même article ajoute qu'en cas de violence, la confirmation ne peut intervenir qu'après que la violence a cessé : la confirmation est un acte juridique, qui suppose un consentement libre. Signée sous la menace, la lettre ne vaut pas confirmation, et Marc peut agir. Le piège : la violence est un vice du consentement, sanctionné par une nullité relative, qui peut donc être confirmée, mais seulement une fois la violence terminée.",
+   "hint": "La confirmation est elle-même un acte juridique : relis les conditions de temps de l'article 1182.",
+   "concepts": [
+    "confirmation",
+    "nullite-relative",
+    "violence"
+   ],
+   "source": "CM, chap. 4 (sanctions de la validité), section 1, § 3, I, A (p. 4-5)"
+  },
+  {
+   "chapterSlug": "caducite",
+   "type": "MCQ_SINGLE",
+   "difficulty": 3,
+   "points": 0.5,
+   "prompt": "Une entreprise achète un logiciel à la société A. Un mois plus tard, elle conclut avec la société B un contrat de formation à ce logiciel ; B ignorait, en signant, que cette formation se rattachait à l'achat. La vente du logiciel est annulée. L'entreprise peut-elle opposer à B la caducité du contrat de formation ?",
+   "payload": {
+    "options": [
+     {
+      "id": "a",
+      "label": "Oui : sans le logiciel, la formation n'a plus d'objet"
+     },
+     {
+      "id": "b",
+      "label": "Non : B ignorait l'opération d'ensemble en s'engageant"
+     },
+     {
+      "id": "c",
+      "label": "Non : la caducité suit une résolution, jamais une annulation"
+     },
+     {
+      "id": "d",
+      "label": "Oui, si elle prouve que la formation était déterminante pour elle"
+     }
+    ]
+   },
+   "solution": {
+    "correct": [
+     "b"
+    ]
+   },
+   "explanation": "L'article 1186, al. 2 et 3, exige trois conditions : des contrats qui participent à une même opération, un lien objectif ou subjectif entre eux, et la connaissance de l'opération d'ensemble par le contractant à qui l'on oppose la caducité, au moment où il a consenti. Cette troisième condition, essentielle selon le cours, protège les prévisions légitimes de B : faute de la remplir, la caducité ne peut lui être opposée, même si la formation a perdu son intérêt. Le piège : le lien entre les contrats ne suffit pas. Et la disparition du premier contrat peut venir d'une nullité comme d'une résolution.",
+   "hint": "Vérifie une à une les trois conditions de l'article 1186, al. 2 et 3.",
+   "concepts": [
+    "contrats-lies",
+    "caducite"
+   ],
+   "source": "CM, chap. 4 (sanctions de la validité), section 2, § 1, II (p. 13-14)"
+  },
+  {
    "chapterSlug": "force-obligatoire-parties",
    "type": "MCQ_SINGLE",
    "difficulty": 2,
@@ -957,7 +1036,7 @@
    "chapterSlug": "contenu-certain",
    "type": "CASE_STUDY",
    "difficulty": 3,
-   "points": 3,
+   "points": 2,
    "prompt": "Cas guidé : un prix fixé par une seule partie.",
    "payload": {
     "scenario": "En 2025, une association signe un contrat de maintenance de son matériel de sonorisation. Le contrat prévoit que le prestataire fixera seul, chaque trimestre, le prix de ses interventions. En 2026, il double ce prix sans explication.",

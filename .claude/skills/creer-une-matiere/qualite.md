@@ -47,7 +47,7 @@ Un examen final couvre tous les modules, avec une durée réaliste et des points
 |---|---|---|---|
 | Exercices auto-corrigés par module | ≥ 15 | 19 au moins | 20 au moins |
 | Types d'exercices auto-corrigés par module | ≥ 4 | 5 | 5 |
-| QCM dont la bonne réponse est strictement la plus longue | ≤ 35 % | 22 % | 24 % |
+| QCM dont la bonne réponse est strictement la plus longue | ≤ 35 % | 22 % | 22 % |
 | Vrai ou faux : part de « vrai » | 35 à 65 % | 45 % | 47 % |
 | Chapitre sans section ou sans exercice, section prévue non rédigée | aucun | | |
 | Exercice auto-corrigé sans `hint` propre ou sans `source`, section sans `source` | aucun | | |
