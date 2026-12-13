@@ -1,5 +1,10 @@
 import type { ConceptInfo, CourseChapter, CourseIndex } from "@/lib/course"
-import { NEW_MASTERY, type Mastery, type ProgressData } from "@/lib/store"
+import {
+  MAX_INTERVAL_DAYS,
+  NEW_MASTERY,
+  type Mastery,
+  type ProgressData,
+} from "@/lib/store"
 
 export type ChapterSummary = CourseChapter & {
   unlocked: boolean
@@ -188,7 +193,12 @@ export function getDueConcepts(
   now: number,
   limit = 30
 ): DueConcept[] {
-  const dueTime = (m: Mastery) => (m.dueAt ? new Date(m.dueAt).getTime() : 0)
+  // A date beyond the review ceiling comes from before it existed: the concept is due again.
+  const latest = now + MAX_INTERVAL_DAYS * 24 * 3600 * 1000
+  const dueTime = (m: Mastery) => {
+    const time = m.dueAt ? new Date(m.dueAt).getTime() : 0
+    return Number.isFinite(time) && time <= latest ? time : 0
+  }
   return concepts
     .map((concept) => ({
       concept,

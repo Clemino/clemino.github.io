@@ -61,6 +61,21 @@ export const EMPTY_PROGRESS: ProgressData = {
   mastery: {},
 }
 
+/**
+ * Longest wait before a concept comes back in review. Without a ceiling, the interval grows
+ * by the ease at every success and soon passes the latest date JavaScript can hold: saving
+ * the next success then throws "Invalid time value" and the page crashes.
+ */
+export const MAX_INTERVAL_DAYS = 365
+
+/** The next interval after a success, from the stored one, which may predate the ceiling. */
+export function grownInterval(interval: number, ease: number): number {
+  return Math.min(
+    MAX_INTERVAL_DAYS,
+    Math.max(1, Math.round(Math.min(interval, MAX_INTERVAL_DAYS) * ease))
+  )
+}
+
 export const NEW_MASTERY: Mastery = {
   ease: 2.5,
   interval: 0,

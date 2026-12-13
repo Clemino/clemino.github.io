@@ -65,6 +65,34 @@ describe("submitAttempt", () => {
       lastGrade: 5,
     })
   })
+
+  it("keeps saving after many successes on the same concept", async () => {
+    for (let i = 0; i < 40; i++)
+      await submitAttempt({
+        exercise: mcq(`e${i}`, { concepts: ["c"] }),
+        submission: right,
+      })
+    expect(store().mastery.c).toMatchObject({ reps: 40, interval: 365 })
+  })
+
+  it("repairs an interval stored before the ceiling", async () => {
+    useProgressStore.setState({
+      mastery: {
+        c: {
+          ease: 2.5,
+          reps: 20,
+          interval: 46684583,
+          dueAt: "+129844-12-30T11:49:12.753Z",
+          lastGrade: 5,
+        },
+      },
+    })
+    await submitAttempt({
+      exercise: mcq("e1", { concepts: ["c"] }),
+      submission: right,
+    })
+    expect(store().mastery.c).toMatchObject({ reps: 21, interval: 365 })
+  })
 })
 
 describe("gate", () => {

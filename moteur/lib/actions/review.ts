@@ -1,4 +1,4 @@
-import { NEW_MASTERY, useProgressStore } from "@/lib/store"
+import { grownInterval, NEW_MASTERY, useProgressStore } from "@/lib/store"
 
 /**
  * SM-2 update on a concept after a review attempt.
@@ -17,7 +17,7 @@ export function gradeConcept(conceptSlug: string, grade: number) {
       reps = reps + 1
       if (reps === 1) interval = 1
       else if (reps === 2) interval = 6
-      else interval = Math.round(interval * ease)
+      else interval = grownInterval(interval, ease)
     }
 
     // Update ease factor (clamped)

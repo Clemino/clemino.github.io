@@ -1,5 +1,6 @@
 import type { Exercise } from "@/lib/course"
 import {
+  grownInterval,
   NEW_MASTERY,
   useProgressStore,
   type AttemptSource,
@@ -16,7 +17,7 @@ export type SubmitInput = {
 }
 
 function afterSuccess(mastery: Mastery): Mastery {
-  const interval = Math.max(1, Math.round(mastery.interval * mastery.ease))
+  const interval = grownInterval(mastery.interval, mastery.ease)
   return {
     ...mastery,
     reps: mastery.reps + 1,
