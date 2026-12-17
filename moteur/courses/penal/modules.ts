@@ -251,7 +251,57 @@ export const MODULES: ModuleDef[] = [
           "15-regle-unicite",
           "16-qualifications-incompatibles",
           "17-qualifications-compatibles",
-          "18-choix-et-revirement-2021"
+          "18-choix-et-revirement-2021",
+          "19-exceptions-cumul"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "m6-elements-constitutifs",
+    "order": 6,
+    "title": "Les éléments constitutifs de l'infraction",
+    "subtitle": "Acte, résultat, tentative, intention et faute",
+    "description": "L'élément matériel de l'infraction, de l'iter criminis aux infractions de commission, d'omission, simples, complexes, instantanées et continues, le résultat et la tentative punissable, puis l'élément moral : intention, dols, erreur de fait, fautes non intentionnelles simples et qualifiées. Partie 2, titre 2, d'après la 2e prise de notes.",
+    "icon": "Fingerprint",
+    "chapters": [
+      {
+        "slug": "element-materiel-acte",
+        "order": 1,
+        "title": "L'élément matériel : l'acte",
+        "sections": [
+          "01-iter-criminis",
+          "02-infraction-commission",
+          "03-infraction-omission",
+          "04-infraction-simple-complexe",
+          "05-infraction-instantanee-continue"
+        ]
+      },
+      {
+        "slug": "resultat-tentative",
+        "order": 2,
+        "title": "Le résultat : consommation et tentative",
+        "sections": [
+          "06-resultat-legal",
+          "07-tentative-domaine-repression",
+          "08-commencement-execution",
+          "09-desistement-volontaire",
+          "10-tentative-impossible",
+          "11-infraction-lesion",
+          "12-infraction-prevention"
+        ]
+      },
+      {
+        "slug": "element-moral",
+        "order": 3,
+        "title": "L'élément moral",
+        "sections": [
+          "13-culpabilite-intention",
+          "14-dol-general-special",
+          "15-intentions-intermediaires",
+          "16-preuve-intention-erreur",
+          "17-faute-simple",
+          "18-fautes-qualifiees"
         ]
       }
     ]

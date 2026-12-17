@@ -1759,6 +1759,176 @@
   },
   {
     "chapterSlug": "qualification-infraction",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque justification du cumul des qualifications, depuis 2021, à ce qu'elle apporte.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Principe de nécessité"
+        },
+        {
+          "id": "l1",
+          "label": "Principe de légalité"
+        },
+        {
+          "id": "l2",
+          "label": "Droits de la partie civile"
+        },
+        {
+          "id": "l3",
+          "label": "Individualisation des peines"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Ne pas taire une valeur que le législateur voulait protéger"
+        },
+        {
+          "id": "r1",
+          "label": "Rendre prévisibles des solutions jusque-là inconstantes"
+        },
+        {
+          "id": "r2",
+          "label": "Permettre à chaque victime de demander réparation"
+        },
+        {
+          "id": "r3",
+          "label": "Ouvrir au juge les peines complémentaires de chaque infraction"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "Deux justifications sont théoriques : la nécessité (chaque incrimination protège un intérêt essentiel, qu'écarter une qualification reviendrait à ignorer) et la légalité (la jurisprudence sur l'unicité n'était ni constante ni uniforme). Deux sont pratiques : la partie civile (une qualification écartée peut priver une victime de réparation, argument que le cours nuance) et l'individualisation (le juge dispose des peines complémentaires de chaque qualification).",
+    "hint": "Deux arguments sont tirés de grands principes du droit pénal ; les deux autres regardent la victime et le juge.",
+    "concepts": [
+      "justifications-cumul-qualifications",
+      "cumul-des-qualifications"
+    ],
+    "source": "Notes du CM (2e prise de notes), p. 26"
+  },
+  {
+    "chapterSlug": "qualification-infraction",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Depuis Crim., 15 décembre 2021, dans quelles hypothèses la Chambre criminelle écarte-t-elle le cumul des qualifications d'un fait unique ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Caractériser l'une exclut forcément les éléments constitutifs de l'autre"
+        },
+        {
+          "id": "b",
+          "label": "L'une des qualifications est la suite logique de l'autre"
+        },
+        {
+          "id": "c",
+          "label": "L'une est un élément constitutif ou une circonstance aggravante de l'autre"
+        },
+        {
+          "id": "d",
+          "label": "L'une est une qualification spéciale par rapport à l'autre"
+        },
+        {
+          "id": "e",
+          "label": "Les deux qualifications protègent des valeurs sociales différentes"
+        },
+        {
+          "id": "f",
+          "label": "L'une des qualifications est punie moins sévèrement que l'autre"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    "explanation": "Le cumul est écarté pour les qualifications incompatibles (contradictoires, subséquentes, superposées) et quand l'une est spéciale par rapport à l'autre. Des valeurs sociales différentes justifiaient au contraire le cumul (Ben Haddadi), et la plus haute expression pénale n'était qu'un critère de choix sous l'ancienne règle de l'unicité : ce ne sont pas des exceptions au cumul.",
+    "hint": "Distingue ce qui rend deux qualifications inconciliables de ce qui servait seulement, avant 2021, à justifier le cumul ou à choisir entre elles.",
+    "concepts": [
+      "exceptions-cumul-qualifications",
+      "qualifications-contradictoires",
+      "qualifications-subsequentes",
+      "qualifications-superposees",
+      "specialia-generalibus"
+    ],
+    "source": "Notes du CM (2e prise de notes), p. 27"
+  },
+  {
+    "chapterSlug": "qualification-infraction",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Depuis le revirement de 2021, un même fait est qualifié de deux délits, chacun puni d'emprisonnement. Que peut prononcer le juge ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une seule peine d'emprisonnement, dans la limite du maximum le plus élevé"
+        },
+        {
+          "id": "b",
+          "label": "Les deux peines d'emprisonnement, qui s'additionnent"
+        },
+        {
+          "id": "c",
+          "label": "Une seule peine d'emprisonnement, dans la limite du maximum le plus faible"
+        },
+        {
+          "id": "d",
+          "label": "Une seule peine, et une seule qualification inscrite au casier"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Le cumul des qualifications n'est pas un cumul des peines : le juge reste lié par le cumul plafonné (art. 132-3), et ne prononce qu'une peine de même nature dans la limite du maximum légal le plus élevé. Les peines ne s'additionnent pas, sauf les amendes contraventionnelles. En revanche, toutes les qualifications retenues sont inscrites au casier judiciaire.",
+    "hint": "Le cours prévoit des garanties contre l'excès de cumul : pense à la règle déjà vue pour le concours réel.",
+    "concepts": [
+      "garanties-exces-cumul",
+      "cumul-plafonne"
+    ],
+    "source": "Notes du CM (2e prise de notes), p. 24 et 26"
+  },
+  {
+    "chapterSlug": "qualification-infraction",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Léo vole un scooter, puis le garde chez lui. Depuis le revirement du 15 décembre 2021, il peut être déclaré coupable à la fois de vol et de recel de ce scooter.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Le cumul est devenu le principe, mais les qualifications subséquentes restent une exception : la détention de la chose volée est la suite logique du vol, et le recel suppose une infraction d'origine commise par autrui. Léo ne peut être déclaré coupable que de vol. L'obstacle vient de la logique, pas de ne bis in idem.",
+    "hint": "Le revirement a posé un principe, mais il en a aussi gardé des exceptions : regarde le rapport entre les deux qualifications.",
+    "concepts": [
+      "exceptions-cumul-qualifications",
+      "qualifications-subsequentes"
+    ],
+    "source": "Notes du CM (2e prise de notes), p. 27"
+  },
+  {
+    "chapterSlug": "qualification-infraction",
     "type": "CASE_STUDY",
     "difficulty": 3,
     "points": 3,
@@ -1883,7 +2053,7 @@
         }
       ]
     },
-    "explanation": "Q1 : plusieurs faits distincts commis avant une condamnation définitive forment un concours réel (art. 132-2) : autant d'infractions que de faits, les peines de même nature étant plafonnées (art. 132-3). Q2 : la remise de fonds obtenue par de faux documents est l'exemple du cours de concours idéal ; l'arrêt du 15 décembre 2021 admet précisément le cumul de l'usage de faux et de l'escroquerie. Q3 : sous la règle de l'unicité, vol et recel étaient des qualifications subséquentes : la détention de la chose volée est la conséquence logique du vol, et le voleur n'est jamais receleur (arrêt du 22 janvier 1948). Q4 : les coups sont constitutifs de violences et aggravent le vol : superposition d'aggravation ; sous la règle de l'unicité, on retenait le vol aggravé et on excluait les violences. Pour Q3 et Q4, les notes s'arrêtent avant les exceptions au cumul admises depuis 2021 : elles ne disent pas si ces incompatibilités subsistent. Q5 : le concours réel suppose que l'infraction soit commise avant que l'auteur ait été définitivement condamné pour une autre.",
+    "explanation": "Q1 : plusieurs faits distincts commis avant une condamnation définitive forment un concours réel (art. 132-2) : autant d'infractions que de faits, les peines de même nature étant plafonnées (art. 132-3). Q2 : la remise de fonds obtenue par de faux documents est l'exemple du cours de concours idéal ; l'arrêt du 15 décembre 2021 admet précisément le cumul de l'usage de faux et de l'escroquerie. Q3 : sous la règle de l'unicité, vol et recel étaient des qualifications subséquentes : la détention de la chose volée est la conséquence logique du vol, et le voleur n'est jamais receleur (arrêt du 22 janvier 1948). Q4 : les coups sont constitutifs de violences et aggravent le vol : superposition d'aggravation ; sous la règle de l'unicité, on retenait le vol aggravé et on excluait les violences. Depuis 2021, ces qualifications incompatibles (subséquentes pour Q3, superposées pour Q4) restent des exceptions au cumul : la solution est la même. Q5 : le concours réel suppose que l'infraction soit commise avant que l'auteur ait été définitivement condamné pour une autre.",
     "hint": "Compte d'abord les faits, puis, pour chaque fait, regarde le rapport entre les qualifications possibles.",
     "concepts": [
       "concours-reel",
@@ -1892,7 +2062,7 @@
       "qualifications-subsequentes",
       "qualifications-superposees"
     ],
-    "source": "Notes du CM, p. 64-70"
+    "source": "Notes du CM, p. 64-70 ; 2e prise de notes, p. 26-27"
   },
   {
     "chapterSlug": "qualification-infraction",
@@ -1901,7 +2071,7 @@
     "points": 4,
     "prompt": "Cas pratique. Malik transporte une grenade dans sa voiture jusqu'à un bar, puis la lance à l'intérieur pour détruire l'établissement et tuer le patron, qu'il déteste. Le bar est endommagé ; le patron, blessé, survit. Le lendemain, avant toute condamnation, Malik vole un téléphone dans un magasin. Le parquet envisage de le poursuivre pour transport d'engin explosif, tentative d'assassinat, destruction ou dégradation d'un bien et vol. Quelles qualifications peuvent être retenues ? Pour le jet de grenade, compare la solution sous la règle de l'unicité, appliquée avant le 15 décembre 2021, et depuis cet arrêt. Rédige un plan détaillé de ta résolution.",
     "payload": {
-      "modelAnswer": "Introduction : rappeler les faits (le transport et le jet de la grenade, puis le vol du téléphone) ; qualifier juridiquement la situation (plusieurs faits distincts commis avant toute condamnation, et un fait unique, le jet de grenade, susceptible de plusieurs qualifications) ; poser le problème : faut-il retenir toutes les qualifications visées par le parquet, ou seulement certaines ? Annoncer qu'on distingue le concours réel, réglé par la loi, du concours idéal, réglé par la jurisprudence.\n\nI. Des faits distincts : un concours réel\nA. Le principe du cumul des infractions. Règle : art. 132-2 C. pén., il y a concours réel lorsqu'une infraction est commise avant une condamnation définitive pour une autre ; autant d'infractions que de faits. Application : le vol du téléphone, fait distinct commis avant toute condamnation, s'ajoute aux qualifications du jet de grenade.\nB. Une exception : l'infraction moyen. Règle : quand une infraction n'est que le moyen d'en commettre une autre, seule l'infraction fin est retenue (Crim., 14 novembre 2019 : transport d'explosifs écarté, seules les tentatives d'assassinat et de destruction retenues). Application : le transport de la grenade n'est qu'une opération préalable nécessaire au jet ; il ne devrait pas être retenu. Peine : cumul plafonné (art. 132-3), les peines de même nature ne s'additionnent pas, une seule est prononcée dans la limite du maximum légal le plus élevé.\n\nII. Le jet de grenade : un concours idéal\nA. Sous la règle de l'unicité, avant le 15 décembre 2021. Règle : un fait unique, une seule qualification (Ortolan ; Crim., 3 décembre 1931, ne bis in idem) ; l'unicité était absolue pour les qualifications incompatibles (contradictoires, subséquentes, superposées), relative pour les qualifications compatibles, qui pouvaient se cumuler (Crim., 19 mars 1996), notamment quand l'auteur visait intentionnellement plusieurs valeurs (Crim., 3 mars 1960, Ben Haddadi : jet de grenade dans un bar, assassinat et destruction cumulés). Application : tentative d'assassinat et dégradation du bar ne sont ni contradictoires, ni subséquentes, ni superposées ; Malik voulait tuer le patron (la vie) et détruire le bar (la propriété) : les faits sont très proches de Ben Haddadi, le cumul était admis. Nuance : le critère de l'unicité d'action (Crim., 26 octobre 2016 : une même action, une seule intention coupable) aurait pu conduire à une seule déclaration de culpabilité, d'où l'imprévisibilité reprochée à cette jurisprudence.\nB. Depuis le revirement du 15 décembre 2021. Règle : en cas de concours idéal, le cumul des qualifications est le principe, l'interdiction de cumuler étant réservée à certaines hypothèses ; les notes s'arrêtent avant le détail de ces exceptions. Application : le cumul, déjà admis sous l'ancienne règle pour des faits semblables, devient le principe : tentative d'assassinat et destruction ou dégradation du bar peuvent être retenues ensemble, sans qu'on puisse, d'après le cours, invoquer une exception.\n\nConclusion : Malik peut être poursuivi pour tentative d'assassinat et destruction ou dégradation d'un bien (concours idéal, cumul, avant comme après 2021) et pour vol (concours réel) ; le transport d'explosifs, simple moyen, est écarté. Les peines de même nature sont plafonnées au maximum le plus élevé.",
+      "modelAnswer": "Introduction : rappeler les faits (le transport et le jet de la grenade, puis le vol du téléphone) ; qualifier juridiquement la situation (plusieurs faits distincts commis avant toute condamnation, et un fait unique, le jet de grenade, susceptible de plusieurs qualifications) ; poser le problème : faut-il retenir toutes les qualifications visées par le parquet, ou seulement certaines ? Annoncer qu'on distingue le concours réel, réglé par la loi, du concours idéal, réglé par la jurisprudence.\n\nI. Des faits distincts : un concours réel\nA. Le principe du cumul des infractions. Règle : art. 132-2 C. pén., il y a concours réel lorsqu'une infraction est commise avant une condamnation définitive pour une autre ; autant d'infractions que de faits. Application : le vol du téléphone, fait distinct commis avant toute condamnation, s'ajoute aux qualifications du jet de grenade.\nB. Une exception : l'infraction moyen. Règle : quand une infraction n'est que le moyen d'en commettre une autre, seule l'infraction fin est retenue (Crim., 14 novembre 2019 : transport d'explosifs écarté, seules les tentatives d'assassinat et de destruction retenues). Application : le transport de la grenade n'est qu'une opération préalable nécessaire au jet ; il ne devrait pas être retenu. Peine : cumul plafonné (art. 132-3), les peines de même nature ne s'additionnent pas, une seule est prononcée dans la limite du maximum légal le plus élevé.\n\nII. Le jet de grenade : un concours idéal\nA. Sous la règle de l'unicité, avant le 15 décembre 2021. Règle : un fait unique, une seule qualification (Ortolan ; Crim., 3 décembre 1931, ne bis in idem) ; l'unicité était absolue pour les qualifications incompatibles (contradictoires, subséquentes, superposées), relative pour les qualifications compatibles, qui pouvaient se cumuler (Crim., 19 mars 1996), notamment quand l'auteur visait intentionnellement plusieurs valeurs (Crim., 3 mars 1960, Ben Haddadi : jet de grenade dans un bar, assassinat et destruction cumulés). Application : tentative d'assassinat et dégradation du bar ne sont ni contradictoires, ni subséquentes, ni superposées ; Malik voulait tuer le patron (la vie) et détruire le bar (la propriété) : les faits sont très proches de Ben Haddadi, le cumul était admis. Nuance : le critère de l'unicité d'action (Crim., 26 octobre 2016 : une même action, une seule intention coupable) aurait pu conduire à une seule déclaration de culpabilité, d'où l'imprévisibilité reprochée à cette jurisprudence.\nB. Depuis le revirement du 15 décembre 2021. Règle : en cas de concours idéal, le cumul des qualifications est le principe, l'interdiction de cumuler étant réservée aux qualifications incompatibles (contradictoires, subséquentes, superposées) et à la spécialité. Application : le cumul, déjà admis sous l'ancienne règle pour des faits semblables, devient le principe : tentative d'assassinat et destruction ou dégradation du bar peuvent être retenues ensemble, puisqu'elles ne sont ni incompatibles ni dans un rapport de spécialité.\n\nConclusion : Malik peut être poursuivi pour tentative d'assassinat et destruction ou dégradation d'un bien (concours idéal, cumul, avant comme après 2021) et pour vol (concours réel) ; le transport d'explosifs, simple moyen, est écarté. Les peines de même nature sont plafonnées au maximum le plus élevé.",
       "rubric": [
         {
           "id": "c0",
@@ -1926,7 +2096,7 @@
       ]
     },
     "solution": {},
-    "explanation": "Ce plan n'est qu'un exemple d'entraînement, pas un corrigé officiel : d'autres présentations sont possibles, pourvu que chaque qualification visée par le parquet soit examinée avec la règle du cours qui la gouverne. Les notes s'arrêtent avant le détail des exceptions au cumul admises depuis 2021 : la résolution n'en invoque aucune.",
+    "explanation": "Ce plan n'est qu'un exemple d'entraînement, pas un corrigé officiel : d'autres présentations sont possibles, pourvu que chaque qualification visée par le parquet soit examinée avec la règle du cours qui la gouverne. Aucune des exceptions au cumul admises depuis 2021 (qualifications incompatibles, spécialité) ne joue ici : tentative d'assassinat et destruction ne sont ni incompatibles ni dans un rapport de spécialité, puisqu'elles protègent des valeurs différentes (la vie et la propriété).",
     "concepts": [
       "concours-reel",
       "concours-ideal",
@@ -1936,6 +2106,6 @@
       "cumul-des-qualifications",
       "cumul-plafonne"
     ],
-    "source": "Notes du CM, p. 64-70"
+    "source": "Notes du CM, p. 64-70 ; 2e prise de notes, p. 26-27"
   }
 ]
