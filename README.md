@@ -21,7 +21,9 @@ site/                   Publié tel quel sur https://clemino.github.io
 ├── biens/              Droit des biens       │
 ├── contrats/           Droit des contrats    │ générés par moteur/ :
 ├── culture/            Culture générale      │ ne pas modifier à la main
-└── finances/           Finances publiques    ┘
+├── finances/           Finances publiques    │
+├── penal/              Droit pénal           │
+└── relations/          Relations internationales ┘
 moteur/                 Moteur des cours et contenu de chaque matière (courses/<id>/)
 sources/<id>/           Documents d'origine de chaque matière, avec leur version texte
 supabase/               Scripts SQL à lancer dans Supabase
@@ -64,6 +66,8 @@ pnpm publish:course <id>          # écrit la matière dans site/<id>/
 | `site/contrats/` | Droit des contrats, L2 semestre 3 : sources de l'obligation, réforme de 2016, conclusion du contrat, vices du consentement, capacité, contenu et clauses déséquilibrantes, nullité et caducité, force obligatoire, interprétation et imprévision, sanctions de l'inexécution. Les corrigés types servent à s'entraîner : ils ne sont pas officiels. |
 | `site/culture/` | Culture générale, thème « Crises et critiques des démocraties » : populisme, définition du peuple, critiques de la démocratie de Platon à Schmitt, délibération et démocratie libérale, démocratie représentative, partis et civisme. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
 | `site/finances/` | Finances publiques : dépense publique et APU, histoire des finances, État libéral et État providence, principes budgétaires, économie de marché européenne, déficits excessifs, LOLF, structure du budget de l'État, relations financières avec les collectivités. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
+| `site/penal/` | Droit pénal général : histoire et place du droit pénal, sources et hiérarchie des sources, nécessité, prédétermination et interprétation stricte de la loi pénale, application dans le temps et dans l'espace, définition, classifications et qualification de l'infraction. Les notes s'arrêtent au début des éléments constitutifs. Les corrigés types et plans servent à s'entraîner : ils ne sont pas officiels. |
+| `site/relations/` | Relations internationales : vocabulaire et discipline, histoire du XXe siècle jusqu'à l'ère post-américaine, théories réaliste, libérale et marxiste, État, puissance, conflits et frontières, responsabilité internationale, règlement des différends, recours à la force, organisations internationales, États-Unis, Europe et Russie. Les plans de dissertation servent à s'entraîner : ils ne sont pas officiels. |
 
 ## Bibliothèque
 

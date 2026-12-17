@@ -1,0 +1,861 @@
+[
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Selon le cours, qu'est-ce que la responsabilité internationale ?",
+    "payload": { "options": [
+      { "id": "a", "label": "L'obligation de réparer qui naît d'un fait illicite" },
+      { "id": "b", "label": "La condamnation pénale de l'État qui viole le droit" },
+      { "id": "c", "label": "Le droit de riposter par les armes à une violation" },
+      { "id": "d", "label": "L'obligation de saisir la CIJ après une violation" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "La responsabilité internationale est l'obligation de réparer qui pèse sur l'État qui commet une action illicite. Elle est civile, sans dimension pénale : il n'y a pas de condamnation. Et l'État ne peut pas se faire justice lui-même par un conflit armé.",
+    "hint": "Le cours la décrit comme une fonction réparatrice, inscrite dans les relations pacifiques entre États.",
+    "concepts": ["responsabilite-internationale"],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "La responsabilité internationale ne peut être mise en œuvre que devant un juge.",
+    "payload": {},
+    "solution": { "value": false },
+    "explanation": "Faux. À la différence de la responsabilité interne, la responsabilité internationale peut se déployer en dehors de toute action contentieuse. Elle est civile et réparatrice : souvent, la réparation se règle sans tribunal.",
+    "hint": "Le cours la compare à la responsabilité de droit interne et souligne une différence de mise en œuvre.",
+    "concepts": ["responsabilite-civile-non-penale"],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "FILL_BLANK",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Complète la définition du fait internationalement illicite.",
+    "payload": {
+      "template": "L'acte illicite est une action ou une {{a}} qui viole une obligation internationale.",
+      "slots": [{ "id": "a", "width": "md" }]
+    },
+    "solution": { "answers": { "a": ["omission", "inaction"] } },
+    "explanation": "L'acte illicite peut être une action volontaire ou une omission : la Commission du droit international a relevé que l'illicéité peut résulter d'une inaction, et son projet de 2001 retient l'acte illicite par omission.",
+    "hint": "Pense à ce qu'a relevé la Commission du droit international, puis son projet de 2001.",
+    "concepts": ["fait-internationalement-illicite"],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quelles responsabilités les travaux de codification de la Commission du droit international distinguent-ils ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Celle de l'État pour des actions prohibées par le droit international" },
+      { "id": "b", "label": "Celle de l'État pour des actions non prohibées par le droit international" },
+      { "id": "c", "label": "Celle des organisations internationales" },
+      { "id": "d", "label": "Celle, pénale, des dirigeants de l'État fautif" },
+      { "id": "e", "label": "Celle des entreprises privées envers les États" }
+    ] },
+    "solution": { "correct": ["a", "b", "c"] },
+    "explanation": "La CDI distingue trois responsabilités : de l'État pour des actions prohibées, de l'État pour des actions non prohibées, et des organisations internationales. La responsabilité internationale est civile : il n'y a pas de volet pénal. Cette codification n'est pas achevée, car codifier la coutume prend du temps.",
+    "hint": "La responsabilité internationale est civile, et sa codification ne vise pas que l'État.",
+    "concepts": ["codification-responsabilite-cdi"],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Dans quels cas le comportement en cause est-il attribuable à l'État ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Un jugement rendu par un tribunal de cet État" },
+      { "id": "b", "label": "Une loi votée par son parlement" },
+      { "id": "c", "label": "L'acte d'un particulier qui agissait sous son contrôle" },
+      { "id": "d", "label": "L'acte d'un particulier que l'État avait tout fait pour prévenir" },
+      { "id": "e", "label": "L'acte d'un particulier sans aucun lien avec l'État" }
+    ] },
+    "solution": { "correct": ["a", "b", "c"] },
+    "explanation": "L'État répond de tous ses organes : administratifs, judiciaires, législatifs. Le comportement d'un particulier ne lui est pas attribué en principe, sauf s'il agissait sous son contrôle ou si l'État n'a pas pris les mesures nécessaires pour prévenir l'accident. Un État qui a tout fait pour prévenir l'acte n'en répond donc pas.",
+    "hint": "Distingue les organes de l'État, dont il répond toujours, et les personnes privées, pour lesquelles il y a un principe et deux exceptions.",
+    "concepts": ["attribution-fait-etat"],
+    "source": "Notes du CM, p. 49"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque situation à la notion qu'elle illustre.",
+    "payload": {
+      "left": [
+        { "id": "l0", "label": "Un barrage construit par un État pollue le cours d'eau de son voisin" },
+        { "id": "l1", "label": "Le drapeau d'un État est brûlé" },
+        { "id": "l2", "label": "Un État reprend la réclamation de ses ressortissants victimes d'un attentat" },
+        { "id": "l3", "label": "Un État protège ses agents" }
+      ],
+      "right": [
+        { "id": "r0", "label": "Préjudice matériel" },
+        { "id": "r1", "label": "Préjudice moral" },
+        { "id": "r2", "label": "Protection diplomatique" },
+        { "id": "r3", "label": "Protection fonctionnelle" }
+      ]
+    },
+    "solution": { "pairs": { "l0": "r0", "l1": "r1", "l2": "r2", "l3": "r3" } },
+    "explanation": "La pollution s'apprécie en argent : préjudice matériel. Le drapeau brûlé atteint un symbole de l'État : préjudice moral. L'État qui se substitue à ses ressortissants exerce la protection diplomatique ; celui qui protège ses agents, la protection fonctionnelle. Ne pas confondre ressortissants (diplomatique) et agents (fonctionnelle).",
+    "hint": "Le préjudice moral touche l'honneur, la dignité ou les symboles de l'État ; les deux protections se distinguent par la personne protégée.",
+    "concepts": ["prejudice-materiel-moral", "protection-diplomatique", "protection-fonctionnelle"],
+    "source": "Notes du CM, p. 49"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Un dommage transfrontalier causé par une activité peut obliger l'État à réparer, même s'il ne se rattache pas à une violation du droit international.",
+    "payload": {},
+    "solution": { "value": true },
+    "explanation": "Vrai. Le dommage transfrontalier ne se rattache pas forcément à une violation du droit international, mais le droit international prévoit tout de même une obligation de réparation.",
+    "hint": "Le cours présente ce dommage comme un cas particulier d'engagement de la responsabilité, à côté de la violation d'un traité ou d'une coutume.",
+    "concepts": ["dommage-transfrontalier"],
+    "source": "Notes du CM, p. 49"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "L'État A endommage par accident une installation de l'État B. A reconnaît aussitôt les faits et propose une indemnisation, que B accepte. Que dire de la situation ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La responsabilité de A est engagée, sans qu'il y ait de différend" },
+      { "id": "b", "label": "Il y a différend, puisque tout engagement de responsabilité en crée un" },
+      { "id": "c", "label": "La responsabilité de A n'est pas engagée, faute de juge saisi" },
+      { "id": "d", "label": "Il y a différend, car il naît dès que le dommage est causé" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "La responsabilité internationale n'est pas en elle-même la manifestation d'un différend : il n'y en a que si l'État prétendument fautif conteste sa responsabilité ou refuse de réparer. C'est l'image du conducteur qui abîme la voiture de son voisin et s'arrange avec son assureur. Et la responsabilité joue sans juge.",
+    "hint": "Demande-toi ce qui fait naître un différend : le dommage lui-même, ou l'attitude de l'État qui l'a causé ?",
+    "concepts": ["responsabilite-sans-differend", "responsabilite-internationale"],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "engagement-responsabilite",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "La France et le Royaume-Uni ont réclamé à la Libye réparation pour des attentats contre des vols, dont les victimes étaient des particuliers. Quel mécanisme ont-ils mis en œuvre, et pour quel préjudice ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La protection diplomatique, pour un préjudice médiat" },
+      { "id": "b", "label": "La protection fonctionnelle, pour un préjudice immédiat" },
+      { "id": "c", "label": "La protection diplomatique, pour un préjudice immédiat" },
+      { "id": "d", "label": "La protection fonctionnelle, pour un préjudice médiat" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Les victimes sont des particuliers : le préjudice atteint d'abord les ressortissants, il est médiat. En se substituant à eux, la France et le Royaume-Uni exercent la protection diplomatique et agissent en leur propre nom. La protection fonctionnelle concerne les agents de l'État, pas de simples passagers.",
+    "hint": "Regarde qui sont les victimes directes : des agents de l'État, ou ses ressortissants ?",
+    "concepts": ["protection-diplomatique", "prejudice-materiel-moral"],
+    "source": "Notes du CM, p. 49"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Quel mode de réparation a la priorité en droit international ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La restitutio in integrum" },
+      { "id": "b", "label": "L'indemnisation en argent" },
+      { "id": "c", "label": "La sanction des dirigeants" },
+      { "id": "d", "label": "La contre-mesure de la victime" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "L'objectif est la remise en état, qui restaure la situation antérieure à l'acte illicite : la restitutio in integrum a la priorité. L'indemnisation n'intervient que lorsque cette remise en état est impossible.",
+    "hint": "La réparation cherche d'abord à revenir à la situation d'avant l'acte illicite.",
+    "concepts": ["restitutio-in-integrum"],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "La responsabilité internationale a une fonction punitive : elle sanctionne l'État fautif.",
+    "payload": {},
+    "solution": { "value": false },
+    "explanation": "Faux. La responsabilité internationale n'est pas une sanction : elle n'a pas de fonction punitive, elle vise à réparer le préjudice subi.",
+    "hint": "Le cours l'analyse, dans ses effets, comme une obligation secondaire née de la violation d'une règle.",
+    "concepts": ["obligation-secondaire-reparation"],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque notion à sa définition.",
+    "payload": {
+      "left": [
+        { "id": "l0", "label": "Rétorsion" },
+        { "id": "l1", "label": "Représailles" },
+        { "id": "l2", "label": "Contre-mesure verticale" },
+        { "id": "l3", "label": "Contre-mesure horizontale" }
+      ],
+      "right": [
+        { "id": "r0", "label": "Mesure inamicale mais licite, qui marque un désaccord" },
+        { "id": "r1", "label": "Mesure en principe illicite, prise pour faire cesser l'illicite d'autrui" },
+        { "id": "r2", "label": "Mesure prise par un État à la demande d'une organisation internationale" },
+        { "id": "r3", "label": "Mesure prise par un État contre un autre, sous un régime de réciprocité" }
+      ]
+    },
+    "solution": { "pairs": { "l0": "r0", "l1": "r1", "l2": "r2", "l3": "r3" } },
+    "explanation": "La rétorsion est licite (rappel d'un ambassadeur) ; les représailles sont en principe contraires au droit international, mais visent à inciter l'État fautif à changer de comportement. Les contre-mesures verticales sont des sanctions décidées par une organisation (ONU contre l'Irak en 1990) ; les horizontales vont d'État à État, sous réciprocité.",
+    "hint": "Deux couples : licite ou illicite, puis qui en a l'initiative.",
+    "concepts": ["retorsion", "represailles", "contre-mesures-verticales-horizontales"],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la phrase sur les deux niveaux d'obligations.",
+    "payload": {
+      "template": "Celui qui ne respecte pas une obligation {{a}} du droit international doit réparer le préjudice : c'est l'obligation {{b}} de réparation.",
+      "slots": [{ "id": "a", "width": "md" }, { "id": "b", "width": "md" }]
+    },
+    "solution": { "answers": { "a": ["primaire"], "b": ["secondaire"] } },
+    "explanation": "La règle que l'État devait respecter est l'obligation primaire ; sa violation fait naître une obligation secondaire, celle de réparer. La responsabilité internationale s'analyse dans ses effets comme cette obligation secondaire.",
+    "hint": "La jurisprudence distingue la règle violée de l'obligation qui naît de sa violation.",
+    "concepts": ["obligation-secondaire-reparation"],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon la Cour internationale de justice, le préjudice réparable comprend aussi des préjudices immatériels et environnementaux.",
+    "payload": {},
+    "solution": { "value": true },
+    "explanation": "Vrai. La CIJ considère que le préjudice ne se limite pas aux pertes matérielles : il comprend les préjudices immatériels ou environnementaux, calculés selon les règles du droit international.",
+    "hint": "Le cours cite la CIJ pour dire que le préjudice ne se limite pas à un certain type de pertes.",
+    "concepts": ["indemnisation-internationale"],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Pour la doctrine majoritaire, quelles mesures sont des contre-mesures ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Les représailles seulement" },
+      { "id": "b", "label": "Les rétorsions seulement" },
+      { "id": "c", "label": "Les rétorsions et les représailles" },
+      { "id": "d", "label": "Les sanctions de l'ONU seulement" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Pour la doctrine majoritaire, seules les représailles, mesures en principe illicites, sont des contre-mesures. C'est une partie minoritaire de la doctrine qui y range aussi les rétorsions, mesures licites.",
+    "hint": "La doctrine se divise : la majorité retient une conception étroite, la minorité une conception large.",
+    "concepts": ["represailles", "retorsion"],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "À quoi servent les contre-mesures, selon le cours ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Éviter l'usage de la force" },
+      { "id": "b", "label": "Pallier l'absence d'exécution forcée" },
+      { "id": "c", "label": "Attirer l'attention de la communauté internationale" },
+      { "id": "d", "label": "Punir l'État fautif pour l'exemple" },
+      { "id": "e", "label": "Remplacer un jugement de la CIJ" }
+    ] },
+    "solution": { "correct": ["a", "b", "c"] },
+    "explanation": "Les contre-mesures évitent l'usage de la force, pallient l'absence d'exécution forcée (il n'y a pas de police internationale) et attirent l'attention de la communauté internationale sur l'État fautif. Elles ne punissent pas : elles visent à faire cesser le comportement illicite.",
+    "hint": "Pense à l'anarchie de la société internationale : sans police, comment amener un État à changer de comportement ?",
+    "concepts": ["contre-mesures"],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Quelles conditions ou limites encadrent une contre-mesure licite ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Elle riposte à un comportement illicite antérieur" },
+      { "id": "b", "label": "Elle suit une demande de cessation de l'illicite" },
+      { "id": "c", "label": "Elle est proportionnée au préjudice subi" },
+      { "id": "d", "label": "Elle n'est que provisoire" },
+      { "id": "e", "label": "Elle peut prendre la forme d'une riposte armée limitée" },
+      { "id": "f", "label": "Elle a été autorisée au préalable par la CIJ" }
+    ] },
+    "solution": { "correct": ["a", "b", "c", "d"] },
+    "explanation": "La contre-mesure doit riposter à un comportement antérieur, après une demande préalable de cessation ; la proportionnalité en est l'exigence fondamentale, et la CDI la veut provisoire. Le recours unilatéral à la force armée est interdit par principe, et aucune autorisation d'un juge n'est exigée.",
+    "hint": "Distingue les conditions préalables à la riposte et les limites qui l'encadrent.",
+    "concepts": ["conditions-liceite-contre-mesures", "proportionnalite-contre-mesures"],
+    "source": "Notes du CM, p. 51-52"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "ORDERING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Remets dans l'ordre les étapes d'une contre-mesure licite.",
+    "payload": { "items": [
+      { "id": "i2", "label": "L'État fautif refuse de cesser son comportement" },
+      { "id": "i0", "label": "Un État commet un fait illicite" },
+      { "id": "i4", "label": "La contre-mesure prend fin" },
+      { "id": "i1", "label": "L'État lésé demande la cessation de l'illicite" },
+      { "id": "i3", "label": "L'État lésé prend une contre-mesure proportionnée" }
+    ] },
+    "solution": { "order": ["i0", "i1", "i2", "i3", "i4"] },
+    "explanation": "La contre-mesure est une riposte : il faut d'abord un fait illicite, puis une demande préalable de cessation. Si l'État fautif refuse, l'État lésé peut riposter de façon proportionnée, et la contre-mesure, provisoire, prend fin.",
+    "hint": "Une riposte suppose un comportement antérieur, et l'État lésé doit d'abord s'adresser à l'État fautif.",
+    "concepts": ["conditions-liceite-contre-mesures"],
+    "source": "Notes du CM, p. 50-52"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Une tapisserie historique prêtée à un État est détruite par la faute de celui-ci. Quelle réparation reste possible ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Une indemnisation, en partie symbolique" },
+      { "id": "b", "label": "Une restitutio in integrum par une copie" },
+      { "id": "c", "label": "Aucune, car le dommage est irréparable" },
+      { "id": "d", "label": "Une sanction pénale de l'État fautif" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "La destruction d'un patrimoine historique, comme celle de la tapisserie de Bayeux évoquée en cours, est irréparable : la remise en état est impossible. La réparation prend alors la forme d'une indemnisation, qui compense, de façon symbolique, l'impossibilité de rétablir la situation antérieure. Irréparable ne veut pas dire sans réparation.",
+    "hint": "Quand la remise en état est impossible, la réparation change de forme.",
+    "concepts": ["indemnisation-internationale", "restitutio-in-integrum"],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "L'État A relève ses droits de douane en violation d'un traité. L'État B lui demande de cesser ; A refuse. B bombarde alors un entrepôt douanier de A. La riposte de B est-elle licite ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Oui, car B a demandé la cessation avant de riposter" },
+      { "id": "b", "label": "Non, car le recours unilatéral à la force est interdit" },
+      { "id": "c", "label": "Oui, car toute riposte à un illicite est permise" },
+      { "id": "d", "label": "Non, car B devait d'abord saisir la Cour internationale de justice" }
+    ] },
+    "solution": { "correct": ["b"] },
+    "explanation": "B a bien riposté à un illicite antérieur après une demande de cessation, mais certaines contre-mesures sont interdites par principe : le recours unilatéral à la force armée. La riposte est aussi disproportionnée à une hausse de droits de douane. Le respect des conditions préalables ne suffit donc pas, et aucun juge n'avait à être saisi d'abord.",
+    "hint": "Les conditions préalables sont remplies ; regarde maintenant la nature de la mesure choisie.",
+    "concepts": ["proportionnalite-contre-mesures", "contre-mesures"],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une contre-mesure proportionnée, prise après une demande de cessation restée vaine, peut être maintenue sans limite de durée.",
+    "payload": {},
+    "solution": { "value": false },
+    "explanation": "Faux. Selon la Commission du droit international de l'ONU, les contre-mesures ne peuvent être que provisoires : les États ne sont pas autorisés à se faire justice n'importe comment.",
+    "hint": "La Commission du droit international pose une limite dans le temps.",
+    "concepts": ["conditions-liceite-contre-mesures"],
+    "source": "Notes du CM, p. 52"
+  },
+  {
+    "chapterSlug": "effets-contre-mesures",
+    "type": "WRITING",
+    "difficulty": 3,
+    "points": 4,
+    "prompt": "« La responsabilité internationale suffit-elle à tempérer l'anarchie de la société internationale ? » Rédige un plan détaillé de dissertation.",
+    "payload": {
+      "modelAnswer": "Introduction : l'anarchie désigne l'absence de pouvoir central entre États ; l'école anglaise voit la société internationale organisée spontanément par la force et volontairement par le droit. La responsabilité internationale est l'obligation de réparer née d'un fait illicite : une notion coutumière, civile et non pénale, dont la codification par la Commission du droit international reste inachevée. Problématique : faute de juge obligatoire et de police, la responsabilité suffit-elle à soumettre les États au droit ?\n\nI. Un mécanisme qui soumet l'État au droit\nA. Un engagement largement ouvert : fait illicite par action ou par omission, violation d'un traité ou d'une coutume ; attribution de tous les organes (administratifs, judiciaires, législatifs) et des particuliers sous contrôle de l'État ou faute de prévention ; dommage transfrontalier réparable même sans violation ; préjudice matériel et moral (honneur, symboles) ; protection diplomatique (France et Royaume-Uni contre la Libye).\nB. Des effets réparateurs et pacificateurs : double obligation de cesser et de réparer ; obligation secondaire née de la violation de l'obligation primaire, sans fonction punitive ; priorité à la restitutio in integrum, puis indemnisation, qui couvre aussi les préjudices immatériels et environnementaux (CIJ) ; responsabilité qui joue sans juge et sans différend quand l'État répare.\n\nII. Un mécanisme qui dépend des États eux-mêmes\nA. Une exécution horizontale : pas de police internationale ; l'État qui refuse de reconnaître sa responsabilité s'expose aux rétorsions (mesures licites) et aux représailles (mesures en principe illicites) ; contre-mesures verticales (ONU contre l'Irak, 1990) ou horizontales sous réciprocité (avoirs iraniens bloqués par les États-Unis, 1979) ; un risque d'escalade.\nB. Un encadrement qui ramène au règlement pacifique : riposte à un illicite antérieur, demande préalable de cessation, proportionnalité, caractère provisoire, interdiction de la force armée et respect des droits fondamentaux ; relais par le chapitre VI de la Charte, qui engage les États à régler pacifiquement leurs différends.\n\nConclusion : la responsabilité tempère l'anarchie sans la supprimer ; elle repose sur la bonne volonté des États et sur des contre-mesures encadrées, d'où l'importance des modes de règlement pacifique des différends.",
+      "rubric": [
+        { "id": "c0", "label": "L'introduction définit l'anarchie et la responsabilité internationale (obligation de réparer, civile, coutumière)" },
+        { "id": "c1", "label": "Les conditions d'engagement (fait illicite, attribution, préjudice) et les effets (cesser, réparer, restitutio in integrum puis indemnisation) sont exposés exactement" },
+        { "id": "c2", "label": "Les contre-mesures et leurs limites (proportionnalité, provisoire, pas de force armée) montrent la dimension horizontale de l'exécution" },
+        { "id": "c3", "label": "Le plan répond à la question « suffit-elle » au lieu de réciter le cours" }
+      ]
+    },
+    "solution": {},
+    "explanation": "Ce plan n'est qu'un exemple d'entraînement, pas un corrigé officiel : d'autres plans sont possibles, pourvu qu'ils répondent à la question.",
+    "concepts": ["responsabilite-internationale", "contre-mesures", "conditions-liceite-contre-mesures"],
+    "source": "Notes du CM, p. 47-52"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Qu'est-ce qu'un différend international, selon le cours ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Une demande d'un État qui se heurte au refus manifeste d'un autre" },
+      { "id": "b", "label": "Tout dommage qu'un État cause à un autre, volontairement ou non" },
+      { "id": "c", "label": "Toute violation d'un traité, même reconnue et aussitôt réparée" },
+      { "id": "d", "label": "Un affrontement armé entre deux ou plusieurs États souverains, quel qu'en soit le motif" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Le différend est un désaccord né de ce qu'un État demande à un autre d'adopter un comportement et se heurte à son refus ; la CIJ précise que la réclamation doit se heurter au refus manifeste de l'autre. Un dommage reconnu et réparé ne crée pas de différend.",
+    "hint": "Le droit international préfère ce mot à celui de litige ; il suppose une réclamation et une réaction de l'autre État.",
+    "concepts": ["differend-international"],
+    "source": "Notes du CM, p. 52"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MCQ_MULTI",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Lesquels de ces moyens de règlement sont des moyens traditionnels, relevant de la voie diplomatique ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La négociation" },
+      { "id": "b", "label": "L'enquête" },
+      { "id": "c", "label": "La médiation" },
+      { "id": "d", "label": "La conciliation" },
+      { "id": "e", "label": "L'arbitrage" },
+      { "id": "f", "label": "Le recours à la CIJ" }
+    ] },
+    "solution": { "correct": ["a", "b", "c", "d"] },
+    "explanation": "L'article 33, paragraphe 1, de la Charte cite parmi les moyens traditionnels la négociation, l'enquête, la médiation et la conciliation : ils se déroulent sans juridiction. L'arbitrage et le juge relèvent de la voie juridictionnelle, exceptionnelle, car ils disent le droit par une décision obligatoire.",
+    "hint": "Les moyens traditionnels se déroulent sans intervention d'une juridiction.",
+    "concepts": ["article-33-charte", "voie-diplomatique-juridictionnelle"],
+    "source": "Notes du CM, p. 52-53"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Dans les moyens traditionnels de règlement, les propositions d'accord faites aux parties ne sont jamais obligatoires.",
+    "payload": {},
+    "solution": { "value": true },
+    "explanation": "Vrai. C'est l'un des deux points communs des moyens traditionnels : l'intervention d'un tiers suppose l'accord préalable des parties, et les propositions d'accord ne sont jamais obligatoires. Les parties gardent le dernier mot.",
+    "hint": "Le cours relève deux points communs aux moyens traditionnels : l'un tient à l'entrée du tiers, l'autre à la portée de ses propositions.",
+    "concepts": ["voie-diplomatique-juridictionnelle"],
+    "source": "Notes du CM, p. 53"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la phrase sur la rareté de la voie juridictionnelle.",
+    "payload": {
+      "template": "La Cour internationale de justice, qui fonctionne depuis {{a}}, a rendu à peine plus de {{b}} arrêts.",
+      "slots": [{ "id": "a", "width": "sm" }, { "id": "b", "width": "sm" }]
+    },
+    "solution": { "answers": { "a": ["1946"], "b": ["120", "cent vingt"] } },
+    "explanation": "La CIJ fonctionne depuis 1946 et n'a rendu qu'un peu plus de 120 arrêts : la voie juridictionnelle est exceptionnelle, la voie diplomatique la plus courante. Attention : la Cour est créée en 1945, avec l'ONU, mais elle commence à fonctionner l'année suivante.",
+    "hint": "La Cour commence à fonctionner l'année qui suit la création de l'ONU ; ses arrêts sont rares au regard de sa longévité.",
+    "concepts": ["voie-diplomatique-juridictionnelle"],
+    "source": "Notes du CM, p. 52"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque moyen de règlement à ce que fait le tiers ou l'organe.",
+    "payload": {
+      "left": [
+        { "id": "l0", "label": "Bons offices" },
+        { "id": "l1", "label": "Médiation" },
+        { "id": "l2", "label": "Enquête internationale" },
+        { "id": "l3", "label": "Conciliation" }
+      ],
+      "right": [
+        { "id": "r0", "label": "Il rapproche les parties sans toucher au fond" },
+        { "id": "r1", "label": "Il s'implique et propose les bases du règlement" },
+        { "id": "r2", "label": "Il établit la matérialité des faits, sans décider" },
+        { "id": "r3", "label": "Il établit les faits puis propose un arrangement" }
+      ]
+    },
+    "solution": { "pairs": { "l0": "r0", "l1": "r1", "l2": "r2", "l3": "r3" } },
+    "explanation": "Bons offices : un entremetteur qui offre un terrain neutre sans s'inviter sur le fond. Médiation : le tiers propose les bases d'un règlement. Enquête : une commission établit les faits, sans pouvoir de décision. Conciliation : un organe établit les faits puis propose les termes d'un arrangement, non obligatoire.",
+    "hint": "Classe-les selon que le tiers touche ou non au fond, et selon qu'il s'arrête aux faits ou propose une solution.",
+    "concepts": ["bons-offices", "mediation-internationale", "enquete-internationale", "conciliation-internationale"],
+    "source": "Notes du CM, p. 54-55"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Une négociation qui n'aboutit pas reste utile, car elle permet de préciser les raisons du différend.",
+    "payload": {},
+    "solution": { "value": true },
+    "explanation": "Vrai. La négociation directe est la première étape, préalable à tout autre mode de règlement. Même sans accord, les raisons du différend y sont précisées et pourront servir dans les autres modes de règlement.",
+    "hint": "Le cours en fait la phase préalable à tous les autres modes : ce qu'elle produit peut leur resservir.",
+    "concepts": ["negociation-internationale"],
+    "source": "Notes du CM, p. 53"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon le cours, quel moyen Jimmy Carter a-t-il mis en œuvre entre l'Égypte et Israël à Camp David, où l'accord est signé en 1978 ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Une médiation" },
+      { "id": "b", "label": "Des bons offices" },
+      { "id": "c", "label": "Une conciliation" },
+      { "id": "d", "label": "Une enquête" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Le président américain ne se contente pas d'offrir un terrain neutre : il s'implique dans les négociations et propose les bases du règlement. C'est une médiation. Les bons offices, plus modestes, rendent seulement la rencontre possible, sans toucher au fond.",
+    "hint": "Le tiers ne s'est pas contenté d'organiser la rencontre.",
+    "concepts": ["mediation-internationale"],
+    "source": "Notes du CM, p. 54"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque convention à l'article qui y prévoit la conciliation.",
+    "payload": {
+      "left": [
+        { "id": "l0", "label": "Convention de Montego Bay de 1982 sur le droit de la mer" },
+        { "id": "l1", "label": "Convention de Vienne sur le droit des traités" },
+        { "id": "l2", "label": "Pacte relatif aux droits civils et politiques" }
+      ],
+      "right": [
+        { "id": "r0", "label": "Article 284" },
+        { "id": "r1", "label": "Article 66" },
+        { "id": "r2", "label": "Article 42" }
+      ]
+    },
+    "solution": { "pairs": { "l0": "r0", "l1": "r1", "l2": "r2" } },
+    "explanation": "De plus en plus de conventions prévoient la conciliation : l'article 284 de la Convention de Montego Bay, l'article 66 de la Convention de Vienne sur le droit des traités et l'article 42 du Pacte relatif aux droits civils et politiques. Le résultat proposé reste non contraignant.",
+    "hint": "La convention sur le droit de la mer, très longue, porte le numéro d'article le plus élevé.",
+    "concepts": ["conciliation-internationale"],
+    "source": "Notes du CM, p. 56"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Un État assiste à toutes les réunions de négociation, mais refuse d'envisager la moindre modification de sa position. Remplit-il son obligation ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Non, il mène une négociation purement formelle" },
+      { "id": "b", "label": "Oui, il a participé à tous les pourparlers" },
+      { "id": "c", "label": "Oui, car aucun État n'est jamais tenu de négocier avec un autre" },
+      { "id": "d", "label": "Non, car il aurait dû accepter une médiation" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Les juridictions internationales imposent de négocier de bonne foi : écouter les arguments des autres parties et accepter la possibilité d'adapter son comportement. Camper sur sa position sans envisager aucune modification est une négociation formelle, qui ne suffit pas. Être présent ne suffit donc pas, et rien n'oblige à accepter un médiateur.",
+    "hint": "Les juridictions internationales exigent plus qu'une présence à la table.",
+    "concepts": ["negociation-bonne-foi"],
+    "source": "Notes du CM, p. 53"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Les États A et B ont rompu leurs relations diplomatiques. L'État C, qui a accepté de défendre les intérêts de A, transmet ses demandes à B. Quel est le rôle de C ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Il défend les intérêts de A, sans être médiateur" },
+      { "id": "b", "label": "Il est médiateur, puisqu'il intervient entre deux États" },
+      { "id": "c", "label": "Il est conciliateur, chargé d'établir les faits" },
+      { "id": "d", "label": "Il offre ses bons offices sur un terrain neutre" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Après une rupture des relations diplomatiques, la négociation peut passer par des missions spéciales ou par un État tiers qui a accepté de défendre les intérêts de l'un des États. Ce n'est pas une médiation : C ne propose pas de solution et n'est pas neutre, il défend les intérêts de A.",
+    "hint": "Un médiateur est impartial ; demande-toi pour le compte de qui agit C.",
+    "concepts": ["negociation-internationale", "mediation-internationale"],
+    "source": "Notes du CM, p. 53"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "La conciliation est un procédé juridictionnel : l'organe de conciliation tranche le différend par une décision obligatoire.",
+    "payload": {},
+    "solution": { "value": false },
+    "explanation": "Faux. La conciliation est un procédé diplomatique hybride, juridique mais pas juridictionnel : l'organe établit les faits et propose un arrangement que les parties restent libres d'accepter ou non. C'est le stade ultime avant l'intervention du juge, pas le juge lui-même.",
+    "hint": "Le cours la place juste avant l'intervention du juge et la qualifie d'hybride.",
+    "concepts": ["conciliation-internationale"],
+    "source": "Notes du CM, p. 55"
+  },
+  {
+    "chapterSlug": "moyens-traditionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un médiateur, allié de longue date de l'une des parties, humilie publiquement le représentant de l'autre partie lors d'une rencontre. Quelle conséquence le cours en tire-t-il ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La solution proposée a peu de chances d'être acceptée" },
+      { "id": "b", "label": "La partie humiliée doit accepter la solution proposée" },
+      { "id": "c", "label": "Le médiateur devient arbitre et tranche le différend" },
+      { "id": "d", "label": "Aucune, car seul le résultat de la médiation compte" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Le médiateur est soumis à un principe d'impartialité : sans lui, la solution proposée a peu de chances d'être acceptée par l'une des parties. L'humiliation infligée par Donald Trump au président ukrainien peut se lire comme une rupture de cette impartialité ; d'où la tendance à confier la médiation à des personnalités indépendantes. La solution n'est de toute façon jamais obligatoire.",
+    "hint": "La médiation repose sur la confiance des deux parties envers le tiers.",
+    "concepts": ["impartialite-mediateur"],
+    "source": "Notes du CM, p. 55"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Combien de juges compte la Cour internationale de justice, et pour quelle durée sont-ils élus ?",
+    "payload": { "options": [
+      { "id": "a", "label": "15 juges élus pour 9 ans" },
+      { "id": "b", "label": "9 juges élus pour 15 ans" },
+      { "id": "c", "label": "15 juges élus pour 6 ans" },
+      { "id": "d", "label": "12 juges élus pour 9 ans" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "La CIJ compte 15 magistrats élus pour 9 ans, renouvelés par tiers tous les 3 ans pour garder la cohérence de la jurisprudence. Le piège inverse les deux chiffres.",
+    "hint": "Le mandat est long, pour garder la cohérence de la jurisprudence.",
+    "concepts": ["election-juges-cij"],
+    "source": "Notes du CM, p. 59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "En matière contentieuse, la Cour internationale de justice ne peut être saisie que par des États.",
+    "payload": {},
+    "solution": { "value": true },
+    "explanation": "Vrai. Au contentieux, la CIJ ne peut être saisie que par des États, qui doivent en outre avoir accepté sa compétence. Un particulier ou une entreprise ne peut pas la saisir, alors qu'une entreprise peut être partie à un arbitrage contre un État.",
+    "hint": "Le cours réserve la saisine contentieuse à une catégorie de sujets du droit international.",
+    "concepts": ["saisine-cij"],
+    "source": "Notes du CM, p. 59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "De quelle juridiction la Cour internationale de justice est-elle l'héritière ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La Cour permanente de justice internationale" },
+      { "id": "b", "label": "La Cour permanente d'arbitrage" },
+      { "id": "c", "label": "La Cour pénale internationale" },
+      { "id": "d", "label": "La Cour interaméricaine des droits de l'homme" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "La CIJ, créée en 1945 et installée à La Haye, est l'héritière de la Cour permanente de justice internationale, qui existait du temps de la Société des Nations. La Cour permanente d'arbitrage, elle aussi à La Haye, n'est pas une juridiction qui juge : elle propose une liste d'arbitres.",
+    "hint": "La justice internationale ne commence pas en 1945 : pense à la Société des Nations.",
+    "concepts": ["cour-internationale-justice"],
+    "source": "Notes du CM, p. 58-59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Comment le cours définit-il une juridiction internationale ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Organique : un tiers impartial ; matériel : il tranche par un raisonnement juridique" },
+      { "id": "b", "label": "Organique : il tranche par un raisonnement juridique ; matériel : un tiers impartial" },
+      { "id": "c", "label": "Organique : un organe choisi par les parties ; matériel : il propose un arrangement" },
+      { "id": "d", "label": "Organique : un tiers impartial ; matériel : il établit les faits sans rien décider" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Le critère organique tient à l'organe : un tiers impartial au différend. Le critère matériel tient à sa fonction : trancher le litige au moyen d'un raisonnement juridique, par une décision qui a force obligatoire. Proposer un arrangement ou établir les faits, c'est le rôle de la conciliation ou de l'enquête.",
+    "hint": "Organique renvoie à qui est l'organe, matériel à ce qu'il fait.",
+    "concepts": ["juridiction-internationale-criteres"],
+    "source": "Notes du CM, p. 56"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "ORDERING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Remets ces repères de l'histoire du règlement juridictionnel dans l'ordre chronologique.",
+    "payload": { "items": [
+      { "id": "i3", "label": "La Convention de La Haye définit l'arbitrage international" },
+      { "id": "i1", "label": "Les commissions d'arbitrage mixtes cessent de fonctionner" },
+      { "id": "i4", "label": "Création de la Cour internationale de justice" },
+      { "id": "i0", "label": "Le traité Jay institue le recours systématique à l'arbitrage" },
+      { "id": "i2", "label": "Le traité de Washington règle l'affaire de l'Alabama" }
+    ] },
+    "solution": { "order": ["i0", "i1", "i2", "i3", "i4"] },
+    "explanation": "Traité Jay (1794), commissions mixtes jusqu'en 1831, traité de Washington après la guerre de Sécession (1871), Convention de La Haye (1907), puis CIJ créée avec l'ONU (1945).",
+    "hint": "Commence par le différend né de l'indépendance américaine, et finis avec la création de l'ONU.",
+    "concepts": ["traite-jay-1794", "arbitrage-international", "cour-internationale-justice"],
+    "source": "Notes du CM, p. 56-59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque notion de l'arbitrage à sa définition.",
+    "payload": {
+      "left": [
+        { "id": "l0", "label": "Compromis d'arbitrage" },
+        { "id": "l1", "label": "Clause compromissoire" },
+        { "id": "l2", "label": "Sentence arbitrale" },
+        { "id": "l3", "label": "Cour permanente d'arbitrage" }
+      ],
+      "right": [
+        { "id": "r0", "label": "Traité ad hoc conclu après la naissance du différend" },
+        { "id": "r1", "label": "Engagement pris d'avance dans un traité existant" },
+        { "id": "r2", "label": "Décision définitive et obligatoire, à exécuter de bonne foi" },
+        { "id": "r3", "label": "Organisation qui propose une liste d'arbitres" }
+      ]
+    },
+    "solution": { "pairs": { "l0": "r0", "l1": "r1", "l2": "r2", "l3": "r3" } },
+    "explanation": "Le compromis est conclu après le différend, par un traité ad hoc qui fixe arbitres, procédure, droit et délais ; la clause compromissoire est prévue d'avance dans un traité. La sentence est définitive et obligatoire. La Cour permanente d'arbitrage, à La Haye, ne juge pas elle-même : elle propose une liste d'arbitres.",
+    "hint": "Le compromis et la clause se distinguent par le moment où les États consentent.",
+    "concepts": ["compromis-arbitrage", "clause-compromissoire", "sentence-arbitrale", "cour-permanente-arbitrage"],
+    "source": "Notes du CM, p. 57-58"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Lesquelles de ces juridictions sont des juridictions internationales spécialisées, par leur domaine ou par leur région ?",
+    "payload": { "options": [
+      { "id": "a", "label": "Le Tribunal international du droit de la mer" },
+      { "id": "b", "label": "La Cour pénale internationale" },
+      { "id": "c", "label": "La Cour interaméricaine des droits de l'homme" },
+      { "id": "d", "label": "Le Tribunal administratif de l'Organisation internationale du travail" },
+      { "id": "e", "label": "La Cour internationale de justice" },
+      { "id": "f", "label": "La Cour permanente d'arbitrage" }
+    ] },
+    "solution": { "correct": ["a", "b", "c", "d"] },
+    "explanation": "Le cours cite comme juridictions spécialisées le Tribunal international du droit de la mer, la Cour pénale internationale, un Tribunal administratif de l'OIT, les Cours européenne et interaméricaine des droits de l'homme, et la CJUE, à qui il prête pourtant aussi une compétence généraliste (elle n'est donc pas proposée ici). La CIJ est la juridiction à compétence générale ; la Cour permanente d'arbitrage relève de l'arbitrage, pas de la voie judiciaire.",
+    "hint": "La spécialisation tient au domaine d'intervention ou à l'étendue géographique ; l'une des cours citées a, au contraire, une compétence générale.",
+    "concepts": ["juridictions-specialisees", "voie-judiciaire-internationale"],
+    "source": "Notes du CM, p. 58"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la phrase sur l'élection des juges de la CIJ.",
+    "payload": {
+      "template": "Chaque juge de la CIJ est élu à la majorité absolue de l'{{a}} et du {{b}} de l'ONU.",
+      "slots": [{ "id": "a", "width": "lg" }, { "id": "b", "width": "lg" }]
+    },
+    "solution": { "answers": { "a": ["Assemblée générale", "Assemblee generale"], "b": ["Conseil de sécurité", "Conseil de securite"] } },
+    "explanation": "Chaque juge doit obtenir la majorité absolue à la fois à l'Assemblée générale et au Conseil de sécurité : un mode d'élection assez complexe. Le piège est de n'en citer qu'un organe.",
+    "hint": "Il faut la majorité dans deux organes de l'ONU : celui où siègent tous les membres, et celui qui décide des mesures du chapitre VII.",
+    "concepts": ["election-juges-cij"],
+    "source": "Notes du CM, p. 59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "La CJUE et la Cour européenne des droits de l'homme rendent chacune plusieurs centaines d'arrêts par an.",
+    "payload": {},
+    "solution": { "value": true },
+    "explanation": "Vrai. Le recours au juge international reste rare, mais l'Europe fait figure d'exception : la CJUE et la Cour européenne des droits de l'homme rendent chacune plusieurs centaines d'arrêts par an. Parce qu'elles contraignent les États, elles suscitent des discours de défiance.",
+    "hint": "Le cours oppose la rareté du juge au plan mondial à une exception régionale.",
+    "concepts": ["juridictions-europeennes"],
+    "source": "Notes du CM, p. 58-59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Devant la CIJ, les États acceptent le plus souvent la compétence de la Cour par une clause compromissoire.",
+    "payload": {},
+    "solution": { "value": false },
+    "explanation": "Faux. La clause compromissoire est rarement utilisée devant la CIJ, car les États craignent l'intervention de la Cour. Le cas le plus fréquent est le compromis : une convention par laquelle les États portent devant la Cour un différend qu'ils connaissent.",
+    "hint": "Pense aux deux façons d'accepter la compétence de la Cour, et à ce que les États craignent.",
+    "concepts": ["saisine-cij", "compromis-arbitrage", "clause-compromissoire"],
+    "source": "Notes du CM, p. 59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "L'État A saisit la CIJ contre l'État B. B n'a jamais accepté la compétence de la Cour, ni par une clause compromissoire ni par un compromis. Que se passe-t-il ?",
+    "payload": { "options": [
+      { "id": "a", "label": "La Cour ne peut pas trancher, faute de consentement de B" },
+      { "id": "b", "label": "La Cour tranche, car tout membre de l'ONU relève d'elle" },
+      { "id": "c", "label": "La Cour tranche, mais sa décision n'a rien d'obligatoire" },
+      { "id": "d", "label": "La Cour tranche si A prouve la violation d'un traité" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "Aucune juridiction internationale n'est compétente sans l'acceptation préalable des parties : trancher un litige suppose la rencontre de deux engagements juridictionnels, un de chaque partie. Sans le consentement de B, la Cour ne peut pas statuer. Quand elle tranche, sa décision est obligatoire.",
+    "hint": "Le cours parle de la rencontre de deux engagements juridictionnels.",
+    "concepts": ["consentement-juridiction", "saisine-cij"],
+    "source": "Notes du CM, p. 56 et 59"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Deux États veulent une décision obligatoire, mais tiennent à choisir eux-mêmes les juges, la procédure et le droit applicable, et à rester discrets. Quelle voie leur convient ?",
+    "payload": { "options": [
+      { "id": "a", "label": "L'arbitrage, dont l'organe est créé par les parties" },
+      { "id": "b", "label": "La CIJ, dont les juges et le statut préexistent au différend" },
+      { "id": "c", "label": "La conciliation, menée par un organe indépendant" },
+      { "id": "d", "label": "La médiation d'une personnalité indépendante" }
+    ] },
+    "solution": { "correct": ["a"] },
+    "explanation": "L'arbitrage est la créature des parties : elles choisissent les arbitres, la procédure et le droit, et il séduit par sa souplesse et sa discrétion, tout en aboutissant à une sentence obligatoire. Devant la CIJ, les parties prennent l'organe tel quel, avec ses juges et son statut. Conciliation et médiation ne donnent pas de décision obligatoire.",
+    "hint": "Demande-toi quelles voies donnent une décision obligatoire, puis laquelle laisse les parties façonner l'organe.",
+    "concepts": ["arbitrage-international", "voie-judiciaire-internationale"],
+    "source": "Notes du CM, p. 56-58"
+  },
+  {
+    "chapterSlug": "moyens-juridictionnels",
+    "type": "CASE_STUDY",
+    "difficulty": 3,
+    "points": 3,
+    "prompt": "Cas d'entraînement : un différend de frontière maritime soumis à l'arbitrage.",
+    "payload": {
+      "scenario": "L'Atlantie et la Borélie se disputent la délimitation de leur frontière maritime. Un traité de coopération conclu entre elles il y a vingt ans prévoit que « tout différend relatif à l'application du présent traité sera soumis à l'arbitrage ».\n\nAprès l'échec de plusieurs rounds de négociation, l'Atlantie déclenche l'arbitrage sur le fondement de cette stipulation, et un tribunal arbitral est constitué. La sentence, rendue deux ans plus tard, donne largement raison à l'Atlantie. La Borélie annonce qu'elle ne l'appliquera pas.",
+      "subQuestions": [
+        { "id": "q1", "type": "MCQ_SINGLE", "prompt": "Par quel instrument les deux États ont-ils consenti à l'arbitrage ?", "payload": { "options": [
+          { "id": "a", "label": "Une clause compromissoire" },
+          { "id": "b", "label": "Un compromis d'arbitrage" },
+          { "id": "c", "label": "Une protection diplomatique" },
+          { "id": "d", "label": "Une contre-mesure verticale" }
+        ] } },
+        { "id": "q2", "type": "TRUE_FALSE", "prompt": "L'arbitrage connaît aujourd'hui un renouveau dans la délimitation des frontières maritimes, où il est préféré pour sa souplesse.", "payload": {} },
+        { "id": "q3", "type": "MCQ_SINGLE", "prompt": "Quelle composition du tribunal correspond à la pratique actuelle ?", "payload": { "options": [
+          { "id": "a", "label": "Plusieurs arbitres, en nombre impair" },
+          { "id": "b", "label": "Un seul arbitre, choisi d'un commun accord" },
+          { "id": "c", "label": "Deux arbitres, un par État en cause" },
+          { "id": "d", "label": "Les quinze juges de la CIJ, au complet" }
+        ] } },
+        { "id": "q4", "type": "TRUE_FALSE", "prompt": "Puisque l'arbitrage repose sur son consentement, la Borélie peut refuser la sentence une fois rendue sans manquer à ses obligations.", "payload": {} },
+        { "id": "q5", "type": "MCQ_SINGLE", "prompt": "Que peut faire l'Atlantie face au refus de la Borélie ?", "payload": { "options": [
+          { "id": "a", "label": "Repasser par l'arbitrage ou passer par la voie judiciaire" },
+          { "id": "b", "label": "Recourir à la force armée pour faire appliquer la sentence" },
+          { "id": "c", "label": "Rien, car la sentence n'était qu'une simple proposition" },
+          { "id": "d", "label": "Demander à la Cour permanente d'arbitrage de l'exécuter" }
+        ] } }
+      ]
+    },
+    "solution": { "subSolutions": [
+      { "id": "q1", "solution": { "correct": ["a"] } },
+      { "id": "q2", "solution": { "value": true } },
+      { "id": "q3", "solution": { "correct": ["a"] } },
+      { "id": "q4", "solution": { "value": false } },
+      { "id": "q5", "solution": { "correct": ["a"] } }
+    ] },
+    "explanation": "Consentement : il est donné avant le différend, dans un traité existant, c'est une clause compromissoire (le compromis, lui, est un traité ad hoc conclu après). Domaine : l'arbitrage est en renouveau dans la délimitation des frontières maritimes. Composition : la pratique d'un arbitre unique s'est renversée au profit de plusieurs arbitres en nombre impair. Sentence : quel que soit le mode de consentement, elle est définitive et obligatoire et s'exécute de bonne foi ; si un État la refuse, il faut repasser par l'arbitrage ou passer par la voie judiciaire. Le recours unilatéral à la force reste interdit, et la Cour permanente d'arbitrage ne fait que proposer une liste d'arbitres.",
+    "hint": "Pour chaque question, demande-toi à quel moment le consentement a été donné et quelle est la force de la sentence.",
+    "concepts": ["clause-compromissoire", "sentence-arbitrale", "arbitrage-international"],
+    "source": "Notes du CM, p. 57-58"
+  }
+]
