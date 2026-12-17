@@ -1,0 +1,1929 @@
+[
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Laquelle de ces situations fait naître un véritable conflit de lois pénales dans le temps ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Un code nouveau reprend des textes dispersés sans en changer le fond"
+        },
+        {
+          "id": "b",
+          "label": "Un texte nouveau reprend une incrimination ancienne, sa sanction comprise"
+        },
+        {
+          "id": "c",
+          "label": "Une loi rehausse la peine d'un délit commis avant elle et pas encore jugé"
+        },
+        {
+          "id": "d",
+          "label": "Une loi plus sévère entre en vigueur, puis le délit est commis"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "c"
+      ]
+    },
+    "explanation": "Il y a conflit quand une infraction, commise sous l'empire d'une loi et pas encore définitivement jugée, voit survenir une loi nouvelle qui modifie le texte : il faut alors choisir, selon la lex mitior, la loi la moins sévère. La codification à droit constant et la continuité d'incrimination ressemblent à un conflit, puisque deux textes se succèdent, mais le fond ne change pas. Quand les faits sont postérieurs à la loi, une seule loi était en vigueur au moment des faits.",
+    "hint": "Deux textes qui se succèdent ne suffisent pas : il faut que le fond change entre la commission des faits et le jugement définitif.",
+    "concepts": [
+      "conflit-lois-temps",
+      "codification-droit-constant",
+      "continuite-incrimination",
+      "lex-mitior"
+    ],
+    "source": "Notes du CM, p. 34"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "FILL_BLANK",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Complète la règle de la non-rétroactivité in pejus.",
+    "payload": {
+      "template": "La loi nouvelle plus sévère ne s'applique pas aux faits commis avant son entrée en vigueur : la loi ancienne {{a}}, malgré son abrogation. Ce principe est posé par l'alinéa {{b}} de l'article 112-1 du Code pénal.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "sm"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "survit",
+          "continue de s'appliquer",
+          "continue à s'appliquer"
+        ],
+        "b": [
+          "1",
+          "1er",
+          "premier"
+        ]
+      }
+    },
+    "explanation": "C'est la survie de la loi ancienne, conséquence de la non-rétroactivité posée par l'article 112-1, alinéa 1er. Attention : l'alinéa 3 pose l'autre principe, la rétroactivité de la loi plus douce, pour laquelle la loi ancienne disparaît au contraire.",
+    "hint": "Pense à ce qui arrive à la loi abrogée quand on l'applique encore aux faits passés ; l'autre principe, celui de la loi plus douce, est à l'alinéa trois.",
+    "concepts": [
+      "non-retroactivite-in-pejus",
+      "survie-loi-ancienne"
+    ],
+    "source": "Notes du CM, p. 34-35"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque ordre juridique au texte qui y consacre la non-rétroactivité de la loi pénale plus sévère.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Ordre constitutionnel"
+        },
+        {
+          "id": "l1",
+          "label": "Ordre international"
+        },
+        {
+          "id": "l2",
+          "label": "Conseil de l'Europe"
+        },
+        {
+          "id": "l3",
+          "label": "Union européenne"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Article 8 de la DDHC"
+        },
+        {
+          "id": "r1",
+          "label": "Article 15, § 1, du PIDCP"
+        },
+        {
+          "id": "r2",
+          "label": "Article 7 de la Convention EDH"
+        },
+        {
+          "id": "r3",
+          "label": "Article 49, § 1, de la Charte des droits fondamentaux"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "Le principe est consacré dans tous les ordres juridiques : la DDHC (art. 8), le Pacte international relatif aux droits civils et politiques (art. 15, § 1), la Convention européenne (art. 7) et la Charte des droits fondamentaux de l'Union (art. 49, § 1). Ne confonds pas la Convention, texte du Conseil de l'Europe, et la Charte, texte de l'Union.",
+    "hint": "La Convention européenne et la Charte ne relèvent pas de la même organisation européenne.",
+    "concepts": [
+      "non-retroactivite-in-pejus"
+    ],
+    "source": "Notes du CM, p. 35"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "FILL_BLANK",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Complète la règle d'entrée en vigueur des lois.",
+    "payload": {
+      "template": "Une loi entre en vigueur à la date qu'elle prévoit ; à défaut, le {{a}} de sa publication au Journal officiel, selon l'article {{b}} du Code civil.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "sm"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "lendemain"
+        ],
+        "b": [
+          "1",
+          "1er",
+          "premier"
+        ]
+      }
+    },
+    "explanation": "L'article 1er du Code civil fixe l'entrée en vigueur à la date prévue par le texte, sinon au lendemain de sa publication au Journal officiel. Le piège est de la dater au jour même de la publication.",
+    "hint": "Ce n'est pas le jour même de la publication ; le texte qui le prévoit ouvre le Code civil.",
+    "concepts": [
+      "entree-vigueur-loi"
+    ],
+    "source": "Notes du CM, p. 39"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MATCHING",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Associe chaque infraction à sa catégorie, selon la façon dont elle s'étale dans le temps.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Infraction instantanée"
+        },
+        {
+          "id": "l1",
+          "label": "Infraction continue"
+        },
+        {
+          "id": "l2",
+          "label": "Infraction d'habitude"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Le vol, consommé par la seule soustraction"
+        },
+        {
+          "id": "r1",
+          "label": "La séquestration, qui dure tant que la privation de liberté se poursuit"
+        },
+        {
+          "id": "r2",
+          "label": "L'exercice illégal de la médecine, qui suppose plusieurs actes"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "L'infraction instantanée se consomme en un trait de temps, comme le vol ou le meurtre ; l'infraction continue se prolonge, comme la séquestration ; l'infraction d'habitude suppose au moins deux actes, chacun non punissable isolément, comme l'exercice illégal d'une profession.",
+    "hint": "Une seule consultation de faux médecin n'est pas punie.",
+    "concepts": [
+      "infraction-instantanee",
+      "infraction-continue",
+      "infraction-habitude"
+    ],
+    "source": "Notes du CM, p. 40"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Pour quelles infractions l'exception de l'article 7, § 2, de la Convention EDH a-t-elle été admise ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Les crimes contre l'humanité"
+        },
+        {
+          "id": "b",
+          "label": "Les infractions douanières"
+        },
+        {
+          "id": "c",
+          "label": "Les agressions sexuelles non consenties"
+        },
+        {
+          "id": "d",
+          "label": "Les infractions continues"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'article 7, § 2, permet de punir un acte qui n'était prévu par aucun texte mais qui était manifestement illicite au regard des principes généraux reconnus par les nations civilisées. Cette exception vise les crimes contre l'humanité de la Seconde Guerre mondiale, définis pour la première fois par le statut du Tribunal de Nuremberg ; elle n'a jamais été admise pour d'autres infractions.",
+    "hint": "Pense aux actes de la Seconde Guerre mondiale définis pour la première fois à Nuremberg.",
+    "concepts": [
+      "exception-nations-civilisees"
+    ],
+    "source": "Notes du CM, p. 35"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Comment la Chambre criminelle, le 1er juillet 2026, qualifie-t-elle la loi du 6 novembre 2025 sur les agressions sexuelles ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une loi de fond plus sévère, qui ne rétroagit pas"
+        },
+        {
+          "id": "b",
+          "label": "Une loi interprétative, rétroactive comme le texte qu'elle précise"
+        },
+        {
+          "id": "c",
+          "label": "Une loi plus douce, qui rétroagit sur les faits"
+        },
+        {
+          "id": "d",
+          "label": "Une loi de forme, d'application immédiate"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "S'appuyant sur les travaux préparatoires, la Chambre criminelle relève que le législateur voulait étendre la définition à des actes qui n'étaient pas réprimés : la loi est une véritable loi de fond plus sévère, soumise à la non-rétroactivité. Le caractère interprétatif était la position du Conseil d'État (avis du 6 mars 2025), pas celle de la Cour.",
+    "hint": "La Cour a lu les travaux préparatoires et cherché si la loi visait des cas jusque-là impunis.",
+    "concepts": [
+      "loi-interpretative"
+    ],
+    "source": "Notes du CM, p. 36"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Sous couvert de préciser un texte, une loi présentée comme interprétative peut en réalité incriminer des actes qui n'étaient pas punis : c'est une loi de fond déguisée.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Vrai. C'est la critique de la « fiction » : le législateur peut maquiller une extension du champ d'une incrimination en simple précision. La rétroactivité naturelle de la loi interprétative ferait alors peser sur la personne une incrimination nouvelle. L'autre critique est l'aveu d'obscurité de la loi d'origine.",
+    "hint": "Le cours adresse deux critiques à la rétroactivité des lois interprétatives : l'une tient à la clarté du texte d'origine, l'autre à ce que la loi fait réellement.",
+    "concepts": [
+      "loi-de-fond-deguisee",
+      "loi-interpretative"
+    ],
+    "source": "Notes du CM, p. 36"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Dans quels cas une loi nouvelle plus douce s'applique-t-elle à des faits commis avant son entrée en vigueur (art. 112-1, al. 3, C. pén.) ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Les faits n'ont pas encore été jugés"
+        },
+        {
+          "id": "b",
+          "label": "Les faits font l'objet d'une procédure en cours"
+        },
+        {
+          "id": "c",
+          "label": "Les faits ont été jugés par une décision encore susceptible de recours"
+        },
+        {
+          "id": "d",
+          "label": "Les faits ont donné lieu à une condamnation passée en force de chose jugée"
+        },
+        {
+          "id": "e",
+          "label": "Les faits ont été jugés définitivement depuis moins d'un an"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "La rétroactivité in mitius suppose qu'aucune condamnation ne soit passée en force de chose jugée : les faits ne doivent pas avoir été jugés, ou être en cours de procédure, ou avoir été jugés par une décision encore susceptible de recours. Une condamnation définitive y échappe, quelle que soit sa date : le délai d'un an n'existe pas.",
+    "hint": "La condition de l'alinéa 3 tient à l'absence de jugement définitif.",
+    "concepts": [
+      "retroactivite-in-mitius",
+      "condamnation-force-chose-jugee"
+    ],
+    "source": "Notes du CM, p. 36-37"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Lorsqu'un fait n'est plus une infraction depuis la loi nouvelle, la peine prononcée par une condamnation définitive cesse d'être exécutée, et la condamnation disparaît du casier judiciaire.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Faux. Selon l'article 112-4, alinéa 2, la peine cesse d'être exécutée, puisque le fait est désormais licite : la loi nouvelle produit indirectement un effet rétroactif. Mais cet effet est limité : la condamnation reste inscrite au casier judiciaire.",
+    "hint": "L'effet rétroactif indirect de l'article 112-4, alinéa 2, est limité.",
+    "concepts": [
+      "fin-execution-peine",
+      "condamnation-force-chose-jugee"
+    ],
+    "source": "Notes du CM, p. 37"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "ORDERING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Remets dans l'ordre chronologique les étapes de la reconnaissance supra-législative de la rétroactivité in mitius.",
+    "payload": {
+      "items": [
+        {
+          "id": "i2",
+          "label": "La CJCE en fait un principe général du droit communautaire (Berlusconi)"
+        },
+        {
+          "id": "i0",
+          "label": "Le Conseil constitutionnel la déduit de la nécessité des peines (art. 8 DDHC)"
+        },
+        {
+          "id": "i3",
+          "label": "La Cour EDH opère un revirement et la reconnaît (Scoppola c. Italie)"
+        },
+        {
+          "id": "i1",
+          "label": "La Cour EDH refuse de la tirer de l'article 7 (Le Petit c. Royaume-Uni)"
+        }
+      ]
+    },
+    "solution": {
+      "order": [
+        "i0",
+        "i1",
+        "i2",
+        "i3"
+      ]
+    },
+    "explanation": "Décisions des 19 et 20 janvier 1981 du Conseil constitutionnel ; Le Petit c. Royaume-Uni, 5 décembre 2000 ; Berlusconi, 3 mai 2005 ; Scoppola c. Italie, 17 septembre 2009, revirement venu après le refus de 2000.",
+    "hint": "La reconnaissance constitutionnelle est la plus ancienne ; à Strasbourg, un refus précède le revirement.",
+    "concepts": [
+      "necessite-peines-in-mitius",
+      "retroactivite-in-mitius"
+    ],
+    "source": "Notes du CM, p. 37"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque fondement de la rétroactivité in mitius à son contenu.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Décisions des 19 et 20 janvier 1981"
+        },
+        {
+          "id": "l1",
+          "label": "Justification objective"
+        },
+        {
+          "id": "l2",
+          "label": "Justification subjective"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "La nécessité des peines implique d'appliquer immédiatement la loi plus douce"
+        },
+        {
+          "id": "r1",
+          "label": "La loi plus douce montre que la loi ancienne est devenue inutile"
+        },
+        {
+          "id": "r2",
+          "label": "Un sentiment d'humanité envers la personne poursuivie, dans une philosophie libérale"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "Le Conseil constitutionnel s'appuie sur l'article 8 de la DDHC. La justification objective, l'inutilité sociale de la loi ancienne, est un argument malléable qu'on pourrait retourner en faveur d'une loi plus sévère ; la justification subjective, le principe de faveur, correspond à la philosophie libérale du droit pénal.",
+    "hint": "L'une des justifications regarde la loi ancienne, l'autre la personne poursuivie.",
+    "concepts": [
+      "necessite-peines-in-mitius",
+      "justification-objective-in-mitius",
+      "justification-subjective-in-mitius"
+    ],
+    "source": "Notes du CM, p. 37-38"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Pour la Chambre criminelle (6 octobre 2004), l'article 15 du Pacte international interdit au législateur d'écarter la rétroactivité d'une incrimination plus douce par une clause expresse.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Faux. La Chambre criminelle admet la clause expresse contraire (Crim., 29 mars 2000). Saisie d'une loi douanière qui restreignait une incrimination sans rétroagir, elle écarte l'article 15 du Pacte : celui-ci ne viserait que les peines plus légères, non les incriminations plus douces. Le cours juge cette lecture abusivement restrictive.",
+    "hint": "Relis la lettre de l'article 15 du Pacte : vise-t-il les incriminations, ou seulement les peines ?",
+    "concepts": [
+      "clause-expresse-contraire"
+    ],
+    "source": "Notes du CM, p. 38-39"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Laquelle de ces lois nouvelles est plus douce que la loi ancienne ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une loi qui durcit une condition de l'infraction"
+        },
+        {
+          "id": "b",
+          "label": "Une loi qui allège une condition de l'infraction"
+        },
+        {
+          "id": "c",
+          "label": "Une loi qui crée une nouvelle circonstance aggravante"
+        },
+        {
+          "id": "d",
+          "label": "Une loi qui assouplit l'engagement de la responsabilité"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Durcir une condition restreint le champ de l'infraction : moins de comportements tombent sous le texte, la loi est plus douce. À l'inverse, alléger une condition élargit l'infraction, et créer une circonstance aggravante ou assouplir les conditions de la responsabilité rend la loi plus sévère.",
+    "hint": "Demande-toi si la loi fait entrer plus ou moins de comportements dans le champ de la répression.",
+    "concepts": [
+      "loi-plus-douce",
+      "loi-plus-severe"
+    ],
+    "source": "Notes du CM, p. 40-41"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une loi nouvelle retient un mode de calcul du prix d'achat effectif plus favorable au commerçant poursuivi pour revente à perte, mais exclut expressément sa rétroactivité. Que juge le Conseil constitutionnel le 3 décembre 2010 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "L'exclusion est admise : la loi ne touche qu'une circonstance accessoire"
+        },
+        {
+          "id": "b",
+          "label": "L'exclusion est contraire à la nécessité des peines : la loi doit rétroagir"
+        },
+        {
+          "id": "c",
+          "label": "L'exclusion est contraire à l'article 15 du Pacte, supérieur à la loi"
+        },
+        {
+          "id": "d",
+          "label": "L'exclusion est admise : le délit de revente à perte a été supprimé"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La rétroactivité in mitius ne joue pas si la loi nouvelle ne modifie pas les fondements de la répression, la définition du comportement incriminé ou sa peine. Ici, seul changeait le mode de calcul du prix d'achat effectif, une circonstance accessoire. Le délit de revente à perte, lui, n'avait pas changé.",
+    "hint": "Demande-toi si la loi touchait la définition de l'infraction ou sa peine.",
+    "concepts": [
+      "circonstance-accessoire-repression",
+      "clause-expresse-contraire"
+    ],
+    "source": "Notes du CM, p. 39"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Marc retient une personne enfermée du 2 au 25 mai. Une loi qui aggrave la peine de la séquestration entre en vigueur le 10 mai. Quelle loi s'applique ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La loi nouvelle, car le comportement s'est prolongé après son entrée en vigueur"
+        },
+        {
+          "id": "b",
+          "label": "La loi ancienne, car la séquestration a commencé avant la loi nouvelle"
+        },
+        {
+          "id": "c",
+          "label": "La loi ancienne pour la période antérieure au 10 mai, la loi nouvelle pour la période suivante"
+        },
+        {
+          "id": "d",
+          "label": "La loi ancienne, car une loi plus sévère ne rétroagit jamais sur des faits"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La séquestration est une infraction continue : elle n'est consommée qu'au jour où la privation de liberté cesse. Pour la jurisprudence (Crim., 11 février 1998), la loi nouvelle s'applique, même plus sévère, si le comportement s'est prolongé après son entrée en vigueur. Croire à la non-rétroactivité, c'est oublier que les faits se poursuivent sous la loi nouvelle.",
+    "hint": "Repère la catégorie de l'infraction, puis la date à laquelle elle est consommée.",
+    "concepts": [
+      "infraction-continue"
+    ],
+    "source": "Notes du CM, p. 40"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une loi nouvelle, dont les dispositions sont indissociables, porte l'emprisonnement encouru pour un délit de deux à trois ans et divise l'amende par deux. Pour des faits antérieurs non encore jugés :",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La loi est plus sévère dans son ensemble et ne rétroagit pas"
+        },
+        {
+          "id": "b",
+          "label": "On applique la nouvelle amende et l'ancien emprisonnement"
+        },
+        {
+          "id": "c",
+          "label": "La loi est plus douce dans son ensemble et rétroagit"
+        },
+        {
+          "id": "d",
+          "label": "On recherche l'intention du législateur, faute de disposition plus importante"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Les dispositions étant indissociables, il faut un examen d'ensemble. Quand elles touchent à la peine, on se réfère à la disposition la plus importante : l'emprisonnement l'emporte sur l'amende, la loi est plus sévère et ne rétroagit pas. L'application distributive ne vaut que pour des dispositions dissociables, et la recherche de l'intention du législateur pour des dispositions d'importance égale.",
+    "hint": "Pour des dispositions indissociables touchant à la peine, une méthode d'examen d'ensemble fait primer l'une d'elles.",
+    "concepts": [
+      "loi-penale-mixte",
+      "loi-plus-severe"
+    ],
+    "source": "Notes du CM, p. 41"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une loi aux dispositions dissociables durcit une condition d'une incrimination et en aggrave la peine. Pour des faits antérieurs non encore jugés, on applique la nouvelle condition, mais l'ancienne peine.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Vrai. C'est l'application distributive : la disposition plus douce (la condition durcie, qui restreint l'infraction) rétroagit, la disposition plus sévère (la peine aggravée) ne rétroagit pas. Cette méthode suppose que les dispositions puissent s'appliquer séparément.",
+    "hint": "Des dispositions dissociables peuvent recevoir chacune leur propre régime.",
+    "concepts": [
+      "application-distributive",
+      "loi-penale-mixte"
+    ],
+    "source": "Notes du CM, p. 41"
+  },
+  {
+    "chapterSlug": "principes-temps",
+    "type": "WRITING",
+    "difficulty": 3,
+    "points": 4,
+    "prompt": "Cas pratique. Inès, qui n'est pas médecin, donne des consultations médicales les 2 février, 6 avril et 20 avril 2026. Une loi publiée au Journal officiel le 9 mars 2026, sans date d'entrée en vigueur, porte de deux à trois ans l'emprisonnement encouru pour l'exercice illégal de la médecine. Paul, lui, a commis le 5 février 2026 un délit instantané ; avant tout jugement, une loi entrée en vigueur le 1er juin 2026 durcit l'une des conditions de ce délit et en aggrave la peine, par des dispositions dissociables. Quelle loi s'applique à Inès, puis à Paul ? Rédige ta réponse en suivant la méthode du cours : temporalité de la loi nouvelle, puis sa sévérité.",
+    "payload": {
+      "modelAnswer": "Introduction : présenter les faits et le problème commun : des infractions commises en tout ou partie sous l'empire d'une loi, pas encore définitivement jugées, voient survenir une loi nouvelle. Pour les lois de fond, l'article 112-1 du Code pénal pose deux principes gouvernés par la lex mitior : la loi plus sévère ne rétroagit pas (al. 1er), la loi plus douce rétroagit tant qu'aucune condamnation n'est passée en force de chose jugée (al. 3). Méthode : comparer la date d'entrée en vigueur de la loi et la date des faits (temporalité), puis comparer les deux lois (sévérité).\n\nI. Inès : une infraction d'habitude face à une loi plus sévère\nA. La temporalité. La loi ne fixe pas de date : elle entre en vigueur le lendemain de sa publication, le 10 mars 2026 (art. 1er C. civ.). L'exercice illégal de la médecine est une infraction d'habitude : une seule consultation n'est pas punie, il en faut au moins deux. Un acte est antérieur à la loi nouvelle (2 février), deux lui sont postérieurs (6 et 20 avril). Or la jurisprudence applique la loi nouvelle dès lors que deux actes ou plus ont été commis après son entrée en vigueur (Crim., 28 avril 2009).\nB. La sévérité. En rehaussant le quantum de l'emprisonnement, la loi nouvelle est plus sévère. Elle s'applique pourtant à Inès : la non-rétroactivité in pejus (art. 112-1, al. 1er) ne protège que les faits commis avant la loi nouvelle, et la répétition exigée s'est produite après son entrée en vigueur, comme l'infraction continue qui se prolonge sous la loi nouvelle (Crim., 11 février 1998). Inès encourt trois ans d'emprisonnement.\n\nII. Paul : une loi mixte aux dispositions dissociables\nA. La temporalité. Le délit est instantané : il est consommé le 5 février 2026, avant l'entrée en vigueur de la loi le 1er juin. Les faits ne sont pas définitivement jugés : la loi nouvelle peut rétroagir si elle est plus douce.\nB. La sévérité. La loi est mixte : en durcissant une condition, elle restreint l'infraction (plus douce) ; en aggravant la peine, elle est plus sévère. Les dispositions étant dissociables, on procède à une application distributive : la condition durcie rétroagit et Paul ne peut être condamné que si elle est remplie ; la peine aggravée ne rétroagit pas, la loi ancienne survit sur ce point et Paul n'encourt que l'ancienne peine.\n\nConclusion : la loi nouvelle, bien que plus sévère, s'applique à Inès, deux consultations étant postérieures à son entrée en vigueur ; pour Paul, seule la disposition plus douce rétroagit, l'ancienne peine demeurant applicable.",
+      "rubric": [
+        {
+          "id": "c0",
+          "label": "La date d'entrée en vigueur est fixée au 10 mars 2026, lendemain de la publication (art. 1er C. civ.)"
+        },
+        {
+          "id": "c1",
+          "label": "L'exercice illégal de la médecine est qualifié d'infraction d'habitude, avec la règle des deux actes postérieurs (Crim., 28 avril 2009)"
+        },
+        {
+          "id": "c2",
+          "label": "La sévérité de chaque loi est appréciée, et la conséquence en est tirée : la loi plus sévère s'applique à Inès, deux actes lui étant postérieurs, et l'ancienne peine survit pour Paul"
+        },
+        {
+          "id": "c3",
+          "label": "La loi applicable à Paul est traitée comme une loi mixte dissociable, par application distributive"
+        },
+        {
+          "id": "c4",
+          "label": "Chaque problème suit l'ordre de la méthode : temporalité, puis sévérité"
+        }
+      ]
+    },
+    "solution": {},
+    "explanation": "Cette réponse n'est qu'un exemple d'entraînement, pas un corrigé officiel : d'autres présentations sont possibles, pourvu qu'elles suivent la méthode du cours et tirent les bonnes conséquences de chaque principe.",
+    "concepts": [
+      "infraction-habitude",
+      "entree-vigueur-loi",
+      "survie-loi-ancienne",
+      "application-distributive",
+      "loi-penale-mixte"
+    ],
+    "source": "Notes du CM, p. 34-41"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Quels textes l'article 112-1 du Code pénal vise-t-il sous le nom de « loi » ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Les lois votées par le Parlement et les règlements"
+        },
+        {
+          "id": "b",
+          "label": "Les seules lois votées par le Parlement"
+        },
+        {
+          "id": "c",
+          "label": "Les lois et les ordonnances, mais pas les décrets"
+        },
+        {
+          "id": "d",
+          "label": "Les seuls textes insérés dans le Code pénal par le législateur"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'article 112-1 s'applique à la loi entendue largement : la loi au sens strict, adoptée par le Parlement, et les règlements (ordonnances, décrets). Le limiter aux lois votées est le piège classique.",
+    "hint": "Le cours parle d'une loi entendue largement.",
+    "concepts": [
+      "etendue-formelle-principes"
+    ],
+    "source": "Notes du CM, p. 42"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Dans son arrêt du 30 janvier 2002, la Chambre criminelle jugeait que la non-rétroactivité ne s'applique pas à une simple décision de jurisprudence.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Vrai. C'était la position initiale : on enseignait que la jurisprudence ne crée pas de droit et ne fait que révéler le sens d'un texte préexistant. Son rôle déclaratif expliquait son effet rétroactif. Cette solution a été abandonnée depuis, sous l'influence de la Cour EDH.",
+    "hint": "La position initiale du droit français était hostile à l'extension du principe.",
+    "concepts": [
+      "retroactivite-naturelle-jurisprudence"
+    ],
+    "source": "Notes du CM, p. 42"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "FILL_BLANK",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Complète l'évolution du rôle reconnu à la jurisprudence.",
+    "payload": {
+      "template": "On enseignait que la jurisprudence avait un rôle seulement {{a}} : elle révélait le sens d'un texte préexistant. Reconnue comme une source créatrice, elle a aujourd'hui un rôle {{b}}, qui justifie de la soumettre à la non-rétroactivité.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "déclaratif",
+          "declaratif"
+        ],
+        "b": [
+          "normatif"
+        ]
+      }
+    },
+    "explanation": "Rôle déclaratif autrefois, d'où une rétroactivité naturelle ; rôle normatif aujourd'hui : quand le juge dégage une interprétation nouvelle, il crée du droit, et doit donc respecter la non-rétroactivité.",
+    "hint": "Le premier mot dit que le juge se borne à révéler ; le second, qu'il crée des règles.",
+    "concepts": [
+      "role-normatif-jurisprudence",
+      "retroactivite-naturelle-jurisprudence"
+    ],
+    "source": "Notes du CM, p. 42-43"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Selon la Cour EDH, à quelles conditions un revirement de jurisprudence défavorable peut-il s'appliquer à des faits antérieurs ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Il est cohérent avec la substance de l'infraction"
+        },
+        {
+          "id": "b",
+          "label": "Il est raisonnablement prévisible à l'époque des faits"
+        },
+        {
+          "id": "c",
+          "label": "Il a été consacré ensuite par une loi écrite"
+        },
+        {
+          "id": "d",
+          "label": "Il a été rendu par la formation la plus solennelle de la Cour de cassation"
+        },
+        {
+          "id": "e",
+          "label": "Il porte sur une infraction instantanée"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b"
+      ]
+    },
+    "explanation": "Pour la Cour, l'article 7 n'interdit pas la clarification graduelle des règles par l'interprétation judiciaire, à deux conditions cumulatives appréciées in concreto : la cohérence avec la substance de l'infraction (la lettre et l'esprit du texte) et la prévisibilité raisonnable, la plus importante (Pessino c. France). Aucune consécration législative n'est exigée.",
+    "hint": "Les deux conditions tiennent l'une au texte de l'infraction, l'autre à ce que la personne pouvait anticiper.",
+    "concepts": [
+      "coherence-substance-infraction",
+      "prevision-raisonnable-revirement"
+    ],
+    "source": "Notes du CM, p. 43"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque arrêt de la Cour EDH à sa solution.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "S.W. c. Royaume-Uni, 1995"
+        },
+        {
+          "id": "l1",
+          "label": "Pessino c. France, 2006"
+        },
+        {
+          "id": "l2",
+          "label": "Jorgic c. Allemagne, 2007"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Pas de violation : la prévisibilité est présumée au regard de l'évolution des mœurs"
+        },
+        {
+          "id": "r1",
+          "label": "Violation : aucun précédent ne permettait d'anticiper le revirement"
+        },
+        {
+          "id": "r2",
+          "label": "L'interprétation nouvelle cohérente est en principe considérée comme prévisible"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "S.W. : la suppression de l'immunité conjugale en matière de viol est cohérente avec la substance du viol et prévisible. Pessino : le revirement sur les travaux poursuivis malgré la suspension du permis de construire était imprévisible, même avec des conseils. Jorgic : pour une interprétation nouvelle, la Cour pose une présomption simple de prévisibilité.",
+    "hint": "Deux affaires portent sur un revirement, l'une prévisible, l'autre non ; la troisième, sur une interprétation nouvelle.",
+    "concepts": [
+      "prevision-raisonnable-revirement",
+      "presomption-previsibilite-interpretation"
+    ],
+    "source": "Notes du CM, p. 43-45"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Dans l'arrêt Jorgic c. Allemagne, la Cour EDH pose une présomption irréfragable de prévisibilité de l'interprétation nouvelle cohérente avec la substance de l'infraction.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Faux. La Cour se montre plus souple pour l'interprétation nouvelle, moins brutale qu'un revirement, mais la présomption de prévisibilité est simple : elle peut être renversée par la preuve contraire.",
+    "hint": "Une présomption peut ou non admettre la preuve contraire.",
+    "concepts": [
+      "presomption-previsibilite-interpretation"
+    ],
+    "source": "Notes du CM, p. 44-45"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Depuis l'arrêt du 25 novembre 2020, quand la Chambre criminelle refuse-t-elle d'appliquer un revirement de jurisprudence à des faits antérieurs ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Quand le revirement est imprévisible"
+        },
+        {
+          "id": "b",
+          "label": "Quand le revirement est plus sévère"
+        },
+        {
+          "id": "c",
+          "label": "Jamais : la jurisprudence est déclarative"
+        },
+        {
+          "id": "d",
+          "label": "Toujours : aucun revirement ne rétroagit"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "En principe, la non-rétroactivité ne s'applique pas aux revirements, sauf s'ils sont imprévisibles. Le critère n'est donc pas la sévérité, comme pour la loi, mais la prévisibilité : un revirement défavorable mais prévisible peut s'appliquer aux faits antérieurs.",
+    "hint": "Pour la jurisprudence, le critère retenu n'est pas celui de la loi.",
+    "concepts": [
+      "revirement-imprevisible",
+      "critere-previsibilite-jurisprudence"
+    ],
+    "source": "Notes du CM, p. 45-46"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Parmi ces critères, lesquels sont des critères objectifs de la prévisibilité d'un revirement pour la Chambre criminelle ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "L'état de la jurisprudence antérieure de la Cour"
+        },
+        {
+          "id": "b",
+          "label": "L'intention du législateur révélée par les travaux préparatoires"
+        },
+        {
+          "id": "c",
+          "label": "La possibilité pour la personne de recourir à des conseils juridiques"
+        },
+        {
+          "id": "d",
+          "label": "Le degré de sévérité de la solution nouvelle"
+        },
+        {
+          "id": "e",
+          "label": "La nationalité de la personne poursuivie"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b"
+      ]
+    },
+    "explanation": "Les critères objectifs tiennent à l'état du droit positif : la jurisprudence antérieure et l'intention du législateur (interprétation téléologique). La possibilité de recourir à des conseils juridiques est un critère subjectif, qui tient à la situation de la personne poursuivie.",
+    "hint": "Les critères objectifs portent sur l'état du droit, non sur la personne.",
+    "concepts": [
+      "criteres-previsibilite-revirement"
+    ],
+    "source": "Notes du CM, p. 45"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Une loi sociale supprime l'autorisation administrative dont l'absence rendait punissable le licenciement économique. Que décide la Chambre criminelle (8 mars 1988) pour des faits antérieurs non jugés ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Elle applique la rétroactivité in mitius à cette loi extra-pénale"
+        },
+        {
+          "id": "b",
+          "label": "Elle écarte la loi, qui n'a pas de nature pénale"
+        },
+        {
+          "id": "c",
+          "label": "Elle applique la loi immédiatement, comme une loi de forme sans incidence sur la culpabilité"
+        },
+        {
+          "id": "d",
+          "label": "Elle refuse la rétroactivité faute de clause expresse"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Une loi extra-pénale (civile, commerciale, sociale) qui modifie le champ d'une infraction touche à sa définition : elle suit les principes des lois de fond. Ici, l'infraction disparaissait : la loi, favorable, rétroagit. L'écarter parce qu'elle n'est pas pénale est le piège.",
+    "hint": "Ce qui compte n'est pas l'étiquette de la loi, mais son effet sur la définition de l'infraction.",
+    "concepts": [
+      "loi-extra-penale",
+      "etendue-materielle-principes"
+    ],
+    "source": "Notes du CM, p. 46"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_MULTI",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Lesquelles de ces lois sont des lois de fond soumises aux principes de l'article 112-1 ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une loi qui modifie les règles de la complicité"
+        },
+        {
+          "id": "b",
+          "label": "Une loi qui crée une cause d'irresponsabilité liée au trouble psychique"
+        },
+        {
+          "id": "c",
+          "label": "Une loi sur la responsabilité pénale des personnes morales"
+        },
+        {
+          "id": "d",
+          "label": "Une loi qui modifie les règles de preuve devant le tribunal"
+        },
+        {
+          "id": "e",
+          "label": "Une loi qui modifie la composition et le fonctionnement des juridictions pénales"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Les lois d'imputation et de responsabilité sont des lois de fond : modes de responsabilité (complicité, personnes morales) et causes d'irresponsabilité (faits justificatifs, trouble psychique ou neuropsychique, minorité). Les règles de preuve et l'organisation des juridictions relèvent des lois de forme, d'application immédiate.",
+    "hint": "Les lois de fond portent sur l'infraction, la responsabilité et la peine ; la procédure est ailleurs.",
+    "concepts": [
+      "lois-imputation-responsabilite",
+      "etendue-materielle-principes"
+    ],
+    "source": "Notes du CM, p. 46-47"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque loi au régime d'application dans le temps qui lui revient.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Une loi qui rehausse le quantum d'une peine"
+        },
+        {
+          "id": "l1",
+          "label": "Une loi qui modifie la libération conditionnelle"
+        },
+        {
+          "id": "l2",
+          "label": "Une loi d'exécution qui rend plus sévère la peine prononcée"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Non-rétroactivité in pejus et rétroactivité in mitius (art. 112-1)"
+        },
+        {
+          "id": "r1",
+          "label": "Application immédiate (art. 112-2)"
+        },
+        {
+          "id": "r2",
+          "label": "Non-rétroactivité in pejus, par exception à l'application immédiate (art. 112-2)"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2"
+      }
+    },
+    "explanation": "Les lois de pénalité, qui touchent à la nature et au quantum des peines, suivent les principes de l'article 112-1 (Crim., 3 octobre 1994). Les lois d'exécution (sursis, fonctionnement de la peine, libération conditionnelle) sont d'application immédiate, sauf si elles rendent plus sévères les peines prononcées.",
+    "hint": "Distingue la peine encourue et la manière dont la peine prononcée est mise en œuvre.",
+    "concepts": [
+      "lois-de-penalite",
+      "lois-execution-peines"
+    ],
+    "source": "Notes du CM, p. 47"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "La Chambre criminelle (16 décembre 2009) admet la rétroactivité des mesures de sûreté applicables aux personnes atteintes d'un trouble mental.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Vrai. Tournées vers l'avenir pour prévenir la récidive, les mesures de sûreté ne punissent pas et ne touchent pas, a priori, à la culpabilité : elles peuvent rétroagir. Cette solution connaît des limites pour les mesures qualifiées de peine ou particulièrement afflictives.",
+    "hint": "Une mesure de sûreté regarde vers l'avenir, non vers l'infraction passée.",
+    "concepts": [
+      "mesure-surete"
+    ],
+    "source": "Notes du CM, p. 47"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Pour le Conseil constitutionnel (3 septembre 1986), la non-rétroactivité vise les seules peines, et non les mesures de sûreté qui les assortissent, comme la période de sûreté.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Faux. La période de sûreté empêche pendant un temps tout aménagement de peine et aggrave la peine : le Conseil constitutionnel juge que la non-rétroactivité s'applique aux peines et aux mesures de sûreté qui les assortissent.",
+    "hint": "La période de sûreté a des répercussions négatives sur la peine qu'elle accompagne.",
+    "concepts": [
+      "mesure-surete"
+    ],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Pour la Chambre criminelle, une interprétation nouvelle défavorable, mais cohérente avec la substance de l'infraction et raisonnablement prévisible, peut s'appliquer à des faits antérieurs.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Vrai. Dans l'arrêt du 21 janvier 2025 sur le harcèlement institutionnel, interprétation nouvelle du harcèlement moral au travail, la Chambre criminelle exige le respect de la prévisibilité garantie par l'article 7 de la Convention, selon les critères de la Cour EDH. Pour la jurisprudence, seule l'évolution imprévisible ne rétroagit pas : la sévérité n'est pas le critère.",
+    "hint": "Pour la jurisprudence, le critère de la non-rétroactivité n'est pas celui de la loi.",
+    "concepts": [
+      "critere-previsibilite-jurisprudence",
+      "coherence-substance-infraction"
+    ],
+    "source": "Notes du CM, p. 45-46"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Que décide le Conseil constitutionnel le 21 février 2008 au sujet de la rétention de sûreté ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Ce n'est pas une peine, mais elle ne peut pas s'appliquer rétroactivement"
+        },
+        {
+          "id": "b",
+          "label": "C'est une peine, et elle suit donc la non-rétroactivité in pejus"
+        },
+        {
+          "id": "c",
+          "label": "Ce n'est pas une peine, et elle peut donc s'appliquer rétroactivement"
+        },
+        {
+          "id": "d",
+          "label": "C'est une peine, mais elle s'applique immédiatement comme loi d'exécution"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Le Conseil refuse d'y voir une peine, car la personne subirait une double peine pour une même infraction. Mais il refuse aussi son application rétroactive, en raison de sa particulière gravité et de sa nature privative de liberté. Les deux pièges sont de conclure à une peine, ou à une rétroactivité automatique de la mesure de sûreté.",
+    "hint": "Le Conseil sépare ici la qualification de la mesure et son application dans le temps.",
+    "concepts": [
+      "retention-surete",
+      "mesure-surete"
+    ],
+    "source": "Notes du CM, p. 48"
+  },
+  {
+    "chapterSlug": "etendue-principes",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une loi nouvelle permet de prononcer, pour un délit, une peine d'annulation du permis de conduire, destinée surtout à prévenir la récidive. S'applique-t-elle à des faits commis avant son entrée en vigueur ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Non : qualifiée de peine par le législateur, elle ne rétroagit pas"
+        },
+        {
+          "id": "b",
+          "label": "Oui : tournée vers l'avenir, c'est une mesure de sûreté rétroactive"
+        },
+        {
+          "id": "c",
+          "label": "Oui : c'est une loi d'exécution des peines d'application immédiate"
+        },
+        {
+          "id": "d",
+          "label": "Oui : elle rétroagit, faute de caractère privatif de liberté"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "L'annulation du permis de conduire est une mesure de sûreté « maquillée » en peine, comme la confiscation ou certaines interdictions professionnelles. Qualifiée de peine par le législateur, elle suit les principes de l'application dans le temps : plus sévère, elle ne rétroagit pas. La rétroactivité des mesures de sûreté ne vaut que pour celles qui ne sont pas qualifiées de peine.",
+    "hint": "Regarde comment le législateur a nommé la mesure.",
+    "concepts": [
+      "mesure-surete-qualifiee-peine"
+    ],
+    "source": "Notes du CM, p. 47-48"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "MCQ_MULTI",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Lesquelles de ces lois sont des lois de forme, en principe d'application immédiate ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Une loi sur la prescription de l'action publique"
+        },
+        {
+          "id": "b",
+          "label": "Une loi qui modifie les règles de preuve"
+        },
+        {
+          "id": "c",
+          "label": "Une loi qui crée une voie de recours"
+        },
+        {
+          "id": "d",
+          "label": "Une loi qui crée une circonstance aggravante"
+        },
+        {
+          "id": "e",
+          "label": "Une loi sur la compétence des juridictions françaises pour les infractions commises à l'étranger"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "Les articles 112-2 et 112-3 visent les lois de compétence et d'organisation judiciaire, de procédure (poursuite, preuve, nullités), d'exécution des peines, de prescription et de voies de recours. Une circonstance aggravante touche à la peine : loi de fond. Les lois sur la compétence dans l'espace sont aussi des lois de fond, car elles fixent le champ géographique des lois de fond.",
+    "hint": "Les lois de forme ne touchent ni à l'infraction, ni à la responsabilité, ni à la sanction ; et l'espace a un statut à part.",
+    "concepts": [
+      "lois-de-forme",
+      "application-immediate"
+    ],
+    "source": "Notes du CM, p. 48-49"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "TRUE_FALSE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Une loi de forme d'application immédiate ne s'applique qu'aux faits commis après son entrée en vigueur.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Faux. Une fois entrée en vigueur, la loi de forme s'applique aux affaires en cours, peu importe que les faits poursuivis aient été commis avant : elle permet ainsi d'appliquer la loi nouvelle à des faits antérieurs. Cela se justifie parce qu'elle ne touche, en principe, ni à l'infraction, ni à la responsabilité, ni à la sanction.",
+    "hint": "L'application immédiate se mesure aux procédures en cours, non à la date des faits.",
+    "concepts": [
+      "application-immediate"
+    ],
+    "source": "Notes du CM, p. 49"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Une loi nouvelle allonge le délai maximal de la détention provisoire. Qu'en est-il pour une personne déjà détenue provisoirement ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La loi s'applique immédiatement et peut allonger sa détention"
+        },
+        {
+          "id": "b",
+          "label": "La loi ne s'applique pas, car elle est plus sévère pour elle"
+        },
+        {
+          "id": "c",
+          "label": "La loi ne s'applique qu'aux faits commis après son entrée en vigueur"
+        },
+        {
+          "id": "d",
+          "label": "La loi ne s'applique qu'après un jugement au fond en première instance"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La détention provisoire relève des lois de forme : la loi nouvelle s'applique immédiatement aux personnes détenues et allonge leur détention. C'est l'exemple du cours d'une loi de forme défavorable, qui justifie que le principe connaisse des exceptions ; mais la non-rétroactivité in pejus ne vaut que pour les lois de fond.",
+    "hint": "Demande-toi si la détention provisoire relève du fond ou de la forme.",
+    "concepts": [
+      "detention-provisoire-temps",
+      "application-immediate"
+    ],
+    "source": "Notes du CM, p. 49"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète l'exception propre aux lois de compétence et d'organisation judiciaire.",
+    "payload": {
+      "template": "Selon l'article 112-2 du Code pénal, ces lois sont d'application immédiate tant qu'un jugement au {{a}} n'a pas été rendu en {{b}} instance.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        },
+        {
+          "id": "b",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "fond"
+        ],
+        "b": [
+          "première",
+          "premiere",
+          "1re",
+          "1ère"
+        ]
+      }
+    },
+    "explanation": "Une fois rendu le jugement au fond de première instance, la loi nouvelle de compétence ou d'organisation judiciaire ne s'applique plus : la procédure se poursuit selon les règles anciennes, pour garantir la bonne administration de la justice.",
+    "hint": "Le seuil est la décision qui tranche l'affaire elle-même au premier degré de juridiction.",
+    "concepts": [
+      "jugement-fond-premiere-instance"
+    ],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque catégorie de lois de forme au cas où elle ne s'applique pas immédiatement.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Compétence et organisation judiciaire"
+        },
+        {
+          "id": "l1",
+          "label": "Voies de recours"
+        },
+        {
+          "id": "l2",
+          "label": "Exécution des peines"
+        },
+        {
+          "id": "l3",
+          "label": "Prescription"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Un jugement au fond a déjà été rendu en première instance"
+        },
+        {
+          "id": "r1",
+          "label": "La décision attaquée a été prononcée avant l'entrée en vigueur de la loi"
+        },
+        {
+          "id": "r2",
+          "label": "La loi rend plus sévère la peine prononcée"
+        },
+        {
+          "id": "r3",
+          "label": "La prescription est déjà acquise"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "Quatre exceptions : article 112-2 pour la compétence (jugement au fond en première instance) et l'exécution des peines (aggravation de la peine prononcée), article 112-3 pour les voies de recours (seulement les recours contre les décisions rendues après la loi), et pour la prescription, une situation éteinte ne revit pas.",
+    "hint": "Chaque exception protège soit la bonne administration de la justice, soit la situation de la personne.",
+    "concepts": [
+      "jugement-fond-premiere-instance",
+      "prescription-acquise",
+      "lois-de-forme"
+    ],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "TRUE_FALSE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Une loi qui allonge le délai de prescription de l'action publique s'applique à des faits commis avant son entrée en vigueur, si leur prescription n'est pas encore acquise.",
+    "payload": {},
+    "solution": {
+      "value": true
+    },
+    "explanation": "Vrai. Loi de forme, elle est d'application immédiate dès lors que le délai de prescription est en cours. Elle ne peut en revanche faire revivre une affaire dont la prescription était déjà acquise : la procédure est alors close.",
+    "hint": "La seule limite à l'application immédiate de ces lois tient à l'état du délai au jour de la loi nouvelle.",
+    "concepts": [
+      "prescription-acquise",
+      "application-immediate"
+    ],
+    "source": "Notes du CM, p. 49-50"
+  },
+  {
+    "chapterSlug": "lois-de-forme",
+    "type": "CASE_STUDY",
+    "difficulty": 3,
+    "points": 3,
+    "prompt": "Cas d'entraînement : une procédure traversée par plusieurs lois nouvelles.",
+    "payload": {
+      "scenario": "Léa est poursuivie pour un vol commis en janvier 2026. Le 15 septembre 2026, le tribunal correctionnel statue au fond et la condamne à une peine d'emprisonnement ; elle fait appel. Trois lois entrent ensuite en vigueur :\n- le 1er octobre 2026, une loi modifie la composition de la juridiction appelée à juger ce type de délit ;\n- le 1er novembre 2026, une loi modifie les règles de l'appel contre les jugements correctionnels ;\n- le 1er décembre 2026, une loi réduit l'emprisonnement encouru pour ce vol.\n\nDans une autre affaire, Max est poursuivi pour un délit dont le délai de prescription de l'action publique était déjà écoulé quand une loi nouvelle a allongé ce délai.",
+      "subQuestions": [
+        {
+          "id": "q1",
+          "type": "MCQ_MULTI",
+          "prompt": "Lesquelles de ces lois sont des lois de forme ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "La loi du 1er octobre sur la composition de la juridiction"
+              },
+              {
+                "id": "b",
+                "label": "La loi du 1er novembre sur les règles de l'appel"
+              },
+              {
+                "id": "c",
+                "label": "La loi qui allonge le délai de prescription"
+              },
+              {
+                "id": "d",
+                "label": "La loi du 1er décembre qui réduit l'emprisonnement encouru"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "type": "MCQ_SINGLE",
+          "prompt": "La loi du 1er octobre s'applique-t-elle à l'appel de Léa ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Non : un jugement au fond a déjà été rendu en première instance"
+              },
+              {
+                "id": "b",
+                "label": "Oui : les lois de compétence sont toujours d'application immédiate"
+              },
+              {
+                "id": "c",
+                "label": "Non : les faits ont été commis avant son entrée en vigueur"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "type": "MCQ_SINGLE",
+          "prompt": "Quelles règles régissent l'appel de Léa contre le jugement du 15 septembre ?",
+          "payload": {
+            "options": [
+              {
+                "id": "a",
+                "label": "Celles en vigueur avant la loi du 1er novembre"
+              },
+              {
+                "id": "b",
+                "label": "Celles de la loi du 1er novembre, d'application immédiate"
+              },
+              {
+                "id": "c",
+                "label": "Les plus favorables des deux, selon la lex mitior"
+              }
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "type": "TRUE_FALSE",
+          "prompt": "La loi du 1er décembre, plus douce, profite à Léa, car sa condamnation n'est pas passée en force de chose jugée.",
+          "payload": {}
+        },
+        {
+          "id": "q5",
+          "type": "TRUE_FALSE",
+          "prompt": "Max peut être poursuivi, puisque les lois de prescription sont d'application immédiate.",
+          "payload": {}
+        }
+      ]
+    },
+    "solution": {
+      "subSolutions": [
+        {
+          "id": "q1",
+          "solution": {
+            "correct": [
+              "a",
+              "b",
+              "c"
+            ]
+          }
+        },
+        {
+          "id": "q2",
+          "solution": {
+            "correct": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q3",
+          "solution": {
+            "correct": [
+              "a"
+            ]
+          }
+        },
+        {
+          "id": "q4",
+          "solution": {
+            "value": true
+          }
+        },
+        {
+          "id": "q5",
+          "solution": {
+            "value": false
+          }
+        }
+      ]
+    },
+    "explanation": "Q1 : composition des juridictions, voies de recours et prescription relèvent des lois de forme (art. 112-2 et 112-3) ; la réduction de la peine encourue est une loi de fond. Q2 : les lois de compétence et d'organisation judiciaire ne s'appliquent immédiatement que tant qu'aucun jugement au fond n'a été rendu en première instance (art. 112-2) : l'appel se poursuit selon les règles anciennes. Q3 : une loi modifiant les voies de recours ne vise que les recours contre les décisions prononcées après son entrée en vigueur (art. 112-3) ; la lex mitior ne gouverne que les lois de fond. Q4 : loi de fond plus douce, elle rétroagit tant qu'aucune condamnation n'est passée en force de chose jugée, ce qui n'est pas le cas pendant l'appel (art. 112-1, al. 3). Q5 : une prescription acquise ne revit pas : la procédure est close.",
+    "hint": "Pour chaque loi, demande-toi d'abord si elle est de fond ou de forme, puis cherche l'exception qui la concerne.",
+    "concepts": [
+      "lois-de-forme",
+      "jugement-fond-premiere-instance",
+      "prescription-acquise",
+      "retroactivite-in-mitius"
+    ],
+    "source": "Notes du CM, p. 36-37 et 48-50"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "MCQ_SINGLE",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "De quel principe découle l'application de la loi pénale dans l'espace ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La souveraineté"
+        },
+        {
+          "id": "b",
+          "label": "La légalité criminelle"
+        },
+        {
+          "id": "c",
+          "label": "La nécessité des peines"
+        },
+        {
+          "id": "d",
+          "label": "La lex mitior"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La dimension régalienne de la loi pénale, le principe de souveraineté, commande son application dans l'espace ; sa dimension libérale, la légalité criminelle, commande son application dans le temps. C'est ce dernier rattachement qui sert de piège.",
+    "hint": "Le temps relève de la dimension libérale de la loi pénale ; l'espace, de l'autre.",
+    "concepts": [
+      "element-extraneite"
+    ],
+    "source": "Notes du CM, p. 33 et 50"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "MCQ_MULTI",
+    "difficulty": 1,
+    "points": 1,
+    "prompt": "Lesquelles de ces situations présentent un élément d'extranéité ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Un Français commet une infraction à l'étranger"
+        },
+        {
+          "id": "b",
+          "label": "Un étranger commet une infraction en France"
+        },
+        {
+          "id": "c",
+          "label": "Un trafic de stupéfiants s'étend sur plusieurs États"
+        },
+        {
+          "id": "d",
+          "label": "Un Français vole un autre Français dans un magasin de Lyon, en France"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    "explanation": "L'élément d'extranéité rattache l'infraction à deux États ou plus : Français à l'étranger, étranger en France, infraction commise sur plusieurs territoires (trafic de stupéfiants, d'êtres humains). L'infraction entre Français commise en France ne pose aucune difficulté : la loi française s'applique.",
+    "hint": "L'infraction doit pouvoir se rattacher à plus d'un État.",
+    "concepts": [
+      "element-extraneite"
+    ],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "FILL_BLANK",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Complète la phrase sur l'intérêt de la question.",
+    "payload": {
+      "template": "La loi pénale dans l'espace n'a d'intérêt qu'en cas de conflit {{a}} : lorsque les lois ou les juridictions de plusieurs États sont compétentes pour connaître de la même infraction.",
+      "slots": [
+        {
+          "id": "a",
+          "width": "md"
+        }
+      ]
+    },
+    "solution": {
+      "answers": {
+        "a": [
+          "positif"
+        ]
+      }
+    },
+    "explanation": "Le conflit est positif quand plusieurs États se reconnaissent compétents. Les règles françaises servent alors à trancher la compétence des juridictions en France.",
+    "hint": "Plusieurs États revendiquent la même affaire.",
+    "concepts": [
+      "conflit-positif-competence"
+    ],
+    "source": "Notes du CM, p. 50"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "TRUE_FALSE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "En droit pénal, comme en droit international privé, la loi applicable et le juge compétent peuvent être dissociés : un juge français peut appliquer une loi pénale étrangère.",
+    "payload": {},
+    "solution": {
+      "value": false
+    },
+    "explanation": "Faux. Contrairement au droit international privé, la compétence de la loi et celle des juridictions françaises sont liées : si la loi française est applicable, le juge français est compétent, et seuls les juges français sont légitimes pour appliquer le droit pénal français. C'est le principe d'unité, ou de solidarité, des compétences législative et juridictionnelle.",
+    "hint": "Le droit pénal se sépare ici du droit international privé.",
+    "concepts": [
+      "unite-competences-legislative-juridictionnelle"
+    ],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "MATCHING",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Associe chaque système de compétence à son critère de rattachement.",
+    "payload": {
+      "left": [
+        {
+          "id": "l0",
+          "label": "Territorialité"
+        },
+        {
+          "id": "l1",
+          "label": "Personnalité"
+        },
+        {
+          "id": "l2",
+          "label": "Réalité"
+        },
+        {
+          "id": "l3",
+          "label": "Universalité"
+        }
+      ],
+      "right": [
+        {
+          "id": "r0",
+          "label": "Le lieu de commission de l'infraction"
+        },
+        {
+          "id": "r1",
+          "label": "La nationalité française de l'auteur ou de la victime"
+        },
+        {
+          "id": "r2",
+          "label": "L'atteinte portée aux intérêts de la France"
+        },
+        {
+          "id": "r3",
+          "label": "Ni le lieu ni la nationalité, pour des crimes internationaux"
+        }
+      ]
+    },
+    "solution": {
+      "pairs": {
+        "l0": "r0",
+        "l1": "r1",
+        "l2": "r2",
+        "l3": "r3"
+      }
+    },
+    "explanation": "Territorialité : art. 113-2 et suivants du Code pénal ; personnalité : art. 113-6 à 113-9 ; réalité : art. 113-10 à 113-13 ; universalité : art. 689-2 à 689-13 du Code de procédure pénale, de façon exceptionnelle et sous conditions. Le piège est de confondre personnalité (nationalité) et réalité (intérêts de l'État).",
+    "hint": "Un système suit la personne, un autre protège l'État lui-même.",
+    "concepts": [
+      "competence-territoriale",
+      "competence-personnelle",
+      "competence-reelle",
+      "competence-universelle"
+    ],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "MCQ_SINGLE",
+    "difficulty": 2,
+    "points": 1,
+    "prompt": "Où figure la compétence universelle de la loi pénale française ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "Aux articles 689-2 à 689-13 du Code de procédure pénale"
+        },
+        {
+          "id": "b",
+          "label": "Aux articles 689-2 à 689-13 du Code pénal"
+        },
+        {
+          "id": "c",
+          "label": "Aux articles 113-10 à 113-13 du Code pénal"
+        },
+        {
+          "id": "d",
+          "label": "Aux articles 113-6 à 113-9 du Code pénal"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La compétence universelle est prévue aux articles 689 et suivants du Code de procédure pénale ; le Code pénal n'a pas d'article 689. Les articles 113-10 à 113-13 du Code pénal portent sur la compétence réelle, les articles 113-6 à 113-9 sur la compétence personnelle.",
+    "hint": "Elle n'est pas dans la même série d'articles que les trois autres compétences, ni dans le même code.",
+    "concepts": [
+      "competence-universelle"
+    ],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un Français est victime, à l'étranger, d'une infraction commise par un étranger. Quel système permet d'appliquer la loi pénale française ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La personnalité"
+        },
+        {
+          "id": "b",
+          "label": "La réalité"
+        },
+        {
+          "id": "c",
+          "label": "La territorialité"
+        },
+        {
+          "id": "d",
+          "label": "L'universalité"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "La compétence personnelle joue dès lors qu'un ressortissant français est impliqué, comme auteur ou comme victime, même si les faits ont été commis à l'étranger (art. 113-6 à 113-9 C. pén.). La réalité suppose une atteinte aux intérêts de la France, non à un Français.",
+    "hint": "Repère ce qui rattache l'affaire à la France : le lieu, une personne, ou l'État lui-même.",
+    "concepts": [
+      "competence-personnelle"
+    ],
+    "source": "Notes du CM, p. 51"
+  },
+  {
+    "chapterSlug": "application-espace",
+    "type": "MCQ_SINGLE",
+    "difficulty": 3,
+    "points": 1,
+    "prompt": "Un étranger commet, à l'étranger et contre un autre étranger, une infraction qui porte atteinte aux intérêts de la France. Quel système permet d'appliquer la loi pénale française ?",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "label": "La réalité"
+        },
+        {
+          "id": "b",
+          "label": "La personnalité"
+        },
+        {
+          "id": "c",
+          "label": "La territorialité"
+        },
+        {
+          "id": "d",
+          "label": "L'universalité"
+        }
+      ]
+    },
+    "solution": {
+      "correct": [
+        "a"
+      ]
+    },
+    "explanation": "Ni le lieu ni la nationalité ne rattachent l'affaire à la France : seule l'atteinte à ses intérêts le fait. C'est la compétence réelle (art. 113-10 à 113-13 C. pén.). L'universalité, plus exceptionnelle, ne tient à aucun rattachement et vise les crimes internationaux.",
+    "hint": "Aucune personne impliquée n'est française et les faits ont eu lieu hors de France.",
+    "concepts": [
+      "competence-reelle",
+      "competence-territoriale"
+    ],
+    "source": "Notes du CM, p. 51"
+  }
+]
