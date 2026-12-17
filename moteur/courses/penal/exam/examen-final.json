@@ -1,7 +1,7 @@
 {
   "slug": "examen-final",
   "title": "Examen final",
-  "description": "Les cinq modules, 120 minutes, noté sur 20. Quatorze questions sur 14 points et deux cas guidés sur 6 points. Les dissertations se travaillent dans les modules.",
+  "description": "Les six modules, 120 minutes, noté sur 20. Quatorze questions sur 14 points et deux cas guidés sur 6 points. Les dissertations se travaillent dans les modules.",
   "durationMinutes": 120,
   "exercises": [
     {
@@ -16,26 +16,6 @@
       "hint": "Pense au sort que la Terreur réserve aux « ennemis de la Révolution ».",
       "concepts": ["legalite-criminelle", "codes-penaux-successifs"],
       "source": "Notes du CM, p. 3"
-    },
-    {
-      "chapterSlug": "histoire-droit-penal",
-      "type": "MCQ_SINGLE",
-      "difficulty": 2,
-      "points": 1,
-      "prompt": "Sous l'Ancien Régime, les peines étaient dites « arbitraires en ce royaume ». Que signifiait cette formule ?",
-      "payload": {
-        "options": [
-          { "id": "a", "label": "Le juge fixait la peine à sa guise, d'après des usages ou des textes imprécis" },
-          { "id": "b", "label": "Le roi fixait lui-même la peine de chaque condamné par une lettre de cachet" },
-          { "id": "c", "label": "Les peines étaient prévues par un code précis, mais appliquées de façon inégale selon les provinces" },
-          { "id": "d", "label": "Les peines venaient toutes de la Grande Ordonnance criminelle de 1670, seule source admise" }
-        ]
-      },
-      "solution": { "correct": ["a"] },
-      "explanation": "La formule vise l'arbitraire du juge : pour punir, il se réfère à ce qui lui plaît, usages du royaume ou textes multiples et souvent imprécis, avec une très grande marge de manœuvre ; il crée même des infractions. Les lettres de cachet relèvent d'un autre arbitraire, celui du roi. Et la codification de l'Ancien Régime reste imparfaite : le droit pénal est surtout coutumier.",
-      "hint": "Le cours distingue deux arbitraires sous l'Ancien Régime : celui du roi, et celui d'un autre acteur.",
-      "concepts": ["arbitraire-ancien-regime"],
-      "source": "Notes du CM, p. 2"
     },
     {
       "chapterSlug": "histoire-droit-penal",
@@ -136,27 +116,6 @@
       "source": "Notes du CM, p. 16"
     },
     {
-      "chapterSlug": "hierarchie-sources",
-      "type": "ORDERING",
-      "difficulty": 2,
-      "points": 1,
-      "prompt": "Remets dans l'ordre les étapes de la vie d'une loi pénale déférée au Conseil constitutionnel avant sa promulgation.",
-      "payload": {
-        "items": [
-          { "id": "i3", "label": "Publication au Journal officiel" },
-          { "id": "i1", "label": "Saisine du Conseil constitutionnel par 60 députés" },
-          { "id": "i4", "label": "Entrée en vigueur, faute de date prévue par la loi" },
-          { "id": "i0", "label": "Vote de la loi par le Parlement" },
-          { "id": "i2", "label": "Promulgation par le Président de la République" }
-        ]
-      },
-      "solution": { "order": ["i0", "i1", "i2", "i3", "i4"] },
-      "explanation": "Le contrôle a priori (art. 61 de la Constitution) intervient entre le vote et la promulgation, donc avant la publication au Journal officiel et l'entrée en vigueur. Faute de date prévue, la loi entre en vigueur le lendemain de sa publication (art. 1er C. civ.). C'est son avantage : censurer une disposition avant qu'elle s'applique.",
-      "hint": "Le contrôle a priori a pour avantage de censurer une disposition avant qu'elle puisse s'appliquer.",
-      "concepts": ["controle-a-priori", "entree-vigueur-loi"],
-      "source": "Notes du CM, p. 11, 15 et 39"
-    },
-    {
       "chapterSlug": "necessite-loi-penale",
       "type": "TRUE_FALSE",
       "difficulty": 2,
@@ -203,28 +162,6 @@
       "source": "Notes du CM, p. 27"
     },
     {
-      "chapterSlug": "interpretation-loi-penale",
-      "type": "MCQ_MULTI",
-      "difficulty": 2,
-      "points": 1,
-      "prompt": "Lesquelles de ces interprétations le juge pénal peut-il pratiquer sans méconnaître le principe de légalité criminelle ?",
-      "payload": {
-        "options": [
-          { "id": "a", "label": "L'interprétation littérale, qui s'en tient aux mots du texte" },
-          { "id": "b", "label": "L'interprétation téléologique, qui recherche la ratio legis" },
-          { "id": "c", "label": "L'interprétation extensive in favorem, favorable à la personne poursuivie" },
-          { "id": "d", "label": "L'interprétation par analogie, qui applique le texte à un cas semblable non prévu" },
-          { "id": "e", "label": "L'interprétation littérale abusive, qui suit un texte rédigé en termes absurdes" },
-          { "id": "f", "label": "L'interprétation restrictive, qui prive le texte de sa pleine portée répressive" }
-        ]
-      },
-      "solution": { "correct": ["a", "b", "c"] },
-      "explanation": "Sont admises l'interprétation littérale (Halimi, 14 avril 2021) et l'interprétation téléologique (France Télécom, 21 janvier 2025), ainsi que l'interprétation in favorem, compatible avec l'objet libéral de la légalité (état de nécessité, Château-Thierry, 1898). L'analogie crée une règle nouvelle, la lecture littérale abusive mène à l'absurde, et l'interprétation restrictive trahit la portée du texte (critique de Crim., 30 juin 1999).",
-      "hint": "Interpréter strictement, c'est restituer le sens du texte : ni plus, ni moins, sauf en faveur de la liberté.",
-      "concepts": ["interpretation-litterale", "interpretation-teleologique", "interpretation-in-favorem", "interpretation-par-analogie"],
-      "source": "Notes du CM, p. 29-32"
-    },
-    {
       "chapterSlug": "application-espace",
       "type": "MCQ_SINGLE",
       "difficulty": 1,
@@ -264,6 +201,69 @@
       "hint": "Le critère est formel : tout dépend du texte qui prévoit l'infraction.",
       "concepts": ["infraction-de-presse", "infractions-expression-code-penal"],
       "source": "Notes du CM, p. 60-62"
+    },
+    {
+      "chapterSlug": "element-materiel-acte",
+      "type": "MCQ_SINGLE",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Selon le cours, pourquoi l'infraction d'omission réduit-elle davantage le champ de liberté que l'infraction de commission ?",
+      "payload": {
+        "options": [
+          { "id": "a", "label": "Elle impose un comportement à adopter, alors que l'autre se borne à interdire un acte" },
+          { "id": "b", "label": "Elle peut être retenue sans texte, dès que l'abstention produit le même résultat qu'une action" },
+          { "id": "c", "label": "Elle est toujours punie plus sévèrement que l'infraction de commission qui lui correspond" },
+          { "id": "d", "label": "Elle suppose une intention plus difficile à prouver que celle de l'auteur d'un acte positif" }
+        ]
+      },
+      "solution": { "correct": ["a"] },
+      "explanation": "L'infraction de commission repose sur une interdiction d'agir (meurtre, vol) : tout ce qui n'est pas interdit reste permis. L'infraction d'omission repose sur une obligation d'agir (ne pas porter secours, ne pas avertir) : elle impose un comportement, d'où un champ de liberté plus réduit. Le piège : une abstention n'est jamais punissable sans texte qui l'incrimine en tant que telle, car la jurisprudence refuse d'assimiler l'abstention à l'action (séquestrée de Poitiers, 1901).",
+      "hint": "Pense à l'image des deux panneaux sur la pelouse, donnée en cours.",
+      "concepts": ["infraction-commission", "infraction-omission", "obligation-d-agir"],
+      "source": "Notes du CM (2e prise de notes), p. 28-29"
+    },
+    {
+      "chapterSlug": "resultat-tentative",
+      "type": "MCQ_MULTI",
+      "difficulty": 3,
+      "points": 1,
+      "prompt": "Dans lesquelles de ces situations la tentative est-elle punissable ?",
+      "payload": {
+        "options": [
+          { "id": "a", "label": "Un crime dont l'exécution a commencé, interrompu par l'arrivée de la police" },
+          { "id": "b", "label": "Un délit dont le texte réprime la tentative, manqué par la seule maladresse de l'auteur" },
+          { "id": "c", "label": "Une contravention dont l'exécution a commencé, interrompue par l'intervention d'un passant" },
+          { "id": "d", "label": "Un crime dont l'exécution a commencé, abandonné par l'auteur qui y renonce librement" },
+          { "id": "e", "label": "Un crime dont l'auteur s'est contenté d'acheter l'arme, sans aller plus loin" },
+          { "id": "f", "label": "Un délit dont aucun texte ne réprime la tentative, interrompu par l'arrivée d'un tiers" }
+        ]
+      },
+      "solution": { "correct": ["a", "b"] },
+      "explanation": "Selon l'article 121-4, la tentative d'un crime est toujours punissable, celle d'un délit seulement si un texte le prévoit, et celle d'une contravention jamais, faute de texte : c et f sont écartées. L'article 121-5 exige ensuite deux conditions cumulatives : un commencement d'exécution, que de simples actes préparatoires comme l'achat d'une arme ne suffisent pas à établir (e), et l'absence de désistement volontaire, qui exclut l'auteur ayant librement renoncé avant la consommation (d). L'arrivée de la police ou la maladresse de l'auteur sont des circonstances indépendantes de sa volonté : a et b sont punissables.",
+      "hint": "Vérifie d'abord la catégorie de l'infraction tentée, puis les deux conditions cumulatives de l'article 121-5.",
+      "concepts": ["domaine-tentative", "commencement-execution", "actes-preparatoires-impunis", "desistement-volontaire", "tentative-infructueuse"],
+      "source": "Notes du CM (2e prise de notes), p. 30-32"
+    },
+    {
+      "chapterSlug": "element-moral",
+      "type": "MCQ_MULTI",
+      "difficulty": 2,
+      "points": 1,
+      "prompt": "Lesquelles de ces affirmations sur l'élément moral de l'infraction sont exactes ?",
+      "payload": {
+        "options": [
+          { "id": "a", "label": "Toute infraction intentionnelle suppose au moins un dol général" },
+          { "id": "b", "label": "Le dol spécial, quand le texte l'exige, s'ajoute au dol général" },
+          { "id": "c", "label": "L'auteur direct du dommage, personne physique, ne répond que d'une faute qualifiée" },
+          { "id": "d", "label": "Le juge apprécie la faute simple d'après ce que l'agent pouvait personnellement faire" },
+          { "id": "e", "label": "Le mobile de l'agent, comme la jalousie, constitue le dol spécial de l'infraction" }
+        ]
+      },
+      "solution": { "correct": ["a", "b"] },
+      "explanation": "Le dol général, volonté de l'acte et conscience du résultat, est l'intention minimale de toute infraction intentionnelle ; le dol spécial, but illicite précis exigé par le texte (troubler la tranquillité de la personne dans l'usurpation d'identité), s'y ajoute. La personne physique qui a causé directement le dommage répond d'une faute simple, appréciée en comparant sa conduite à celle d'un individu raisonnable ; la faute qualifiée (délibérée ou caractérisée) n'est exigée, selon l'article 121-3, alinéa 4, que de celle qui l'a causé indirectement. Le mobile, enfin, n'est pas pris en compte en droit pénal.",
+      "hint": "Distingue l'intention minimale de l'intention maximale, puis regarde si le lien de causalité est direct ou indirect.",
+      "concepts": ["dol-general", "dol-special", "mobile-indifferent", "faute-simple", "causalite-indirecte"],
+      "source": "Notes du CM (2e prise de notes), p. 34-37"
     },
     {
       "chapterSlug": "principes-temps",
